@@ -2,7 +2,7 @@ name: Filter M3U Playlists
 
 on:
   schedule:
-    - cron: "15  */3 * * *"
+    - cron: "15  */1 * * *"
   workflow_dispatch:
     inputs:
       force_rebuild:
