@@ -517,6 +517,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Christmas': _words("""
         christmas
         pluto tv jul
+        advent calendar
         festive hub
         jingle bells
         pluto tv de bedste julespecials
