@@ -1068,6 +1068,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     # Pet and animal-care channels, split out of Nature (which sits below this). Above Reality TV.
     'Pets & Animals': _words("""
         dog whisperer
+        dogs behaving very badly
         cesars pack leader tv
         love pets
         paws & claws
