@@ -1094,6 +1094,9 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Reality Competition': _words("""
         the amazing race
         fear factor
+        grænseløst forelsket
+        grenseløst forelsket
+        første date
         wipeout
         mtv ink master
         married to medicine
