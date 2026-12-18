@@ -1043,6 +1043,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Paranormal': _words("""
         pluto tv overnaturlig
         a haunting
+        åndenes makt
+        spökjakt
         alien files
         unidentified
         unxplained zone
@@ -1095,7 +1097,13 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         the amazing race
         fear factor
         grænseløst forelsket
+        love triangle australia
+        vägens hjältar
+        familjen lundell
+        ullared
         grenseløst forelsket
+        over atlanten
+        stjerner i trøjen
         første date
         wipeout
         mtv ink master
