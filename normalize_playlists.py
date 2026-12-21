@@ -674,6 +674,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         candyjar
         wildfire
         nashville
+        chicago med
         hearties
         filmrise drama
         felicity
