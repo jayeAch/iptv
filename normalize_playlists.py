@@ -876,6 +876,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         archivos forenses
         adiós apache amistoso
         copa de campeones
+        telesur
         mórbido tv
         123go! español
         gritos
