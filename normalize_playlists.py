@@ -280,6 +280,7 @@ NAME_OVERRIDES: dict[str, str] = {
     'arous beiru': 'International',
     'stiletto': 'International',
     'til julefrokost hos r8dio': 'Christmas',
+    'rotana aflam+': "International',
 }
 
 # ---------------------------------------------------------------------------
@@ -1146,6 +1147,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Reality TV': _words("""
         reality
         nathan for you
+        american stories network
         the curse of oak island
         emergency rescue
         a&e alaska state troopers
