@@ -32,6 +32,10 @@
     <display-name>Witness to Justice US</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700010XK_20250915T233927SQUARE.png" />
   </channel>
+<channel id="US160000159">
+    <display-name>Live PD Presents US</display-name>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US160000159_20261109T015518SQUARE.png" />
+  </channel>
 <channel id="USAJ3504547A">
     <display-name>The New Detectives US</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504547A_20260421T133611SQUARE.png" />
@@ -91,6 +95,10 @@
 <channel id="CA4700017S7">
     <display-name>The First 48 CA</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4700017S7_20261109T015831SQUARE.png" />
+  </channel>
+<channel id="CAAJ2700012PP">
+    <display-name>Forensic Files CA</display-name>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700012PP_20260714T040915SQUARE.png" />
   </channel>
 <channel id="CA2600003M4">
     <display-name>BuzzFeed Unsolved CA</display-name>
@@ -188,6 +196,10 @@
     <display-name>Cops &amp; Docs GB</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3700008XB_20260804T051817SQUARE.png" />
   </channel>
+<channel id="GB4600004A9">
+    <display-name>Live PD Presents GB</display-name>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4600004A9_20260804T051846SQUARE.png" />
+  </channel>
 <channel id="GB1000002RV">
     <display-name>60 Days in Jail GB</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1000002RV_20260804T051802SQUARE.png" />
@@ -269,16 +281,6 @@
       <value>TV-14</value>
     </rating>
   </programme>
-<programme channel="US2001109K" start="20261221050025 +0000" stop="20261221052447 +0000">
-    <title>Killer Mysteries</title>
-    <sub-title>The Casanova Killer</sub-title>
-    <desc>When four women are killed at different times in different states after going home from a bar with a handsome young man dressed like a cowboy, detectives don't realize the murders are linked together. When they do, their killer is on the run and the manhunt is on.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3924745421_1_20261217T201429336Z_67_imageprocessorclient-tvplus-linear-5c7d889c66-nnxvv.jpeg" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
 <programme channel="USBC1000002NP" start="20261221051009 +0000" stop="20261221060216 +0000">
     <title>World's Most Evil Killers</title>
     <sub-title>Steve Wright</sub-title>
@@ -325,15 +327,6 @@
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQU352135A_553377622_40_20241217T070208520Z_38_imageprocessorclient-tvplus-linear-5dc4fd45f6-5r449.jpeg" />
     <rating>
       <value>TV-PG</value>
-    </rating>
-  </programme>
-<programme channel="US37000036P" start="20261221045701 +0000" stop="20261221052321 +0000">
-    <title>72 Hours True Crime</title>
-    <desc>In 2001 Toronto, there is a series of murders of homeless people.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_549547498_6_20241022T045832822Z_122_imageprocessorclient-tvplus-linear-5dc4fd45f6-j5l6t.jpeg" />
-    <rating>
-      <value>TV-14</value>
     </rating>
   </programme>
 <programme channel="US39000221B" start="20261221051800 +0000" stop="20261221054600 +0000">
@@ -402,16 +395,6 @@
       <value>TV-14</value>
     </rating>
   </programme>
-<programme channel="CAAJ34000158F" start="20261221031605 +0000" stop="20261221052631 +0000">
-    <title>Detective Montalbano</title>
-    <sub-title>S1 E23</sub-title>
-    <desc>Investigating a series of break-ins among Vigata's elite, Montalbano falls in love with Angelica, one of the victims.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQU352137A_2076392573_0_20251024T205346994Z_100_imageprocessorclient-tvplus-linear-76c46fff7-ff6pn.jpeg" />
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
 <programme channel="CA3900025I5" start="20261221050000 +0000" stop="20261221060100 +0000">
     <title>48 Hours</title>
     <sub-title>Who Shot MJ?</sub-title>
@@ -460,6 +443,16 @@
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3305073307_0_20260808T223051714Z_1_imageprocessorclient-tvplus-linear-9468c5484-k5xfk.jpeg" />
     <rating>
       <value>TV-14</value>
+    </rating>
+  </programme>
+<programme channel="CAAJ2700012PP" start="20261221050000 +0000" stop="20261221052909 +0000">
+    <title>Forensic Files</title>
+    <sub-title>Legionnaires' Disease</sub-title>
+    <desc>After a Philadelphia convention, 180 legionnaires contract pneumonia-like symptoms and 29 of them die.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3710284227_6_20261103T084009651Z_95_imageprocessorclient-tvplus-linear-6b56cc9f55-vlfb7.jpeg" />
+    <rating>
+      <value>TV-PG</value>
     </rating>
   </programme>
 <programme channel="CA2600003M4" start="20261221040000 +0000" stop="20261221063000 +0000">
@@ -579,15 +572,6 @@
       <value>5</value>
     </rating>
   </programme>
-<programme channel="GBBD4100006KV" start="20261221043319 +0000" stop="20261221052704 +0000">
-    <title>Charles Starkweather</title>
-    <desc>A look at the real ‚ÄòNatural Born Killers‚Äô, Charles Starkweather and Caril Ann Fugate.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_953297928_0_20250606T143030741Z_79_imageprocessorclient-tvplus-linear-6fb5b47f79-wzgbv.jpeg" />
-    <rating>
-      <value>5</value>
-    </rating>
-  </programme>
 <programme channel="GB4900001NW" start="20261221045905 +0000" stop="20261221055350 +0000">
     <title>Deadly Women Season 04</title>
     <sub-title>Episode 3</sub-title>
@@ -610,43 +594,11 @@
     <category lang="en">True Crime</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_493073585_8_20240523T050633481Z_81.jpeg" />
   </programme>
-<programme channel="GBBD1100007AC" start="20261221045905 +0000" stop="20261221052452 +0000">
-    <title>Facing Evil</title>
-    <sub-title>S1 E01</sub-title>
-    <desc>Jennifer Reali</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352137A_1216964709_0_20250925T210615246Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg" />
-    <rating>
-      <value>14</value>
-    </rating>
-  </programme>
-<programme channel="GBBD260000189" start="20261221050122 +0000" stop="20261221052752 +0000">
-    <title>Campus PD</title>
-    <desc>On the beach in Galveston, Sergeant Hudson sends an out-of-control driver to jail.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_564244974_0_20250108T191538235Z_96_imageprocessorclient-tvplus-linear-7cd5d896cc-c6snm.jpeg" />
-  </programme>
-<programme channel="GBAK3504516A" start="20261221042802 +0000" stop="20261221052702 +0000">
-    <title>Silent Killers</title>
-    <desc>Weeks pass as forensic investigators search for even the smallest clues, only to find what they feared in their own backyard.  In Canada, two people die suddenly of unknown causes, and their deaths may not be as coincidental as they first appear.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352135A_1950180071_0_20260621T072221082Z_105_imageprocessorclient-tvplus-linear-66fc4d58c8-vlpbf.jpeg" />
-  </programme>
 <programme channel="GBAK3504518A" start="20261221044400 +0000" stop="20261221053500 +0000">
     <title>Path of Tears</title>
     <desc>A 14-year-old girl is killed while walking her dog on a popular community bike trail.</desc>
     <category lang="en">True Crime</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352135A_486621050_0_20231202T050803013Z_63.jpeg" />
-  </programme>
-<programme channel="GB3600001XM" start="20261221050000 +0000" stop="20261221052808 +0000">
-    <title>Medical Detectives</title>
-    <sub-title>Fresh Heir</sub-title>
-    <desc>Lives changed in the 20 years following an unsolved murder and so did forensic science. In time, a high-powered microscope and DNA profiling revealed not only a clue no one had seen before but also the identity of the killer.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_GBPBB1501FZ_2301763537_8_20261020T135913126Z_122_imageprocessorclient-tvplus-linear-b5879c6c6-msrd2.jpeg" />
-    <rating>
-      <value>NA</value>
-    </rating>
   </programme>
 <programme channel="GB37000128Y" start="20261221045825 +0000" stop="20261221054353 +0000">
     <title>Bloodline Detectives</title>
