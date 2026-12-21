@@ -40,6 +40,10 @@
     <display-name>TruBlu US</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000036P_20250401T004913SQUARE.png" />
   </channel>
+<channel id="US4500009VV">
+    <display-name>BBC Comedy US</display-name>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500009VV_20260421T143330SQUARE.png" />
+  </channel>
 <channel id="US39000221B">
     <display-name>Tales from the Crypt US</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US39000221B_20261117T052553SQUARE.png" />
@@ -279,16 +283,6 @@
       <value>TV-14</value>
     </rating>
   </programme>
-<programme channel="USBC1000002NP" start="20261221041717 +0000" stop="20261221051009 +0000">
-    <title>World's Most Evil Killers</title>
-    <sub-title>Gary Ray Bowles</sub-title>
-    <desc>The story of the I-95 killer, who brutally killed six men in 1994 before being executed three years later.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_550791291_20_20241113T060450720Z_119_imageprocessorclient-tvplus-linear-5dc4fd45f6-prfs6.jpeg" />
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-  </programme>
 <programme channel="USBC1000002NP" start="20261221051009 +0000" stop="20261221060216 +0000">
     <title>World's Most Evil Killers</title>
     <sub-title>Steve Wright</sub-title>
@@ -342,6 +336,26 @@
     <desc>In 2001 Toronto, there is a series of murders of homeless people.</desc>
     <category lang="en">True Crime</category>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_549547498_6_20241022T045832822Z_122_imageprocessorclient-tvplus-linear-5dc4fd45f6-j5l6t.jpeg" />
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme channel="US4500009VV" start="20261221043900 +0000" stop="20261221051300 +0000">
+    <title>Red Dwarf</title>
+    <sub-title>Entangled</sub-title>
+    <desc>Lister loses Rimmer in a game of poker  Kryten and Cat become entangled.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_2090790917_0_20251028T194351949Z_131_imageprocessorclient-tvplus-linear-76c46fff7-gpbw2.jpeg" />
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme channel="US4500009VV" start="20261221051300 +0000" stop="20261221054700 +0000">
+    <title>Red Dwarf</title>
+    <sub-title>Dear Dave</sub-title>
+    <desc>Lister gets a letter from an old girlfriend telling him she is pregnant.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_2090790917_0_20251028T194351949Z_131_imageprocessorclient-tvplus-linear-76c46fff7-gpbw2.jpeg" />
     <rating>
       <value>TV-14</value>
     </rating>
@@ -442,16 +456,6 @@
       <value>TV-14</value>
     </rating>
   </programme>
-<programme channel="CABC23000189A" start="20261221044526 +0000" stop="20261221050932 +0000">
-    <title>Cops</title>
-    <sub-title>What's my name again?</sub-title>
-    <desc>A man gives Officers a false name forgetting he's wearing his name tag.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_534379571_0_20231027T015205674Z_43.jpeg" />
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
 <programme channel="CABC23000189A" start="20261221050932 +0000" stop="20261221053402 +0000">
     <title>Cops</title>
     <sub-title>Without a Paddle</sub-title>
@@ -460,16 +464,6 @@
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_534379571_0_20231027T015205674Z_43.jpeg" />
     <rating>
       <value>TV-PG</value>
-    </rating>
-  </programme>
-<programme channel="CAAJ27000079E" start="20261221041139 +0000" stop="20261221050734 +0000">
-    <title>World's Most Evil Prisoners</title>
-    <sub-title>Bjork</sub-title>
-    <desc>Craig Bjork's series of murders are described as one of the worst cases of mass murder that the city of Minneapolis has ever seen. After killing two women and both of his children, he remains a dangerous threat - even behind bars.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3844737921_0_20261201T063432257Z_109_imageprocessorclient-tvplus-linear-6b56cc9f55-6psn6.jpeg" />
-    <rating>
-      <value>PG-13</value>
     </rating>
   </programme>
 <programme channel="CAAJ27000079E" start="20261221050734 +0000" stop="20261221060015 +0000">
@@ -727,12 +721,6 @@
     <rating>
       <value>14</value>
     </rating>
-  </programme>
-<programme channel="GBBC900007Q5" start="20261221034651 +0000" stop="20261221050633 +0000">
-    <title>Four Fast Guns</title>
-    <desc>(1960) Western with James Craig. A former gunslinger tries to restore order to a lawless town, but is foiled by the efforts of an evil saloon owner whose infirmity grants him immunity from violence.</desc>
-    <category lang="en">Movies</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png" />
   </programme>
 <programme channel="GBBC900007Q5" start="20261221050633 +0000" stop="20261221070240 +0000">
     <title>War of the Wildcats</title>

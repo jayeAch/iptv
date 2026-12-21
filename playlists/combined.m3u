@@ -529,6 +529,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-664294d20e0e
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66180428e06c9878b6d9d76c.m3u8?X-Plex-Token=kbxnZjARL9zTzjs991TH
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66bfb17c144c201b8b61c10d" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f2c732af-553a-4ec1-b8ab-14277415e5b0/RCM_logo_white_-_Angela_Chan.png" group-title="Movies",RCM
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66bfb17c144c201b8b61c10d.m3u8?X-Plex-Token=kbxnZjARL9zTzjs991TH
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-636d9d2d4ea1109a7d205a70" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b0d345b3-05d6-41d2-82b1-0bfdd351312a/Real_Crime_Logo_White_-_Simon_Tuquabordx2.png" group-title="True Crime",Real Crime
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-636d9d2d4ea1109a7d205a70.m3u8?X-Plex-Token=kbxnZjARL9zTzjs991TH
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6aa779185ceba459edaf9997" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0813fc98-7d64-4d08-8edb-2e48dc886d36/Plex_SCANDAL_Logo_Light_1500x1000RDX.png" group-title="Movies",Scandal
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6aa779185ceba459edaf9997.m3u8?X-Plex-Token=kbxnZjARL9zTzjs991TH
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9043fa4d-851d-4cca-bc0c-ae48981b91ad/ScreamFactoryTV_logo_light_-_Paige_Sherman.png" group-title="Horror",Scream Factory TV
@@ -572,8 +574,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8
-#EXTINF:-1 tvg-chno="28" tvg-id="CCTV-13.hk" tvg-name="CCTV-13" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch545_160_115" group-title="Entertainment",CCTV-13
-http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-chno="29" tvg-id="CHARGE!.us2" tvg-name="Charge!" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s102148_dark_360w_270h.png" group-title="Entertainment",Charge!
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-id="Cinemax.Classics.us2" tvg-name="Cinemax Classics" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cinemax-classics-us.png" group-title="Entertainment",Cinemax Classics
@@ -592,8 +592,6 @@ https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 http://173.225.32.123/Cozi-2358/index.m3u8
 #EXTINF:-1 tvg-chno="46" tvg-id="Crime.and.Investigation.Network.HD.us2" tvg-name="Crime & Investigation Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s61469_dark_360w_270h.png" group-title="True Crime",Crime & Investigation Network
 http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
-#EXTINF:-1 tvg-chno="47" tvg-id="Cubavisión.Internacional.es" tvg-name="Cubavisión Internacional" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s113657_dark_360w_270h.png" group-title="Entertainment",Cubavisión Internacional
-http://90.183.52.46:4000/play/a04a/index.m3u8
 #EXTINF:-1 tvg-chno="48" tvg-id="WGN-DT.us_locals1" tvg-name="CW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s53098_dark_360w_270h.png" group-title="Entertainment",CW
 http://23.237.104.106:8080/USA_WGN/index.m3u8
 #EXTINF:-1 tvg-chno="54" tvg-id="DMAX.uk" tvg-name="DMAX" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s83581_dark_360w_270h.png" group-title="Entertainment",DMAX
@@ -687,6 +685,10 @@ http://23.237.104.106:8080/USA_VICETV/index.m3u8
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 #EXTINF:-1 tvg-chno="173" tvg-id="WORLD.Channel.us2" tvg-name="WORLD Channel" tvg-logo="https://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=360&h=270" group-title="Entertainment",WORLD Channel
 https://world.lls.pbs.org/index.m3u8
+#EXTINF:-1 tvg-chno="259" tvg-id="Live.Event.us" tvg-name="Live Event PARTIDO HOMENAJE A CARLOS TÉVEZ | ADIÓS APACHE | Participarán leyendas como Lionel Messi, Sergio Agüero, | Disney+ TVF90" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Entertainment",Live Event PARTIDO HOMENAJE A CARLOS TÉVEZ | ADIÓS APACHE | Participarán leyendas como Lionel Messi, Sergio Agüero, | Disney+ TVF90
+#EXTVLCOPT:http-referrer=https://tvf90.com/plus1.php?stream=disney61
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://1.ftlly.com:443/disney61/mono.m3u8?token=b6404bd5fea3ac96c6ca8b867919f4eb884e27b0-89-1797828306-1797810306
 #EXTINF:-1 tvg-id="rick-and-morty" tvg-name="Rick and Morty" group-title="Toons" tvg-logo="https://media.cdn.adultswim.com/uploads/20210914/219141616186-1910281358343-RAM.jpg" channel-number="1",Rick and Morty
 https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
 #EXTINF:-1 tvg-id="aqua-teen-hunger-force" tvg-name="Aqua Teen Hunger Force" group-title="Toons" tvg-logo="https://i.cdn.turner.com/adultswim/big/video/aqua-teen-hunger-force-marathon/marathonStream_athf10.jpg" channel-number="2",Aqua Teen Hunger Force
@@ -759,6 +761,8 @@ https://jmp2.uk/stvp-US700010XK
 https://jmp2.uk/stvp-USAJ3504547A
 #EXTINF:-1 channel-id="US37000036P" tvg-id="US37000036P" tvg-name="TruBlu US" group-title="True Crime" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000036P_20250401T004913SQUARE.png" tvg-chno="1875" tvg-description="Welcome to Chris Hansen's TruBlu Crime Network, the home of Takedown with Chris Hansen and other gripping true crime content.",TruBlu US
 https://jmp2.uk/stvp-US37000036P
+#EXTINF:-1 channel-id="US4500009VV" tvg-id="US4500009VV" tvg-name="BBC Comedy US" group-title="Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500009VV_20260421T143330SQUARE.png" tvg-chno="2644" tvg-description="We’re not having a laugh: you are! Keep calm and chuckle on with the best in British comedy.",BBC Comedy US
+https://jmp2.uk/stvp-US4500009VV
 #EXTINF:-1 channel-id="US39000221B" tvg-id="US39000221B" tvg-name="Tales from the Crypt US" group-title="Horror" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US39000221B_20261117T052553SQUARE.png" tvg-chno="3023" tvg-description="Step inside...if you dare. Tales from the Crypt brings you nonstop horror. Discover wicked humor and morbid fun, now uncut & uncensored.",Tales from the Crypt US
 https://jmp2.uk/stvp-US39000221B
 #EXTINF:-1 channel-id="USAJ17000014C" tvg-id="USAJ17000014C" tvg-name="The Asylum US" group-title="Sci-Fi" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ17000014C_20260421T141813SQUARE.png" tvg-chno="3070" tvg-description="Get committed to Danger, Action & Excitement! Get committed to The Asylum Movie Channel!",The Asylum US
