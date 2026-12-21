@@ -387,6 +387,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Asian': _words("""
         amasian tv
         aliwko
+        nhk
         goldentv
         asiancrush
         k-movies
@@ -872,6 +873,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         spanish
         camino al cielo
         archivos forenses
+        adiós apache amistoso
+        copa de campeones
         mórbido tv
         123go! español
         gritos
@@ -1009,6 +1012,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     # drag the 'Local News' source group into News. Local stations stay with the group/keyword rules.
     'News': _words("""
         dateline
+        france 24
+        russia 24
         reuters 60
         dateline nbc
         20/20
@@ -1409,6 +1414,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     """),
     'True Crime': _words("""
         the fbi files
+        oprah winfrey network
         chasing criminals
         hln
         crime & justice
