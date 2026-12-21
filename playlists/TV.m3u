@@ -48,8 +48,6 @@ http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 tvg-chno="65" tvg-id="WFXT-DT.us_locals1" tvg-name="Fox" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png" group-title="Entertainment",Fox
 https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8
-#EXTINF:-1 tvg-chno="70" tvg-id="plex.tv.FRANCE.24.plex" tvg-name="France 24" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87346_dark_360w_270h.png" group-title="Entertainment",France 24
-https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-chno="71" tvg-id="Fuse.HD.us2" tvg-name="Fuse" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s14929_dark_360w_270h.png" group-title="Entertainment",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-id="FX.HD.us2" tvg-name="FX" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s73681_dark_360w_270h.png" group-title="Entertainment",FX
@@ -87,9 +85,7 @@ https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8
-#EXTINF:-1 tvg-chno="115" tvg-id="NHK.WORLD-JAPAN.fr" tvg-name="NHK World Japan" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s125272_dark_360w_270h.png" group-title="Entertainment",NHK World Japan
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 tvg-chno="120" tvg-id="Oprah.Winfrey.Network.HD.us2" tvg-name="Oprah Winfrey Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70387_dark_360w_270h.png" group-title="Entertainment",Oprah Winfrey Network
+#EXTINF:-1 tvg-chno="120" tvg-id="Oprah.Winfrey.Network.HD.us2" tvg-name="Oprah Winfrey Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70387_dark_360w_270h.png" group-title="True Crime",Oprah Winfrey Network
 http://23.237.104.106:8080/USA_OWN/index.m3u8
 #EXTINF:-1 tvg-chno="122" tvg-id="Paramount.Network.HD.us2" tvg-name="Paramount Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11163_dark_360w_270h.png" group-title="Entertainment",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
@@ -99,8 +95,6 @@ https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.is
 https://cdn.katapy.io/cache/stream/reelztv/reelztv/playlist.m3u8
 #EXTINF:-1 tvg-chno="129" tvg-id="ROAR.TV.us2" tvg-name="ROAR TV" tvg-logo="https://dtil.tmsimg.com/assets/s102116_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",ROAR TV
 https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
-#EXTINF:-1 tvg-chno="130" tvg-id="Russia.24.cz" tvg-name="Russia 24" tvg-logo="https://images.open-epg.com/12316.png" group-title="Entertainment",Russia 24
-https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1 tvg-chno="140" tvg-id="Starz.HD.us2" tvg-name="Starz" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s12719_dark_360w_270h.png" group-title="Entertainment",Starz
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-chno="141" tvg-id="Starz.Comedy.HD.us2" tvg-name="Starz Comedy" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s34901_dark_360w_270h.png" group-title="Comedy",Starz Comedy
@@ -139,27 +133,3 @@ http://23.237.104.106:8080/USA_VICETV/index.m3u8
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 #EXTINF:-1 tvg-chno="173" tvg-id="WORLD.Channel.us2" tvg-name="WORLD Channel" tvg-logo="https://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=360&h=270" group-title="Entertainment",WORLD Channel
 https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-chno="181" tvg-id="Live.Event.us" tvg-name="Adiós Apache Amistoso de despedida de Carlos Tevez 1 STP" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Entertainment",Adiós Apache Amistoso de despedida de Carlos Tevez 1 STP
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com:443/espn/mono.m3u8?token=a5f1230aa543b743dc5045a27e5f353848449bc4-db-1797808509-1797790509
-#EXTINF:-1 tvg-chno="182" tvg-id="Live.Event.us" tvg-name="Adiós Apache Amistoso de despedida de Carlos Tevez 1 STRM85X" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Entertainment",Adiós Apache Amistoso de despedida de Carlos Tevez 1 STRM85X
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney20
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/disney20/mono.m3u8?token=786c96f787a034ea77dc10811b696d624ad98d69-c8-1797808509-1797790509
-#EXTINF:-1 tvg-chno="183" tvg-id="Live.Event.us" tvg-name="Adiós Apache Amistoso de despedida de Carlos Tevez 2 STRM85X" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Entertainment",Adiós Apache Amistoso de despedida de Carlos Tevez 2 STRM85X
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espnar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espnar/mono.m3u8?token=009749420f28af3bd390091156681591e834db4c-3e-1797808509-1797790509
-#EXTINF:-1 tvg-chno="184" tvg-id="Live.Event.us" tvg-name="Adiós Apache Amistoso de despedida de Carlos Tevez 3 STRM85X" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Entertainment",Adiós Apache Amistoso de despedida de Carlos Tevez 3 STRM85X
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn/mono.m3u8?token=81268e337e2c6293068d9339baa55e36b32621e5-27-1797808509-1797790509
-#EXTINF:-1 tvg-chno="185" tvg-id="Live.Event.us" tvg-name="Adiós Apache Amistoso de despedida de Carlos Tevez 4 STRM85X" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Entertainment",Adiós Apache Amistoso de despedida de Carlos Tevez 4 STRM85X
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn1cl
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=17289965d5af4832c56dfc9c220a3f534fafd5d7-5b-1797808509-1797790509
-#EXTINF:-1 tvg-chno="227" tvg-id="Live.Event.us" tvg-name="Copa de Campeones 2027 Sorteo Oficial | Disney + STRMXHD" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Entertainment",Copa de Campeones 2027 Sorteo Oficial | Disney + STRMXHD
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/disney2/index.m3u8?token=0d454c0b59318c06521e06aabf46087ca69ea5f7-3f-1797845420-1797791420

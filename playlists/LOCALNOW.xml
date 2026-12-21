@@ -12,6 +12,14 @@
     <display-name>48 Hours</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/3-1x1.png" />
   </channel>
+<channel id="localnow.596E8325-B870-491C-8DF8-C279814C5538">
+    <display-name>Court TV</display-name>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/596E8325-B870-491C-8DF8-C279814C5538/3-1x1.png" />
+  </channel>
+<channel id="localnow.EE5C8C56-77A4-4D7D-BF0E-FAED2AC0F396">
+    <display-name>Court TV Legendary Trials</display-name>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/EE5C8C56-77A4-4D7D-BF0E-FAED2AC0F396/3-1x1.png" />
+  </channel>
 <channel id="localnow.41830D3A-37B5-4C6C-B242-A08B82B441D9">
     <display-name>Forensic Files</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/41830D3A-37B5-4C6C-B242-A08B82B441D9/3-1x1.png" />
@@ -60,20 +68,6 @@
     <display-name>Free Movies Plus</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/3-1x1.png" />
   </channel>
-<programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
-    <title lang="en">Screambox TV</title>
-    <desc lang="en">Your home for horror featuring Screambox exclusives, originals, and curated horror movies and TV to make you scream 24/7.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/06FFDD3B-A149-4023-8EF8-96685EB19DDE/0-2x3.png" />
-  </programme>
-<programme start="20261221035300 +0000" stop="20261221050000 +0000" channel="localnow.70E6008B-8E98-4B80-8CE2-D721592DF1C1">
-    <title lang="en">World's Most Evil Killers</title>
-    <desc lang="en">A whole channel dedicated to the lives and crimes of some of the World's Most Evil Killers like Jeffrey Dahmer, Richard Ramirez, Dorothea Puente and more.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/70E6008B-8E98-4B80-8CE2-D721592DF1C1/0-2x3.png" />
-    <episode-num system="onscreen">S04E07</episode-num>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-  </programme>
 <programme start="20261221050000 +0000" stop="20261221055500 +0000" channel="localnow.70E6008B-8E98-4B80-8CE2-D721592DF1C1">
     <title lang="en">World's Most Evil Killers</title>
     <desc lang="en">Lee Ford kills his wife and four stepchildren in a cold-blooded murder spree.</desc>
@@ -117,14 +111,6 @@
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/A7FA55BD-F771-46DA-B7A0-B974DA61DF21/0-2x3.png" />
     <episode-num system="dd_progid">program-buzzfeed-unsolved-20261221040000</episode-num>
   </programme>
-<programme start="20261221030500 +0000" stop="20261221045400 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
-    <title lang="en">Vanishing on 7th Street</title>
-    <desc lang="en">A blackout causes a city's population to vanish. A handful of survivors realize they escape the darkness.</desc>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
 <programme start="20261221045400 +0000" stop="20261221065700 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
     <title lang="en">Uncaged</title>
     <desc lang="en">After finding a gruesomely slaughtered family just outside Amsterdam, the police calls veterinarian Lizzy for help. She finds herself leading the city-wide hunt for a monstrous lion terrorizing the Dutch capital in this grisly adventure.</desc>
@@ -139,13 +125,5 @@
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
     <episode-num system="onscreen">S01E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-<programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
-    <title lang="en">48 Hours</title>
-    <desc lang="en">A Utah teen goes missing after school in 1995; her parents believe classmates may know something.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/0-2x3.png" />
-    <episode-num system="onscreen">S40E08</episode-num>
-    <episode-num system="xmltv_ns">39.7.</episode-num>
   </programme>
 </tv>
