@@ -579,6 +579,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         comedy central
         according to jim
         pluto tv comedy
+        roar tv
         8 out of 10 cats
         the red green channel
         mr bean live action
@@ -696,6 +697,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         in touch +
         jltv
         real life network
+        positiv tv
+        vatican media channel
         dove
         trinity broadcast network
         cowboy christian network
@@ -957,6 +960,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     """),
     'Military': _words("""
         military
+        american heroes channel
         war channel
     """),
     # Movie channels. LAST pin: Comedy/Crime/Horror/Sci-Fi/Kids/Christmas/Romance/Westerns
@@ -1395,6 +1399,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     # Toons above Comedy/Kids: animated shows (incl. adult animation) stay here.
     'Toons': _words("""
         aqua teen hunger force
+        cartoon network
         pluto tv animation
         boomerang
         animation+
