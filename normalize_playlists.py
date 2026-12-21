@@ -872,6 +872,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Latino': _words("""
         spanish
         camino al cielo
+        cubavisión
         archivos forenses
         adiós apache amistoso
         copa de campeones
@@ -1016,6 +1017,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         russia 24
         reuters 60
         dateline nbc
+        cctv 13
         20/20
         ms now
         fox livenow
