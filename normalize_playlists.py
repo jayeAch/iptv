@@ -871,6 +871,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Latino': _words("""
         spanish
         camino al cielo
+        archivos forenses
+        mórbido tv
         123go! español
         gritos
         univision
