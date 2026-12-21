@@ -280,7 +280,7 @@ NAME_OVERRIDES: dict[str, str] = {
     'arous beiru': 'International',
     'stiletto': 'International',
     'til julefrokost hos r8dio': 'Christmas',
-    'rotana aflam+': "International',
+    'rotana aflam+': 'International',
 }
 
 # ---------------------------------------------------------------------------
