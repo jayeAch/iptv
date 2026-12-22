@@ -583,6 +583,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         roar tv
         8 out of 10 cats
         the red green channel
+        schitt's creek
         mr bean live action
         u&laughs
         komedi
@@ -961,6 +962,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     """),
     'Military': _words("""
         military
+        world war tv
         american heroes channel
         war channel
     """),
