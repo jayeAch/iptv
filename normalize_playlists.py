@@ -913,6 +913,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         runtime español
         novelisima
         freetv
+        addicta tv
+        historias de corazón
         cine de oro
         cine de horror
         cine retro
@@ -1453,6 +1455,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         oprah winfrey network
         chasing criminals
         hln
+        factual
         crime & justice
         bloodline detectives
         evidence of evil
