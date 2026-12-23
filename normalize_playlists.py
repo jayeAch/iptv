@@ -606,6 +606,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Crime': _words("""
         cagney & lacey
         rookie blue
+        sony one | thriller tv
         third watch
         nash bridges
         the practice
@@ -663,7 +664,9 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     # dokumentär == dokumentar). History/Nature/True Crime sit in their own lists.
     'Documentaries': _words("""
         documentary
+        wedo big stories
         icons
+        cbc docs
         docu vision
         discovery channel
         modern marvels
@@ -676,6 +679,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         love boat
         legacy
         candyjar
+        soap
         wildfire
         nashville
         chicago med
@@ -957,6 +961,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Lifestyle': _words("""
         tony robbins network
         growthday network
+        bon voyage
         4uv
         fashiontv
     """),
@@ -1074,6 +1079,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         mystery tv
         mysteries xplored
         fear zone
+        ghost
         ghost dimension
         ghost hunters
         ghost stories
@@ -1153,6 +1159,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         reality
         nathan for you
         hardcore pawn
+        xtreme caution
         mega machines
         the mightiest by ctv
         american stories network
