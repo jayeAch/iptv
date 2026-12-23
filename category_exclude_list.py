@@ -42,7 +42,6 @@ CATEGORY_EXCLUDE_LIST = [
     "Faith",
     "Lifestyle",
     "Automotive",
-    "News",
     "Latino",
     "Reality TV",
     "Kids",
