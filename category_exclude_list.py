@@ -30,7 +30,6 @@ CATEGORY_EXCLUDE_LIST = [
     "Science",
     "Shopping",
     "Anime & Gaming",
-    "LGB",
     "Romance",
     "Westerns",
     "Asian",
