@@ -6,7 +6,6 @@ CATEGORY_EXCEPTION_LIST = [
     "Scream Factory TV",
     "Screambox TV",
     "Married with Children",
-    "CINEPRIDE",
     "Roseanne",
     "Vore værste år",
     "Våra värsta år",
