@@ -14,7 +14,6 @@ GLOBAL_EXCLUDE_LIST = [
   "Mr Bean Live Action (GB)",
   "8 Out Of 10 Cats (GB)",
   "U&Laughs (GB)",
-  "Noovo Ça c’est drôle (CA)",
   "Disney XD",
   "Pluto TV Bud & Terence",
   "Pluto TV John Wayne",
