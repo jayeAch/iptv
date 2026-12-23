@@ -5,6 +5,7 @@
 CATEGORY_EXCLUDE_LIST = [
     "Paranormal",
     "Creators",
+    "Francophone",
     "News",
     "Business",
     "Local News",
