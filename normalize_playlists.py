@@ -959,6 +959,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         the l word
         logo pluto tv
         outflix
+        cinepride
         pluto tv pride
         revry
     """),
