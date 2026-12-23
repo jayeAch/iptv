@@ -1002,6 +1002,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Nature': _words("""
         pbs nature
         terra mater wild
+        evolution earth
         adventure earth
         nat geo
         go wild
@@ -1070,6 +1071,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         pluto tv alien invasion
         alien nation
         ancient aliens
+        mystery tv
         mysteries xplored
         fear zone
         ghost dimension
@@ -1115,6 +1117,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Reality Competition': _words("""
         the amazing race
         fear factor
+        dragons' den
         grænseløst forelsket
         love triangle australia
         vägens hjältar
@@ -1149,6 +1152,9 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Reality TV': _words("""
         reality
         nathan for you
+        hardcore pawn
+        mega machines
+        the mightiest by ctv
         american stories network
         the curse of oak island
         emergency rescue
