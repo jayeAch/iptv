@@ -680,6 +680,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         legacy
         candyjar
         soap
+        un si grand soleil
         wildfire
         nashville
         chicago med
