@@ -990,6 +990,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         film
         films
         cinevault
+        crimeflix
         moviesphere
         cinema
     """),
