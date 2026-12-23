@@ -746,6 +746,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     # French-language channels, any genre. FIRST in PIN_ORDER so 'Noovo Crime' beats True Crime.
     'Francophone': _words("""
         noovo
+        un si grand soleil
         ça c'est drôle
     """),
     # Game shows. Sits above Reality TV so these no longer land there. After Sports/
