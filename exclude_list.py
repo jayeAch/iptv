@@ -22,6 +22,7 @@ GLOBAL_EXCLUDE_LIST = [
   "The Twilight Zone:",
   "The Incredible Hulk",
   "Earth: Final Conflict",
+  "Fail Army",
   "COPS",
   "Continuum",
   "The Librarians",
