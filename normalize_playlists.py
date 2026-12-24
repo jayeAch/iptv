@@ -829,6 +829,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         fearstream
         frightflix
         alfred hitchcock presents
+        universal monsters
         horror
         tales from the crypt
         itn's creatureverse
