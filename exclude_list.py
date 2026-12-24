@@ -199,6 +199,6 @@ GLOBAL_EXCLUDE_LIST = [
   "Reno 911",
   "GREAT Comedy",
   "CBC Comedy",
-  "CVT Laughs",
+  "CTV Laughs",
   "LAFF More",
 ]
