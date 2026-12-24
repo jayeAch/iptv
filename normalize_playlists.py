@@ -286,7 +286,7 @@ NAME_OVERRIDES: dict[str, str] = {
     '&tv': 'International',
     'z one': 'International',
     'merhaba arabic drama': 'International',
-    'filmrise canadian': 'Entertainment
+    'filmrise canadian': 'Entertainment',
 }
 
 # ---------------------------------------------------------------------------
