@@ -15,9 +15,6 @@ CATEGORY_EXCEPTION_LIST = [
     "Jul med familien Bundy",
     "Jul med familjen Bundy",
     "Factual",
-    "World's Most Evil Killers",
-    "The X-Files",
     "Hannibal",
     "Law & Order",
-    "Star Trek",
 ]
