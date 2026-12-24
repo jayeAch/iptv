@@ -3,8 +3,6 @@
 # each channel's display name. The channel is still subject to
 # exclude_list.py's name filter and to dedupe.
 CATEGORY_EXCEPTION_LIST = [
-    "Scream Factory TV",
-    "Screambox TV",
     "Married with Children",
     "Roseanne",
     "Vore værste år",
