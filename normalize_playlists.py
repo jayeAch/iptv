@@ -420,6 +420,9 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         petrolheads
         donut
         mtrspt1
+        fifth gear
+        discovery turbo tv
+        carwow
         mecum
         classic car
         torque
@@ -758,6 +761,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         pluto tv game shows
         funny you should ask
         buzzr
+        who wants to be a millionaire
         deal or no deal
         the cube
         family feud
