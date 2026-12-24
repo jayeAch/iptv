@@ -418,6 +418,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Automotive': _words("""
         top gear
         petrolheads
+        donut
+        mtrspt1
         mecum
         classic car
         torque
@@ -584,6 +586,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         pluto tv comedy
         roar tv
         8 out of 10 cats
+        800 pound gorilla
         the red green channel
         schitt's creek
         mr bean live action
@@ -889,6 +892,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     # "Telemundo Noticias" etc. beat the English-name pins below (csi, cops, sports...).
     'Latino': _words("""
         spanish
+        todo cine
+        wapa+
         camino al cielo
         cubavisión
         archivos forenses
