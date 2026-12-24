@@ -45,4 +45,5 @@ CATEGORY_EXCLUDE_LIST = [
     "Outdoors",
     "Food & Travel",
     "Black Entertainment",
+    "British TV",
 ]
