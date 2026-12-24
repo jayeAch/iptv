@@ -12,6 +12,8 @@ GLOBAL_EXCLUDE_LIST = [
   "21 Jump Street",
   "Disney Channel",
   "In The Heat Of The Night",
+  "Six Million Dollar Man",
+  "The Incredible Hulk",
   "The Twilight Zone",
   "Beyond Belief",
   "Continuum",
