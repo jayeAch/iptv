@@ -51,7 +51,6 @@ CATEGORY_EXCLUDE_LIST = [
     "Food & Travel",
     "Black Entertainment",
     "Movies",
-    "Horror",
     "True Crime",
     "Crime",
     "Sci-Fi",
