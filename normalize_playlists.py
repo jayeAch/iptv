@@ -910,6 +910,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         spanish
         todo cine
         wapa+
+        the walking dead espanol
         camino al cielo
         cubavisión
         archivos forenses
