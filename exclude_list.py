@@ -189,8 +189,6 @@ GLOBAL_EXCLUDE_LIST = [
   "SNL Vault",
   "South Park",
   "Spin City",
-  "Star Trek",
-  "Stargate",
   "Stokes Twins",
   "Taxi",
   "The 4400",
@@ -210,4 +208,5 @@ GLOBAL_EXCLUDE_LIST = [
   "Xumo Free Comedy TV",
   "Your Pretty Face Is Going to Hell",
   "Z Nation",
+  "El Rey Rebel",
 ]
