@@ -827,6 +827,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Horror': _words("""
         dread tv
         walking dead
+        hannibal
         fearstream
         frightflix
         alfred hitchcock presents
