@@ -11,6 +11,10 @@ GLOBAL_EXCLUDE_LIST = [
 # All other entries (alphabetized, case-insensitive, deduplicated)
   "21 Jump Street",
   "Disney Channel",
+  "The Twilight Zone",
+  "Beyond Belief",
+  "Continuum",
+  "Bionic Woman",
   "Mr Bean Live Action (GB)",
   "8 Out Of 10 Cats (GB)",
   "U&Laughs (GB)",
@@ -201,4 +205,5 @@ GLOBAL_EXCLUDE_LIST = [
   "CBC Comedy",
   "LAFF More",
   "CTV Laughs",
+  "Andromeda",
 ]
