@@ -15,6 +15,7 @@ GLOBAL_EXCLUDE_LIST = [
   "8 Out Of 10 Cats (GB)",
   "U&Laughs (GB)",
   "Disney XD",
+  "Bionic Woman",
   "Pluto TV Bud & Terence",
   "Pluto TV John Wayne",
   "Pluto TV Danske klassikere",
