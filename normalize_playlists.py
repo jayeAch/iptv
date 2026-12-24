@@ -285,6 +285,7 @@ NAME_OVERRIDES: dict[str, str] = {
     'rotana aflam+': 'International',
     '&tv': 'International',
     'z one': 'International',
+    'merhaba arabic drama': 'International',
 }
 
 # ---------------------------------------------------------------------------
@@ -828,6 +829,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         dread tv
         walking dead
         hannibal
+        teen wolf
+        from dusk till dawn the series
         fearstream
         frightflix
         alfred hitchcock presents
@@ -1273,6 +1276,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         comet
         the twilight zone
         dark matters
+        the 4400
         mutant x
         unidentified
         andromeda
