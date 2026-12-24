@@ -21,4 +21,5 @@ CATEGORY_EXCEPTION_LIST = [
     "Factual",
     "World's Most Evil Killers",
     "The X-Files",
+    "Hannibal",
 ]
