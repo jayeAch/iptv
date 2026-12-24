@@ -196,4 +196,9 @@ GLOBAL_EXCLUDE_LIST = [
   "800 Pound Gorilla",
   "Sony One | Comedy TV",
   "8 Out of 10 Cats",
+  "Reno 911",
+  "GREAT Comedy",
+  "CBC Comedy",
+  "CVT Laughs",
+  "LAFF More",
 ]
