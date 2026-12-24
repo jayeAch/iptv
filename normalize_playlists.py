@@ -553,6 +553,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         classic tv
         three's company
         tv land
+        sony one | faves
         i love lucy
         dick van dyke
         andy griffith
@@ -1324,7 +1325,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         axs
         fawa
         sec network
-        in depth with graham besinger
+        in depth with graham bensinger
         yes network 
         uefa
         acc
