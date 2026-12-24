@@ -50,4 +50,7 @@ CATEGORY_EXCLUDE_LIST = [
     "Outdoors",
     "Food & Travel",
     "Black Entertainment",
+    "Movies",
+    "Horror",
+    "Sci-Fi",
 ]
