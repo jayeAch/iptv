@@ -1,5 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
+<channel id="6400c228498393000878a9b7-NO">
+        <display-name>Star Trek Movies</display-name>
+        <lcn>351</lcn>
+        <icon src="https://images.pluto.tv/channels/6400c228498393000878a9b7/colorLogoPNG.png" />
+    </channel>
 <channel id="61c1e1e55deef000075aed0c-NO">
         <display-name>Pluto TV Film</display-name>
         <lcn>356</lcn>
@@ -34,6 +39,11 @@
         <display-name>Star Trek The Next Generation</display-name>
         <lcn>634</lcn>
         <icon src="https://images.pluto.tv/channels/6a4270ee50c71f4dc3af2b0f/colorLogoPNG_1782739257443.png" />
+    </channel>
+<channel id="6a427495775f5e0d90f0a3c8-NO">
+        <display-name>Star Trek Enterprise</display-name>
+        <lcn>636</lcn>
+        <icon src="https://images.pluto.tv/channels/6a427495775f5e0d90f0a3c8/colorLogoPNG_1782740162482.png" />
     </channel>
 <channel id="6a427247cdc5ae2dd1174b50-NO">
         <display-name>Star Trek Voyager</display-name>
@@ -80,11 +90,6 @@
         <lcn>682</lcn>
         <icon src="https://images.pluto.tv/channels/61814f38ac1f2100075c8894/colorLogoPNG.png" />
     </channel>
-<channel id="6512d3a0bdcb19000799cc82-NO">
-        <display-name>The Twilight Zone</display-name>
-        <lcn>686</lcn>
-        <icon src="https://images.pluto.tv/channels/6512d3a0bdcb19000799cc82/colorLogoPNG.png" />
-    </channel>
 <channel id="61c1e51354d923000731bf78-NO">
         <display-name>Pluto TV True Crime</display-name>
         <lcn>722</lcn>
@@ -129,6 +134,16 @@
         <display-name>On the Case</display-name>
         <lcn>742</lcn>
         <icon src="https://images.pluto.tv/channels/62cd9f1cda044a00077b8f41/colorLogoPNG.png" />
+    </channel>
+<channel id="6578848a6e4f6a0008741910-NO">
+        <display-name>Crime 360</display-name>
+        <lcn>744</lcn>
+        <icon src="https://images.pluto.tv/channels/6578848a6e4f6a0008741910/colorLogoPNG.png" />
+    </channel>
+<channel id="6578852bcbd0d60008f876d7-NO">
+        <display-name>I Survived</display-name>
+        <lcn>758</lcn>
+        <icon src="https://images.pluto.tv/channels/6578852bcbd0d60008f876d7/colorLogoPNG.png" />
     </channel>
 <channel id="61c1e7f38413090007c640db-NO">
         <display-name>Comedy Central Pluto TV</display-name>
@@ -180,6 +195,11 @@
         <desc>En liten gruppe har gjort opprør mot Kopa Shuko. Da han oppdager at enbærer en halv medaljong om halsen, setter han inn alt på å få tak i den. For den som har begge delen av Double Dragon medaljogen får uovervinnelige krefter..</desc>
         <icon src="https://images.pluto.tv/series/62d10f37521f4a00136449a4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261224221600 +0000" stop="20261225001900 +0000">
+        <title>Star Trek IX: Insurrection</title>
+        <desc>Når mannskapet på Enterprise får vite om føderasjonens plott mot innbyggerne av en unik planet, starter kaptein Picard et åpent opprør.</desc>
+        <icon src="https://images.pluto.tv/series/6437cb9b1a5081001ab632a7/tile_1767825662369.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="69f84f985304e32444f83ed3-NO" start="20261224205830 +0000" stop="20261224223026 +0000">
         <title>The Gate</title>
         <desc>Fjerningen av et gammelt tre i Glens hage avslører et stort og mystisk hull som fører til Porten – et underjordisk kammer fullt av skremmende, demonisk ondskap.</desc>
@@ -194,11 +214,6 @@
         <title>The Cat o' Nine Tails</title>
         <desc>En journalist slår seg sammen med en blind kryssordforfatter for å etterforske en rekke drap knyttet til et lyssky farmasiselskap og hemmelige geneksperimenter. Snart blir de selv morderens neste mål.</desc>
         <icon src="https://images.pluto.tv/series/6ac5fd6b3830afefd5ebd213/tile_1791360364991.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6a426ea9a1c1cd6c590e17e4-NO" start="20261224203500 +0000" stop="20261224212900 +0000">
-        <title>Star Trek: Deep Space Nine: Gjesten</title>
-        <desc>When a tragic accident causes Sisko to vanish before his son's eyes, young Jake begins a lifelong obsession to bring him back.</desc>
-        <icon src="https://images.pluto.tv/series/626f8a97b55dbf0013529961/tile_1767662339167.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6a426ea9a1c1cd6c590e17e4-NO" start="20261224212900 +0000" stop="20261224222300 +0000">
         <title>Star Trek: Deep Space Nine: Den hippokratiske ed</title>
@@ -215,11 +230,6 @@
         <desc>Jadzia Dax must choose between her feelings and the rules of Trill society when she is reunited with the wife of one of Dax's previous hosts.</desc>
         <icon src="https://images.pluto.tv/series/626f8a97b55dbf0013529961/tile_1767662339167.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6a4270ee50c71f4dc3af2b0f-NO" start="20261224203324 +0000" stop="20261224213001 +0000">
-        <title>Star Trek: The Next Generation</title>
-        <desc>After mediating a difficult peace agreement, Captain Picard is encouraged to take a much needed rest on a vacationing planet, where he's visited by a strange race from the future, in search of a dangerous weapon.</desc>
-        <icon src="https://images.pluto.tv/series/6a730ea5cd7852640bf4d1c8/tile_1785925286611.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="6a4270ee50c71f4dc3af2b0f-NO" start="20261224213001 +0000" stop="20261224222638 +0000">
         <title>Star Trek: The Next Generation</title>
         <desc>The Enterprise reaches out to an alien being while dancing around with the Romulans, who want to attack it in an act of vengeance.</desc>
@@ -235,16 +245,6 @@
         <desc>When transporting a dangerous material to the Enterprise, Data is kidnapped and the crew is led to believe he is dead when the shuttlecraft he was piloting explodes enroute.</desc>
         <icon src="https://images.pluto.tv/series/6a730ea5cd7852640bf4d1c8/tile_1785925286611.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6a427247cdc5ae2dd1174b50-NO" start="20261224203217 +0000" stop="20261224212417 +0000">
-        <title>Star Trek: Voyager: Projections</title>
-        <desc>The ship's holographic doctor experiences a world where illusion and reality collide.</desc>
-        <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6a427247cdc5ae2dd1174b50-NO" start="20261224212417 +0000" stop="20261224221617 +0000">
-        <title>Star Trek: Voyager: Elogium</title>
-        <desc>The ship is surrounded by creatures whose presence accelerates Kes’ reproductive process and threatens Voyager's key operating systems.</desc>
-        <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="6a427247cdc5ae2dd1174b50-NO" start="20261224221617 +0000" stop="20261224230817 +0000">
         <title>Star Trek: Voyager: Non Sequitur</title>
         <desc>Ensign Harry Kim awakens on Earth, where he's shocked to learn there's no record of his assignment on Voyager.</desc>
@@ -255,15 +255,20 @@
         <desc>A strange spatial distortion afflicts the ship and has the entire crew literally lost on their own ship.</desc>
         <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6181262dc68b92000780fed2-NO" start="20261224210922 +0000" stop="20261224213422 +0000">
-        <title>Forensic Files: Web of Seduction</title>
-        <desc>When investigators found Bruce Miller dead in the office of his junkyard business, the crime scene was almost pristine. But when a computer forensics expert examined computers owned by the victim's wife and her lover, he found all the evidence needed.</desc>
-        <icon src="https://images.pluto.tv/series/617feadd5eb49a001ae1cdf4/tile_1796335264985.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261224220214 +0000" stop="20261224225525 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Enterprise finds a small craft adrift in space that contains what appears to be a human corpse...one the Sulibans and the Tholians are trying to retrieve.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6181262dc68b92000780fed2-NO" start="20261224213422 +0000" stop="20261224215922 +0000">
-        <title>Forensic Files: Traces of Truth</title>
-        <desc>A mysterious computer crash pushed a thriving manufacturing company to the brink of collapse, jeopardizing hundreds of employees' jobs. Forensic investigators must determine if the crash was the result of a computer defect, human error or sabotage.</desc>
-        <icon src="https://images.pluto.tv/series/617feadd5eb49a001ae1cdf4/tile_1796335264985.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261224225525 +0000" stop="20261224234835 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Archer and Tucker are mistakenly arrested and placed on a prisoner transport vessel bound for the penal colony Canamar.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261224234835 +0000" stop="20261225004146 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Enterprise is swallowed by an otherworldly vessel occupied by noncorporeal creatures who seek to trade consciousnesses with the crew members.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6181262dc68b92000780fed2-NO" start="20261224215922 +0000" stop="20261224222422 +0000">
         <title>Forensic Files: Deadly Curve</title>
@@ -290,11 +295,6 @@
         <desc>A woman is killed while walking her dogs in the woods. Since she has no enemies and her husband has an alibi, police assume it's a hunting accident — until they find a strange letter, allegedly written by the woman before her death.</desc>
         <icon src="https://images.pluto.tv/series/617feadd5eb49a001ae1cdf4/tile_1796335264985.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="61814f38ac1f2100075c8894-NO" start="20261224210427 +0000" stop="20261224215712 +0000">
-        <title>Unsolved Mysteries with Dennis Farina: Episode 14</title>
-        <desc>This episode includes: Strychnine Death, Kidnapped Executive, Murder in Connecticut, Swoops and Squats, Wandering Fishman and Major Lazarus.</desc>
-        <icon src="https://images.pluto.tv/series/655770dbb8262d00137a48f4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="61814f38ac1f2100075c8894-NO" start="20261224215712 +0000" stop="20261224224957 +0000">
         <title>Unsolved Mysteries with Dennis Farina: Episode 15</title>
         <desc>This episode includes: Mystery Robber, Magnetic Attraction (Pts. 1 &amp; 2), Johnny Lee Wilson, Call for Help and Borden House.</desc>
@@ -309,11 +309,6 @@
         <title>Unsolved Mysteries with Dennis Farina: Episode 17</title>
         <desc>This episode includes: Casolaro, Update: Thelma and Louise, Mothman, Elysian Park Treasure, Fatal Flowers and Missing Rainman.</desc>
         <icon src="https://images.pluto.tv/series/655770dbb8262d00137a48f4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="61815067b9802500076e16e0-NO" start="20261224204500 +0000" stop="20261224214400 +0000">
-        <title>The FBI Files: Deadly Stranger</title>
-        <desc>The body of a young woman found burned in a truck launched a manhunt to find her killer. When more bodies began to turn up across the country, the FBI believed the cases were linked. Investigators had a suspect. They just couldn't find him.</desc>
-        <icon src="https://images.pluto.tv/series/61fa86e342817b001a98ba1d/tile_1796423803380.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="61815067b9802500076e16e0-NO" start="20261224214400 +0000" stop="20261224224300 +0000">
         <title>The FBI Files: Manhunt</title>
@@ -330,11 +325,6 @@
         <desc>Beginning in 1990, Europe found itself in the clutches of a serial killer. He became an international outlaw, hopping from country to country to evade capture and to kill again.</desc>
         <icon src="https://images.pluto.tv/series/61fa86e342817b001a98ba1d/tile_1796423803380.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6181511c1e13690007b143c2-NO" start="20261224203100 +0000" stop="20261224212900 +0000">
-        <title>The New Detectives: Trails of Evidence</title>
-        <desc>In criminal investigations, a simple clue can provide the missing link by placing a suspect at a crime scene. Dirt left on shoes, tires or clothes, or even a tiny piece of plastic can pinpoint a crime scene.</desc>
-        <icon src="https://images.pluto.tv/series/61a797ee4b12ef00148fee8c/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="6181511c1e13690007b143c2-NO" start="20261224212900 +0000" stop="20261224222600 +0000">
         <title>The New Detectives: Material Witness</title>
         <desc>Lies and deceit can often throw investigators off the trail of justice. But when hard evidence contradicts a killer's story, police must use the clues to piece together the truth.</desc>
@@ -349,11 +339,6 @@
         <title>The New Detectives: Camera Clues</title>
         <desc>Forensic Photography: Forensic photographers are among the first people at a crime scene, capturing vital clues on film. What do the cameras capture that can't be seen first-hand, and who are the men and women who analyze the camera's clues?</desc>
         <icon src="https://images.pluto.tv/series/61a797ee4b12ef00148fee8c/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="61c1db0391ddd400073badc5-NO" start="20261224204446 +0000" stop="20261224213546 +0000">
-        <title>Star Trek: Deep Space Nine: Dax</title>
-        <desc>Lieutenant Dax's former self is accused of murder.</desc>
-        <icon src="https://images.pluto.tv/series/626f8a97b55dbf0013529961/tile_1767662339167.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="61c1db0391ddd400073badc5-NO" start="20261224213546 +0000" stop="20261224222646 +0000">
         <title>Star Trek: Deep Space Nine: Passasjeren</title>
@@ -380,16 +365,6 @@
         <desc>Kirk leads a party to retrieve a religious relic that was stolen. However, he is faced with sabotage from within the group by someone who doesn't want the relic to be found, which will trigger an intergalactic jihad.</desc>
         <icon src="https://images.pluto.tv/series/6a8fdda028c873c7c41b27da/tile_1788349321763.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="61c1e51354d923000731bf78-NO" start="20261224205242 +0000" stop="20261224211842 +0000">
-        <title>72 Hours: Angel of Death</title>
-        <desc>An angel of mercy turns out to be an angel of death when the number of deaths in an Indiana Intensive Care Unit skyrockets. One astute nurse believes there must be more to this than just natural causes.</desc>
-        <icon src="https://images.pluto.tv/series/62441987d16300001394380f/tile_1796855107868.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="61c1e51354d923000731bf78-NO" start="20261224211842 +0000" stop="20261224221245 +0000">
-        <title>Nurses Who Kill: Chaz Higgs</title>
-        <desc>The murder of American politician Kathy Augustine, who died after being given the paralysing drug succinylcholine by her husband Chaz Higgs, a professional nurse.</desc>
-        <icon src="https://images.pluto.tv/series/63ebb168163e910013711089/tile_1772466841485.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="61c1e51354d923000731bf78-NO" start="20261224221245 +0000" stop="20261224223900 +0000">
         <title>Under Arrest: I'm Under Four Inches</title>
         <desc>Police raid a drug house, vigilantes attack a suspect accused of rape and a man attempts suicide in a vehicle.</desc>
@@ -405,11 +380,6 @@
         <desc>3 police officers were murdered in Shepherds Bush in 1966. After the killing they went on the run and a manhunt ensued. One assailant survived 3 months on the run.</desc>
         <icon src="https://images.pluto.tv/series/6911c3306e0067f40d207def/tile_1782273626038.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="61f957e051cca800076f2358-NO" start="20261224210125 +0000" stop="20261224215225 +0000">
-        <title>Relic Hunter: The Executioner's Mask</title>
-        <desc>Når ansiktet til en modell blir vansiret etter at hun tar på seg masken til en fransk bøddel, vil Sydney og Nigel prøve å finne graven for å snu forbannelsen.</desc>
-        <icon src="https://images.pluto.tv/series/621c97f7e17acd00139bff56/tile_1776072984727.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="61f957e051cca800076f2358-NO" start="20261224215225 +0000" stop="20261224224325 +0000">
         <title>Relic Hunter: The Royal Ring</title>
         <desc>Når British Museum får Sidney og Nigel til å søke på Tudor-nettsteder etter en ring av kong Henry VIII, blir Nigel konfrontert med sin selvsikre pestende eldrebror Preston Bailey.</desc>
@@ -424,11 +394,6 @@
         <title>Relic Hunter: Deadline</title>
         <desc>Allan kommer til Sydney, han har 12 timer før et Necron-virus dreper ham med mindre han leverer Tau til en utpresser som har motgift.</desc>
         <icon src="https://images.pluto.tv/series/621c97f7e17acd00139bff56/tile_1776072984727.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="62cd9f1cda044a00077b8f41-NO" start="20261224203600 +0000" stop="20261224213300 +0000">
-        <title>On the Case: A Slip of Fate</title>
-        <desc>A woman is found clinging to the guardrail of a steep embankment. She tells police a harrowing story; two men had attacked her and her husband at gunpoint and now he is missing. Was it a robbery gone wrong or part of a far more sinister plot?</desc>
-        <icon src="https://images.pluto.tv/series/620e358484ef4e001388e304/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="62cd9f1cda044a00077b8f41-NO" start="20261224213300 +0000" stop="20261224222100 +0000">
         <title>On the Case: The East Area Rapist</title>
@@ -450,11 +415,6 @@
         <desc>In the span of 8 months, 3 young girls are kidnapped from their homes and murdered. When their killer strikes again a young girl's heroic actions solves the case.</desc>
         <icon src="https://images.pluto.tv/series/620e358484ef4e001388e304/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="634690323ce5fa0007c621f2-NO" start="20261224210034 +0000" stop="20261224215229 +0000">
-        <title>48 Hours: The Fight for Melissa</title>
-        <desc>Melissa Calusinski, is a young woman who claims she did not murder 16-month-old Ben Kingan in 2009, while working at a day care center in Lake County, Illinois, despite having confessed to the crime.</desc>
-        <icon src="https://images.pluto.tv/series/6346a4f9f030950013a062f1/tile_1796330166572.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="634690323ce5fa0007c621f2-NO" start="20261224215229 +0000" stop="20261224224426 +0000">
         <title>48 Hours: Show Me the Money</title>
         <desc>48 Hours is television's most popular true-crime series, investigating shocking cases and compelling real-life dramas with journalistic integrity and cutting-edge style.</desc>
@@ -470,11 +430,6 @@
         <desc>48 Hours is television's most popular true-crime series, investigating shocking cases and compelling real-life dramas with journalistic integrity and cutting-edge style.</desc>
         <icon src="https://images.pluto.tv/series/6346a4f9f030950013a062f1/tile_1796330166572.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6426900ea3ade70008ffcb20-NO" start="20261224204500 +0000" stop="20261224215000 +0000">
-        <title>Crime Scene Solvers: The Little Martyrship of A10: The Inass Touloub Affair</title>
-        <desc>On August 11, 1987, the Orléans police discover the bruised corpse of a 4-year-old child behind a guardrail on the A10 motorway.</desc>
-        <icon src="https://images.pluto.tv/series/625540ce8f17ad0013f54988/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="6426900ea3ade70008ffcb20-NO" start="20261224215000 +0000" stop="20261224225200 +0000">
         <title>Crime Scene Solvers: Céline Marchand Case</title>
         <desc>On May 30th 2015 in Sorinières, Yann Machand reports his wife Céline Marchand missing.</desc>
@@ -484,11 +439,6 @@
         <title>Crime Scene Solvers: Victims of a Sadist - Cyril Koskinas Case</title>
         <desc>On July 19th 2004, the naked and tied up body of a woman is recovered in the Ourcq canal in Fresnes-sur-Marne. The victim is impossible to identify.</desc>
         <icon src="https://images.pluto.tv/series/625540ce8f17ad0013f54988/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="64eca23c9c1e390008524ae6-NO" start="20261224210551 +0000" stop="20261224215751 +0000">
-        <title>Norske Krimsaker: Episode 101</title>
-        <desc>Anne Elisabeth Hagen forsvinner sporløst fra sitt hjem høsten 2018. På en rød stol finner ektemann og milliardær, Tom Hagen et trusselbrev og krav om løsepenger.</desc>
-        <icon src="https://images.pluto.tv/series/64f09fb06b9e3e0013387d25/tile_1789054202427.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="64eca23c9c1e390008524ae6-NO" start="20261224215751 +0000" stop="20261224224951 +0000">
         <title>Norske Krimsaker: Episode 102</title>
@@ -505,81 +455,6 @@
         <desc>10. august 2019 opplevde Norge nok et rystende terrorangrep. 21 år gamle Philip Manshaus dreper først sin 17 år gamle stesøster. Bevæpnet, og med uniform går han deretter til angrep mot Al-Noor moskeen i Bærum.</desc>
         <icon src="https://images.pluto.tv/series/64f09fb06b9e3e0013387d25/tile_1789054202427.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224210243 +0000" stop="20261224213037 +0000">
-        <title>The Twilight Zone: The Girl I Married</title>
-        <desc>An attorney and his wife have successful careers. They feel something is lacking in their marriage. Soon, they encounter younger versions of their mates.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224210243 +0000" stop="20261224213037 +0000">
-        <title>The Twilight Zone: The Girl I Married</title>
-        <desc>An attorney and his wife have successful careers. They feel something is lacking in their marriage. Soon, they encounter younger versions of their mates.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224213037 +0000" stop="20261224215739 +0000">
-        <title>The Twilight Zone: The Curious Case of Edgar Witherspoon</title>
-        <desc>A woman tries to get her Uncle Edgar committed, believing that he is senile. The investigating doctor finds Edgar living in an apartment containing all kinds of junk.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224213037 +0000" stop="20261224215739 +0000">
-        <title>The Twilight Zone: The Curious Case of Edgar Witherspoon</title>
-        <desc>A woman tries to get her Uncle Edgar committed, believing that he is senile. The investigating doctor finds Edgar living in an apartment containing all kinds of junk.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224215739 +0000" stop="20261224222448 +0000">
-        <title>The Twilight Zone: Extra Innings</title>
-        <desc>Ex-baseball player Ed Hamler, lame from an injury and forced to retire early is given a 1909 baseball card of a player that looks exactly like him. The card is magical in that he becomes drawn into it and lives out the life of the player in the past.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224215739 +0000" stop="20261224222448 +0000">
-        <title>The Twilight Zone: Extra Innings</title>
-        <desc>Ex-baseball player Ed Hamler, lame from an injury and forced to retire early is given a 1909 baseball card of a player that looks exactly like him. The card is magical in that he becomes drawn into it and lives out the life of the player in the past.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224222448 +0000" stop="20261224225157 +0000">
-        <title>The Twilight Zone: The Crossing</title>
-        <desc>A stressed-out priest repeatedly encounters a station wagon containing a young girl. The car keeps crashing and bursting into flames.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224222448 +0000" stop="20261224225157 +0000">
-        <title>The Twilight Zone: The Crossing</title>
-        <desc>A stressed-out priest repeatedly encounters a station wagon containing a young girl. The car keeps crashing and bursting into flames.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224225157 +0000" stop="20261224231907 +0000">
-        <title>The Twilight Zone: The Hunters</title>
-        <desc>A young boy falls into an undiscovered cave near a housing project. An archeologist studies strange paintings on its walls and then bizarre things begin to happen. Cave items move around and animals are killed and brought into the cave.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224225157 +0000" stop="20261224231907 +0000">
-        <title>The Twilight Zone: The Hunters</title>
-        <desc>A young boy falls into an undiscovered cave near a housing project. An archeologist studies strange paintings on its walls and then bizarre things begin to happen. Cave items move around and animals are killed and brought into the cave.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224231907 +0000" stop="20261224234618 +0000">
-        <title>The Twilight Zone: Dream Me a Life</title>
-        <desc>A man in a retirement home dreams of a woman holding back a monster, and in real life realizes the woman is his cataleptic neighbor.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224231907 +0000" stop="20261224234618 +0000">
-        <title>The Twilight Zone: Dream Me a Life</title>
-        <desc>A man in a retirement home dreams of a woman holding back a monster, and in real life realizes the woman is his cataleptic neighbor.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224234618 +0000" stop="20261225001329 +0000">
-        <title>The Twilight Zone: Memories</title>
-        <desc>A hypnotist who specializes in helping people relive their past lives tries to find her own history. She hypnotizes herself and when she awakens, she learns that everyone can now remember their past lives. They also desperately want to forget them.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224234618 +0000" stop="20261225001329 +0000">
-        <title>The Twilight Zone: Memories</title>
-        <desc>A hypnotist who specializes in helping people relive their past lives tries to find her own history. She hypnotizes herself and when she awakens, she learns that everyone can now remember their past lives. They also desperately want to forget them.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261224204602 +0000" stop="20261224214726 +0000">
-        <title>Star Trek: The Original Series</title>
-        <desc>Kirk is trapped in interphase, while the Enterprise is trapped by a powerful energy web.</desc>
-        <icon src="https://images.pluto.tv/series/6969f419b9f75c652f696d66/tile_1776461041376.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261224214726 +0000" stop="20261224224916 +0000">
         <title>Star Trek: The Original Series</title>
         <desc>After Dr. McCoy helps the leader of a planet populated by people with powerful psionic abilities, they decide to force him to stay by torturing his comrades until he submits.</desc>
@@ -594,11 +469,6 @@
         <title>Star Trek: The Original Series</title>
         <desc>On a planet doomed to destruction, Kirk, Spock, and McCoy become involved with two aliens who use them as laboratory animals in a bizarre series of tests on an alien empath who may be the savior of her planet.</desc>
         <icon src="https://images.pluto.tv/series/6969f419b9f75c652f696d66/tile_1776461041376.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="699c1bd39a3f3bb4887e045e-NO" start="20261224205812 +0000" stop="20261224215724 +0000">
-        <title>Farscape: Farscape: S1 E4 - Throne For A Loss</title>
-        <desc>Rygel is captured and held for ransom by some bounty hunters.</desc>
-        <icon src="https://images.pluto.tv/series/69c26a8b0fb375a670590c4f/tile_1774348940713.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="699c1bd39a3f3bb4887e045e-NO" start="20261224215724 +0000" stop="20261224225635 +0000">
         <title>Farscape: Farscape: S1 E5 - PK Tech Girl</title>
@@ -615,11 +485,6 @@
         <desc>A peacekeeper beacon goes off and Moya has to land on an alien planet to prevent its signal being intercepted and Moya being discovered.</desc>
         <icon src="https://images.pluto.tv/series/69c26a8b0fb375a670590c4f/tile_1774348940713.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="69afeca6ac36b147e7ef33a7-NO" start="20261224205457 +0000" stop="20261224214611 +0000">
-        <title>The 4400</title>
-        <desc>Gary Navarro, a minor league baseball player, finds that he is hearing everyone's unspoken thoughts. His new found ability quickly drives him to the edge of madness.</desc>
-        <icon src="https://images.pluto.tv/series/69a9d149d554a0f20454d54f/tile_1776695041467.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="69afeca6ac36b147e7ef33a7-NO" start="20261224214611 +0000" stop="20261224223724 +0000">
         <title>The 4400</title>
         <desc>Tom and Diana investigate Trent Appelbaum, a 4400 whose saliva causes rapid acceleration of a person's metabolism.</desc>
@@ -634,11 +499,6 @@
         <title>The 4400</title>
         <desc>Maia sees a vision of Jordan Collier's death. Kyle's frightening blackouts are disrupting Tom's personal life. Diana is asked to hand over Maia's diary to NTAC.</desc>
         <icon src="https://images.pluto.tv/series/69a9d149d554a0f20454d54f/tile_1776695041467.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6a0f0de3e022927e1cf74c71-NO" start="20261224210833 +0000" stop="20261224215217 +0000">
-        <title>Mollie Westbrook</title>
-        <desc>In January 2018, 19-year-old gay college student Blaze Bernstein was lured to a California park by former classmate Samuel Woodward, who stabbed him 28 times. Woodward was convicted of hate crime murder in 2024.</desc>
-        <icon src="https://images.pluto.tv/series/6a55047c0bd9448d8128161b/tile_1783956605364.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6a0f0de3e022927e1cf74c71-NO" start="20261224215217 +0000" stop="20261224222921 +0000">
         <title>Rachel Shannon True Crime</title>
@@ -660,11 +520,6 @@
         <desc>A Belize police superintendent is found dead in the water, shot with his own gun. The only witness? A Canadian socialite with ties to one of the country's most powerful families. Her story didn't add up.</desc>
         <icon src="https://images.pluto.tv/series/6a54c7ff6d305c2ad5f76da9/tile_1783941120649.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6a4279a13a96e5056db579a8-NO" start="20261224205606 +0000" stop="20261224215006 +0000">
-        <title>Star Trek: Deep Space Nine</title>
-        <desc>Cast out of Klingon society because of Worf's dishonor, his outcast brother asks Worf to kill him.</desc>
-        <icon src="https://images.pluto.tv/series/626f8a97b55dbf0013529961/tile_1767662339167.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="6a4279a13a96e5056db579a8-NO" start="20261224215006 +0000" stop="20261224224406 +0000">
         <title>Star Trek: Deep Space Nine: Engasjementsregler</title>
         <desc>The Klingon Empire accuses Worf of wantonly destroying a Klingon civilian ship during a battle.</desc>
@@ -680,11 +535,6 @@
         <desc>Odo is forced to return to the homeworld of his people and face judgment for killing one of his own.</desc>
         <icon src="https://images.pluto.tv/series/626f8a97b55dbf0013529961/tile_1767662339167.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6a427cd153ad8a71107749cc-NO" start="20261224210054 +0000" stop="20261224215735 +0000">
-        <title>Star Trek: The Next Generation</title>
-        <desc>The crew is rendered helpless when Picard is kidnapped and forced to go to war with an alien captain.</desc>
-        <icon src="https://images.pluto.tv/series/6a730ea5cd7852640bf4d1c8/tile_1785925286611.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="6a427cd153ad8a71107749cc-NO" start="20261224215735 +0000" stop="20261224225418 +0000">
         <title>Star Trek: The Next Generation</title>
         <desc>Picard and the crew suffer from conflicting emotions when the Enterprise rescues a critically-injured Borg.</desc>
@@ -699,16 +549,6 @@
         <title>Star Trek: The Next Generation</title>
         <desc>After resigning his command to participate in a dangerous secret mission, Captain Picard is taken hostage by the Cardassians.</desc>
         <icon src="https://images.pluto.tv/series/6a730ea5cd7852640bf4d1c8/tile_1785925286611.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="61c1e7f38413090007c640db-NO" start="20261224205213 +0000" stop="20261224212213 +0000">
-        <title>Comedy Central Pluto TV</title>
-        <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
-        <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="61c1e7f38413090007c640db-NO" start="20261224212213 +0000" stop="20261224215213 +0000">
-        <title>Comedy Central Pluto TV</title>
-        <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
-        <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="61c1e7f38413090007c640db-NO" start="20261224215213 +0000" stop="20261224222213 +0000">
         <title>Comedy Central Pluto TV</title>
@@ -735,20 +575,55 @@
         <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
         <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6486e8328e3c0a0008e5686c-NO" start="20261224205758 +0000" stop="20261224212438 +0000">
-        <title>Beavis and Butt-Head: Cyber-Butt / Citizens arrest / Pierced</title>
-        <desc>The school PC gets internet and Stewart helps out friends surf the net / An armed robbery has hilarious consequence / Beavis and Butt-Head get beaten up and inspired to get their ears pierced</desc>
-        <icon src="https://images.pluto.tv/series/65ccad94b65b8700134e8103/tile_1780480081644.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261224220000 +0000" stop="20261224223000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6486e8328e3c0a0008e5686c-NO" start="20261224212438 +0000" stop="20261224215142 +0000">
-        <title>Beavis and Butt-Head: Bus trip / Green thumbs</title>
-        <desc>The class goes on a roadtrip / Beavis and Butt dabble into counterfeit money using a photocopier</desc>
-        <icon src="https://images.pluto.tv/series/65ccad94b65b8700134e8103/tile_1780480081644.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261224223000 +0000" stop="20261224230000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6486e8328e3c0a0008e5686c-NO" start="20261224215142 +0000" stop="20261224221724 +0000">
-        <title>Beavis and Butt-Head: Meet God</title>
-        <desc>Innocent, naive yougsters Beavis &amp; Butt-head are drawn into an insidious religious cult.</desc>
-        <icon src="https://images.pluto.tv/series/65ccad94b65b8700134e8103/tile_1780480081644.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261224230000 +0000" stop="20261224233000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261224233000 +0000" stop="20261225000000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225000000 +0000" stop="20261225003000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261224220000 +0000" stop="20261224223000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261224223000 +0000" stop="20261224230000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261224230000 +0000" stop="20261224233000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261224233000 +0000" stop="20261225000000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225000000 +0000" stop="20261225003000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6486e8328e3c0a0008e5686c-NO" start="20261224221724 +0000" stop="20261224224424 +0000">
         <title>Beavis and Butt-Head: 1-900-BEAVIS / Water Safety</title>
@@ -834,6 +709,21 @@
         <title>Blue Hawaii</title>
         <desc>Moren hans (Angela Lansbury) forventer at han skal stige på firmastigen. Men Elvis vil heller kle seg i Hawaii-skjorte enn dress, så han reiser for å jobbe som turistguide. Elvis er heldig: de første kundene hans er en bil full av søtinger.</desc>
         <icon src="https://images.pluto.tv/series/69afcf8335a559941253aa30/tile_1776926885299.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261224221600 +0000" stop="20261225001900 +0000">
+        <title>Star Trek IX: Insurrection</title>
+        <desc>Når mannskapet på Enterprise får vite om føderasjonens plott mot innbyggerne av en unik planet, starter kaptein Picard et åpent opprør.</desc>
+        <icon src="https://images.pluto.tv/series/6437cb9b1a5081001ab632a7/tile_1767825662369.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225001900 +0000" stop="20261225023000 +0000">
+        <title>Star Trek: Nemesis</title>
+        <desc>Sett kursen mot en galakse med enestående action og eventyr når kaptein Jean-Luc Picard (Patrick Stewart) og hans Starship-mannskap kjempet mot en farlig motstander... Som har en overraskende kobling til Picard!</desc>
+        <icon src="https://images.pluto.tv/series/64427c614f1ca3001a35bb1f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225023000 +0000" stop="20261225050700 +0000">
+        <title>Star Trek I: The Motion Picture</title>
+        <desc>Når et uidentifisert romvesen ødelegger tre kraftfulle Klingon-kryssere, vender kaptein James T. Kirk (William Shatner) tilbake til det nylig ombyggede U.S.S. Enterprise(tm) for å ta kommandoen.</desc>
+        <icon src="https://images.pluto.tv/series/6437babbc6f09e001bc2c1e6/tile_1767866380516.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="69f84f985304e32444f83ed3-NO" start="20261224234258 +0000" stop="20261225015006 +0000">
         <title>The Cat o' Nine Tails</title>
@@ -934,6 +824,31 @@
         <title>Star Trek: Voyager: Maneuvers</title>
         <desc>The theft of a transporter module by Kazon forces thrusts Chakotay into an explosive confrontation with his traitorous former lover Seska.</desc>
         <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261224234835 +0000" stop="20261225004146 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Enterprise is swallowed by an otherworldly vessel occupied by noncorporeal creatures who seek to trade consciousnesses with the crew members.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225004146 +0000" stop="20261225013457 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Archer stands accused before a Klingon tribunal charged for conspiring against the Empire, a crime that could land him a lifetime sentence on Rura Penthe.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225013457 +0000" stop="20261225022808 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>While Enterprise investigates a planetary phenomenon, Mayweather takes the opportunity to visit the cargo ship where he was born and raised.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225022808 +0000" stop="20261225032117 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Enterprise is asked to evacuate a group of Denobulan geologists from a world that has been taken over by a militant faction.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225032117 +0000" stop="20261225041427 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Enterprise encounters a race called the Vissians who feature a third sex of "cogenitors" who are treated as second-class citizens.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6181262dc68b92000780fed2-NO" start="20261224234022 +0000" stop="20261225000522 +0000">
         <title>Forensic Files: Hunter or Hunted</title>
@@ -1275,101 +1190,6 @@
         <desc>På kvelden 1. nyttårsdag i 2012 utløses trygghetsalarmen hjemme hos 98 år gamle Hilda Feste. Da hjemmetjenesten rykker ut blir de vitne til en grufull hendelse. Politiet starter umiddelbart opp jakten på gjerningsmannen.</desc>
         <icon src="https://images.pluto.tv/series/64f09fb06b9e3e0013387d25/tile_1789054202427.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261224234618 +0000" stop="20261225001329 +0000">
-        <title>The Twilight Zone: Memories</title>
-        <desc>A hypnotist who specializes in helping people relive their past lives tries to find her own history. She hypnotizes herself and when she awakens, she learns that everyone can now remember their past lives. They also desperately want to forget them.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225001329 +0000" stop="20261225004038 +0000">
-        <title>The Twilight Zone: The Hellgramite Method</title>
-        <desc>An alcoholic goes through an extremely painful and potentially deadly cure for his drinking problem. He has to choose which is more important - the bottle or his life.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225001329 +0000" stop="20261225004038 +0000">
-        <title>The Twilight Zone: The Hellgramite Method</title>
-        <desc>An alcoholic goes through an extremely painful and potentially deadly cure for his drinking problem. He has to choose which is more important - the bottle or his life.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225004038 +0000" stop="20261225010749 +0000">
-        <title>The Twilight Zone: Our Selina is Dying</title>
-        <desc>A young woman, Debra, comes to live with her mysterious family, including the dying patriarch Selena. After Selena clutches Debra's hand firmly leaving an odd spot on it, Debra begins to age very fast while Selena rejuvenates.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225004038 +0000" stop="20261225010749 +0000">
-        <title>The Twilight Zone: Our Selina is Dying</title>
-        <desc>A young woman, Debra, comes to live with her mysterious family, including the dying patriarch Selena. After Selena clutches Debra's hand firmly leaving an odd spot on it, Debra begins to age very fast while Selena rejuvenates.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225010749 +0000" stop="20261225013458 +0000">
-        <title>The Twilight Zone: The Call</title>
-        <desc>A lonely man accidentally phones the wrong number and finds an intriguing female to whom he grows attached. When she refuses to meet him, he investigates and finds the phone in a museum next to the statue of a woman.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225010749 +0000" stop="20261225013458 +0000">
-        <title>The Twilight Zone: The Call</title>
-        <desc>A lonely man accidentally phones the wrong number and finds an intriguing female to whom he grows attached. When she refuses to meet him, he investigates and finds the phone in a museum next to the statue of a woman.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225013458 +0000" stop="20261225020208 +0000">
-        <title>The Twilight Zone: The Trance</title>
-        <desc>A scam artist purports to channel the spirit of Delos, a former inhabitant of Atlantis. Together with a partner, he makes a living off of it.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225013458 +0000" stop="20261225020208 +0000">
-        <title>The Twilight Zone: The Trance</title>
-        <desc>A scam artist purports to channel the spirit of Delos, a former inhabitant of Atlantis. Together with a partner, he makes a living off of it.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225020208 +0000" stop="20261225022919 +0000">
-        <title>The Twilight Zone: Acts of Terror</title>
-        <desc>A woman terrorized by her abusive husband finds some small consolation in a statue of a dog given to her by her sympathetic sister</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225020208 +0000" stop="20261225022919 +0000">
-        <title>The Twilight Zone: Acts of Terror</title>
-        <desc>A woman terrorized by her abusive husband finds some small consolation in a statue of a dog given to her by her sympathetic sister</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225022919 +0000" stop="20261225025629 +0000">
-        <title>The Twilight Zone: Twenty-Twenty Vision</title>
-        <desc>Newly promoted bank loan officer Warren Cribbens cracks his eyeglasses and discovers he can see the future through them. Faced with seeing the future of the farmers whose farms he must foreclose on, Warren can't bring himself to foreclose.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225022919 +0000" stop="20261225025629 +0000">
-        <title>The Twilight Zone: Twenty-Twenty Vision</title>
-        <desc>Newly promoted bank loan officer Warren Cribbens cracks his eyeglasses and discovers he can see the future through them. Faced with seeing the future of the farmers whose farms he must foreclose on, Warren can't bring himself to foreclose.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225025629 +0000" stop="20261225032340 +0000">
-        <title>The Twilight Zone: There Was an Old Woman</title>
-        <desc>A writer of children's books gives a book to a sick young fan. Later, she starts hearing the sound of children in her house.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225025629 +0000" stop="20261225032340 +0000">
-        <title>The Twilight Zone: There Was an Old Woman</title>
-        <desc>A writer of children's books gives a book to a sick young fan. Later, she starts hearing the sound of children in her house.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225032340 +0000" stop="20261225035051 +0000">
-        <title>The Twilight Zone: The Trunk</title>
-        <desc>A young man at a motel discovers an empty trunk that grants any wishes. He uses it for popularity, but at a party he discovers who his true friends are.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225032340 +0000" stop="20261225035051 +0000">
-        <title>The Twilight Zone: The Trunk</title>
-        <desc>A young man at a motel discovers an empty trunk that grants any wishes. He uses it for popularity, but at a party he discovers who his true friends are.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225035051 +0000" stop="20261225041801 +0000">
-        <title>The Twilight Zone: Appointment on route 17</title>
-        <desc>After finishing a heart transplant, a man finds his personality has changed. He also discovers that he has a strange attraction to a waitress at a road diner.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225035051 +0000" stop="20261225041801 +0000">
-        <title>The Twilight Zone: Appointment on route 17</title>
-        <desc>After finishing a heart transplant, a man finds his personality has changed. He also discovers that he has a strange attraction to a waitress at a road diner.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261224235106 +0000" stop="20261225005255 +0000">
         <title>Star Trek: The Original Series</title>
         <desc>On a planet doomed to destruction, Kirk, Spock, and McCoy become involved with two aliens who use them as laboratory animals in a bizarre series of tests on an alien empath who may be the savior of her planet.</desc>
@@ -1580,6 +1400,96 @@
         <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
         <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225000000 +0000" stop="20261225003000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225003000 +0000" stop="20261225010000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225010000 +0000" stop="20261225013000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225013000 +0000" stop="20261225020000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225020000 +0000" stop="20261225023000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225023000 +0000" stop="20261225030000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225030000 +0000" stop="20261225033000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225033000 +0000" stop="20261225040000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225040000 +0000" stop="20261225043000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225000000 +0000" stop="20261225003000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225003000 +0000" stop="20261225010000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225010000 +0000" stop="20261225013000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225013000 +0000" stop="20261225020000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225020000 +0000" stop="20261225023000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225023000 +0000" stop="20261225030000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225030000 +0000" stop="20261225033000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225033000 +0000" stop="20261225040000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225040000 +0000" stop="20261225043000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="6486e8328e3c0a0008e5686c-NO" start="20261224235222 +0000" stop="20261225001946 +0000">
         <title>Beavis and Butt-Head: They're Coming to Take Me Away, Huh Huh (aka Psychiatrist)/ Jump!</title>
         <desc>Beavis and Butt-head pass all their Rorscach tests. / Beavis and Butt-head inadvertently stop a suicide.</desc>
@@ -1710,6 +1620,21 @@
         <desc>Paris, Texas er antagelig Wim Wenders mest kjente, kritikerroste og suksessfulle film, belønnet med flere internasjonale priser inkludert Gullpalmen i Cannes i 1984. Filmen forteller historien om Travis, en mann fortapt i sitt eget private helvete.</desc>
         <icon src="https://images.pluto.tv/series/65b3c8f3a40ff7001395559e/tile_1767837506462.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225023000 +0000" stop="20261225050700 +0000">
+        <title>Star Trek I: The Motion Picture</title>
+        <desc>Når et uidentifisert romvesen ødelegger tre kraftfulle Klingon-kryssere, vender kaptein James T. Kirk (William Shatner) tilbake til det nylig ombyggede U.S.S. Enterprise(tm) for å ta kommandoen.</desc>
+        <icon src="https://images.pluto.tv/series/6437babbc6f09e001bc2c1e6/tile_1767866380516.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225050700 +0000" stop="20261225071500 +0000">
+        <title>Star Trek II: The Wrath of Khan</title>
+        <desc>Det er 2200-tallet. Føderasjonens U.S.S. Enterprise er på et treningsoppdrag og det virker som om admiral James T. Kirk (William Shatner) er resignert på at inspeksjonen kan bli den siste romferden i sin karriere. Men Khan er tilbake.</desc>
+        <icon src="https://images.pluto.tv/series/64351397559c07001ab13cc6/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225071500 +0000" stop="20261225092000 +0000">
+        <title>Star Trek 3 - Jakten På Spock</title>
+        <desc>Admiral Kirks seier over Khan og dannelsen av Genesis-planeten er tomme seiere. Spock er død og McCoy drives uforklarlig mot galskap. Så gir et overraskelsesbesøk fra Sarek, Spocks far, en forbløffende avsløring.</desc>
+        <icon src="https://images.pluto.tv/series/6437bd981a5081001ab6078a/tile_1767829925970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="69f84f985304e32444f83ed3-NO" start="20261225033352 +0000" stop="20261225052133 +0000">
         <title>The Night Of The Hunter</title>
         <desc>Robert Mitchum stars in an unforgettable role as a psychopathic preacher in relentless pursuit of two children who have their dead father's stolen fortune hidden in a doll.  Shelley Winters co-stars.</desc>
@@ -1809,6 +1734,36 @@
         <title>Star Trek: Voyager: Meld</title>
         <desc>Unable to come up with a logical motive for a shipboard murder, Tuvok performs a mind-meld with the perpetrator that brings out Tuvok's "killer instinct."</desc>
         <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225032117 +0000" stop="20261225041427 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Enterprise encounters a race called the Vissians who feature a third sex of "cogenitors" who are treated as second-class citizens.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225041427 +0000" stop="20261225050738 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>An arctic research team discovers debris from an alien vessel buried in a glacier along with the bodies of two cybernetically enhanced humanoids.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225050738 +0000" stop="20261225060049 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>While Enterprise is investigating a nebula, Archer hears that A.G. Robinson, his old rival in the early days of the NX test program, has died.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225060049 +0000" stop="20261225065358 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>A Tellarite bounty hunter captures Archer intending to turn him over to the Klingons for a substantial reward.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225065358 +0000" stop="20261225074709 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>When a probe from an unknown alien source unleashes a devastating assault upon Earth, Enterprise is first recalled to Earth, then sent to search for the perpetrators.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225074709 +0000" stop="20261225083956 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Captain Archer and his crew set out to gain information about the mysterious and antagonistic Xindi race.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6181262dc68b92000780fed2-NO" start="20261225035022 +0000" stop="20261225041522 +0000">
         <title>Forensic Files: The Financial Downfall</title>
@@ -2145,101 +2100,6 @@
         <desc>Tidlig på 90-tallet rystes den norske befolkningen av flere kirkebranner. I 1993 blir Øystein Aarseth funnet død i en trappeoppgang i Oslo. Politiet retter søkelyset mot enkelte personer i black-metal-miljøet. En av disse er Varg Vikernes.</desc>
         <icon src="https://images.pluto.tv/series/64f09fb06b9e3e0013387d25/tile_1789054202427.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225035051 +0000" stop="20261225041801 +0000">
-        <title>The Twilight Zone: Appointment on route 17</title>
-        <desc>After finishing a heart transplant, a man finds his personality has changed. He also discovers that he has a strange attraction to a waitress at a road diner.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225041801 +0000" stop="20261225044511 +0000">
-        <title>The Twilight Zone: The Cold Equations</title>
-        <desc>A rescue pilot on the frontiers of space is faced with unpleasant prospects when he finds an innocent stowaway on his ship.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225041801 +0000" stop="20261225044511 +0000">
-        <title>The Twilight Zone: The Cold Equations</title>
-        <desc>A rescue pilot on the frontiers of space is faced with unpleasant prospects when he finds an innocent stowaway on his ship.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225044511 +0000" stop="20261225051221 +0000">
-        <title>The Twilight Zone: Stranger in Possum Meadows</title>
-        <desc>A young boy playing in a field meets an old man who is really an alien collecting specimens to bring back to his planet.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225044511 +0000" stop="20261225051221 +0000">
-        <title>The Twilight Zone: Stranger in Possum Meadows</title>
-        <desc>A young boy playing in a field meets an old man who is really an alien collecting specimens to bring back to his planet.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225051221 +0000" stop="20261225053923 +0000">
-        <title>The Twilight Zone: Street of Shadows</title>
-        <desc>While taking a walk in a wealthy neighborhood, an unemployed man living in a shelter experiences an unusual transformation</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225051221 +0000" stop="20261225053923 +0000">
-        <title>The Twilight Zone: Street of Shadows</title>
-        <desc>While taking a walk in a wealthy neighborhood, an unemployed man living in a shelter experiences an unusual transformation</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225053923 +0000" stop="20261225060633 +0000">
-        <title>The Twilight Zone: Something in the Walls</title>
-        <desc>A doctor arrives at his new job in a sanitarium. He discovers the case of a woman who is terribly frightened of things that appear on her walls.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225053923 +0000" stop="20261225060633 +0000">
-        <title>The Twilight Zone: Something in the Walls</title>
-        <desc>A doctor arrives at his new job in a sanitarium. He discovers the case of a woman who is terribly frightened of things that appear on her walls.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225060633 +0000" stop="20261225063341 +0000">
-        <title>The Twilight Zone: Room 2426</title>
-        <desc>Martin Decker is confined to a special room for acts and thoughts against the state. They want the formula for a weapon he does not want to reveal. Escape for Martin comes from the mind.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225060633 +0000" stop="20261225063341 +0000">
-        <title>The Twilight Zone: Room 2426</title>
-        <desc>Martin Decker is confined to a special room for acts and thoughts against the state. They want the formula for a weapon he does not want to reveal. Escape for Martin comes from the mind.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225063341 +0000" stop="20261225070052 +0000">
-        <title>The Twilight Zone: The Mind of Simon Foster</title>
-        <desc>In an impoverished future, Simon Foster goes to a pawnshop to sell some personal items to raise money for rent. The shop owner offers to buy some of his memories. In Simon Foster's life, what could be possibly be valuable?</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225063341 +0000" stop="20261225070052 +0000">
-        <title>The Twilight Zone: The Mind of Simon Foster</title>
-        <desc>In an impoverished future, Simon Foster goes to a pawnshop to sell some personal items to raise money for rent. The shop owner offers to buy some of his memories. In Simon Foster's life, what could be possibly be valuable?</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225070052 +0000" stop="20261225072802 +0000">
-        <title>The Twilight Zone: The Wall</title>
-        <desc>A U.S. military experiment opens a portal to an unknown place. After sending through one team, the Army calls upon a career soldier to investigate, where he finds an idyllic planet. He has to decide whether to stay or go back to his old life.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225070052 +0000" stop="20261225072802 +0000">
-        <title>The Twilight Zone: The Wall</title>
-        <desc>A U.S. military experiment opens a portal to an unknown place. After sending through one team, the Army calls upon a career soldier to investigate, where he finds an idyllic planet. He has to decide whether to stay or go back to his old life.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225072802 +0000" stop="20261225075510 +0000">
-        <title>The Twilight Zone: Cat and Mouse</title>
-        <desc>A shy woman finds that a cat is actually a cursed "Casanova." She falls for the man but finds that her Prince Charming is actually a scoundrel.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225072802 +0000" stop="20261225075510 +0000">
-        <title>The Twilight Zone: Cat and Mouse</title>
-        <desc>A shy woman finds that a cat is actually a cursed "Casanova." She falls for the man but finds that her Prince Charming is actually a scoundrel.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225075510 +0000" stop="20261225082220 +0000">
-        <title>The Twilight Zone: Rendezvous in a Dark Place</title>
-        <desc>An old woman with an obsession with death attends funerals for entertainment. One night when an injured thief breaks into her home, she lets him die and waits for Death to come and collect him.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225075510 +0000" stop="20261225082220 +0000">
-        <title>The Twilight Zone: Rendezvous in a Dark Place</title>
-        <desc>An old woman with an obsession with death attends funerals for entertainment. One night when an injured thief breaks into her home, she lets him die and waits for Death to come and collect him.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261225035830 +0000" stop="20261225050018 +0000">
         <title>Star Trek: The Original Series</title>
         <desc>Kirk beams down on a diplomatic mission. He finds himself on an Enterprise where all the crew has vanished, and only a mysterious woman resides.</desc>
@@ -2445,6 +2305,96 @@
         <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
         <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225040000 +0000" stop="20261225043000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225043000 +0000" stop="20261225050000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225050000 +0000" stop="20261225053000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225053000 +0000" stop="20261225060000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225060000 +0000" stop="20261225063000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225063000 +0000" stop="20261225070000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225070000 +0000" stop="20261225073000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225073000 +0000" stop="20261225080000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225080000 +0000" stop="20261225083000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225040000 +0000" stop="20261225043000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225043000 +0000" stop="20261225050000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225050000 +0000" stop="20261225053000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225053000 +0000" stop="20261225060000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225060000 +0000" stop="20261225063000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225063000 +0000" stop="20261225070000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225070000 +0000" stop="20261225073000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225073000 +0000" stop="20261225080000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225080000 +0000" stop="20261225083000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="6486e8328e3c0a0008e5686c-NO" start="20261225034026 +0000" stop="20261225040412 +0000">
         <title>Mike Judge's Beavis &amp; Butt-Head: Det farligste spillet / Beinjegerne</title>
         <desc>For å hindre den andre i å legge hånden i en bolle varmtvann så man tisser i buksa, holder guttene seg våkne i flere dager./ Beavis og Butt-Head bygger et dinosaurskjelett av bein fra en BBQ.</desc>
@@ -2570,6 +2520,21 @@
         <desc>Gene Barry og Ann Robinson er blant menneskene som blir fascinert når en meteorlignende gjenstand faller ned ... men passasjerene er definitivt ikke vennligsinnede.</desc>
         <icon src="https://images.pluto.tv/series/651acce805bcdf001ac165ad/tile_1773157681601.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225071500 +0000" stop="20261225092000 +0000">
+        <title>Star Trek 3 - Jakten På Spock</title>
+        <desc>Admiral Kirks seier over Khan og dannelsen av Genesis-planeten er tomme seiere. Spock er død og McCoy drives uforklarlig mot galskap. Så gir et overraskelsesbesøk fra Sarek, Spocks far, en forbløffende avsløring.</desc>
+        <icon src="https://images.pluto.tv/series/6437bd981a5081001ab6078a/tile_1767829925970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225092000 +0000" stop="20261225112600 +0000">
+        <title>Star Trek V: The Final Frontier</title>
+        <desc>Mannskapet på Federation-skipet Enterprise tilkalles til Nimbus III, Planeten for intergalaktisk fred. De skal forhandle over en bortføring, men får vite at kidnapperen er en slektning av Spock.</desc>
+        <icon src="https://images.pluto.tv/series/6437c1c0a659cb001a7d279c/tile_1767814204318.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225112600 +0000" stop="20261225133600 +0000">
+        <title>Star Trek VI: The Undiscovered Country</title>
+        <desc>Etter årevis med krig, nærmer Federation og Klingon-imperiet seg en fredssamling når et Klingon-skip nesten blir ødelagt i et tilsynelatende angrep fra Enterprise. Begge verdener forbereder seg på det som kan bli deres dødeligste møte så langt.</desc>
+        <icon src="https://images.pluto.tv/series/6437c498fe0679001a643c97/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="69f84f985304e32444f83ed3-NO" start="20261225065645 +0000" stop="20261225083719 +0000">
         <title>Night Tide</title>
         <desc>Johnny, a sailor on leave from the Navy, sees Mora at a nightclub and is infatuated with her.  As she warms up to him, he begins to suspect she is not human and soon discovers her secret.</desc>
@@ -2669,6 +2634,31 @@
         <title>Star Trek: Voyager: Investigations</title>
         <desc>Neelix helps smoke out the crewmember who has been passing Federation secrets to the Kazon.</desc>
         <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225074709 +0000" stop="20261225083956 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Captain Archer and his crew set out to gain information about the mysterious and antagonistic Xindi race.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225083956 +0000" stop="20261225093306 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Enterprise starts experiencing effects of the spatial distortions pervading the Delphic Expanse and falls victim to predatory aliens.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225093306 +0000" stop="20261225102613 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>On a mission to investigate an abandoned Xindi vessel on a jungle planet, Archer, Reed and Hoshi succumb to a virus that mutates them into a primal life form.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225102613 +0000" stop="20261225111923 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>The NX-01 gets closer to a showdown with the Xindi when Captain Archer takes on an enigmatic passenger: a beautiful slave named Rajiin.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225111923 +0000" stop="20261225121231 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>When Enterprise responds to a distress call from a Vulcan ship stranded in the Delphic Expanse, Archer and his boarding team are attacked by insane zombie-like Vulcans.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6181262dc68b92000780fed2-NO" start="20261225075922 +0000" stop="20261225082322 +0000">
         <title>Forensic Files: Double Cross</title>
@@ -2990,71 +2980,6 @@
         <desc>Marit Ødegaard jobber på en veikro ikke langt fra svenskegrensen. En oktoberdag i 2000 dukker hun ikke opp på jobb. Kort tid etter blir Marit funnet drept i hjemmet sitt</desc>
         <icon src="https://images.pluto.tv/series/64f09fb06b9e3e0013387d25/tile_1789054202427.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225075510 +0000" stop="20261225082220 +0000">
-        <title>The Twilight Zone: Rendezvous in a Dark Place</title>
-        <desc>An old woman with an obsession with death attends funerals for entertainment. One night when an injured thief breaks into her home, she lets him die and waits for Death to come and collect him.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225082220 +0000" stop="20261225084931 +0000">
-        <title>The Twilight Zone: Many, Many Monkeys</title>
-        <desc>An epidemic breaks out and many people are struck blind. Something more happens, however: People have become cold and heartless toward each other</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225082220 +0000" stop="20261225084931 +0000">
-        <title>The Twilight Zone: Many, Many Monkeys</title>
-        <desc>An epidemic breaks out and many people are struck blind. Something more happens, however: People have become cold and heartless toward each other</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225084931 +0000" stop="20261225091641 +0000">
-        <title>The Twilight Zone: Love Is Blind</title>
-        <desc>A man plotting to murder his wife's lover meets a blind singer who seems to know all about his plans.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225084931 +0000" stop="20261225091641 +0000">
-        <title>The Twilight Zone: Love Is Blind</title>
-        <desc>A man plotting to murder his wife's lover meets a blind singer who seems to know all about his plans.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225091641 +0000" stop="20261225094352 +0000">
-        <title>The Twilight Zone: Crazy as a Soup Sandwich</title>
-        <desc>A man sells his soul to a demon for some racing tips. After being terrified by the demon he goes for help from the criminal boss he borrowed the track money from</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225091641 +0000" stop="20261225094352 +0000">
-        <title>The Twilight Zone: Crazy as a Soup Sandwich</title>
-        <desc>A man sells his soul to a demon for some racing tips. After being terrified by the demon he goes for help from the criminal boss he borrowed the track money from</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225094352 +0000" stop="20261225101054 +0000">
-        <title>The Twilight Zone: Special Service</title>
-        <desc>A man finds that his life has been on TV for the past five years</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225094352 +0000" stop="20261225101054 +0000">
-        <title>The Twilight Zone: Special Service</title>
-        <desc>A man finds that his life has been on TV for the past five years</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225101054 +0000" stop="20261225111024 +0000">
-        <title>The Twilight Zone: Her Pilgrim Soul/I of Newton</title>
-        <desc>Two scientists named Kevin and Daniel are experimenting with a holographic device/ A mathematics professor accidentally makes a bargain with the devil and has to figure a way out.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225101054 +0000" stop="20261225111024 +0000">
-        <title>The Twilight Zone: Her Pilgrim Soul/I of Newton</title>
-        <desc>Two scientists named Kevin and Daniel are experimenting with a holographic device/ A mathematics professor accidentally makes a bargain with the devil and has to figure a way out.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225111024 +0000" stop="20261225120936 +0000">
-        <title>The Twilight Zone: Shatterday/A Little Peace and Quiet</title>
-        <desc>A man named Peter Jay Novins accidentally dials his home phone number, and it's answered by Peter Jay Novins/A harried housewife finds a medallion that gives her the power to freeze time</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225111024 +0000" stop="20261225120936 +0000">
-        <title>The Twilight Zone: Shatterday/A Little Peace and Quiet</title>
-        <desc>A man named Peter Jay Novins accidentally dials his home phone number, and it's answered by Peter Jay Novins/A harried housewife finds a medallion that gives her the power to freeze time</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261225070403 +0000" stop="20261225080554 +0000">
         <title>Star Trek: The Original Series</title>
         <desc>While seeking a cure for a fever ravaging the Enterprise, Kirk and Spock encounter Flint, a hermit-like Earthman, and his beautiful young ward.</desc>
@@ -3280,6 +3205,96 @@
         <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
         <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225080000 +0000" stop="20261225083000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225083000 +0000" stop="20261225090000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225090000 +0000" stop="20261225093000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225093000 +0000" stop="20261225100000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225100000 +0000" stop="20261225103000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225103000 +0000" stop="20261225110000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225110000 +0000" stop="20261225113000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225113000 +0000" stop="20261225120000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225120000 +0000" stop="20261225123000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225080000 +0000" stop="20261225083000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225083000 +0000" stop="20261225090000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225090000 +0000" stop="20261225093000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225093000 +0000" stop="20261225100000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225100000 +0000" stop="20261225103000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225103000 +0000" stop="20261225110000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225110000 +0000" stop="20261225113000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225113000 +0000" stop="20261225120000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225120000 +0000" stop="20261225123000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="6486e8328e3c0a0008e5686c-NO" start="20261225075508 +0000" stop="20261225081825 +0000">
         <title>Mike Judge's Beavis &amp; Butt-Head: Nektet service / Balleskvis</title>
         <desc>Beavis prøver yogabukser og får dem ikke av. / Guttene oppdager at de har rett til å nekte service til kunder på Burger World.</desc>
@@ -3420,6 +3435,21 @@
         <desc>Clark Gable plays Jim Gannon, a school-of-hard-knocks newspaperman who despises journalism schools, until he sees who's doing the teaching.</desc>
         <icon src="https://images.pluto.tv/series/66990ac817101c0013f1f7fb/tile_1773157681646.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225112600 +0000" stop="20261225133600 +0000">
+        <title>Star Trek VI: The Undiscovered Country</title>
+        <desc>Etter årevis med krig, nærmer Federation og Klingon-imperiet seg en fredssamling når et Klingon-skip nesten blir ødelagt i et tilsynelatende angrep fra Enterprise. Begge verdener forbereder seg på det som kan bli deres dødeligste møte så langt.</desc>
+        <icon src="https://images.pluto.tv/series/6437c498fe0679001a643c97/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225133600 +0000" stop="20261225155400 +0000">
+        <title>Star Trek VII: Generations</title>
+        <desc>Picards eneste håp for fremtiden er Nexus... og en legendarisk kaptein fra fortiden.</desc>
+        <icon src="https://images.pluto.tv/series/6437c774c6f09e001bc2e9cc/tile_1767815742502.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225155400 +0000" stop="20261225180000 +0000">
+        <title>Star Trek: First Contact</title>
+        <desc>Etter en episk kamp mot borgene (cybernetisk forsterkede livsformer), følger kaptein Picard og hans besetning borgene tilbake til 2000-tallet for å hindre at de endrer jordens tidslinje og den første utenomjordiske kontakten.</desc>
+        <icon src="https://images.pluto.tv/series/64353b0eb6e5cf001a25fbdc/tile_1767761132610.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="69f84f985304e32444f83ed3-NO" start="20261225111301 +0000" stop="20261225124501 +0000">
         <title>Dark Star NO</title>
         <desc>Det er midten av 2000-tallet, og mennesket har utforsket hele solsystemet. Kolonister har forlatt jorden for å finne nye hjem i universet. Det væpnede romskipet "Dark Star" skal bane vei for alle de fredelige kolonistene.</desc>
@@ -3514,6 +3544,36 @@
         <title>Star Trek: Voyager: Resolutions</title>
         <desc>After contracting a deadly virus, Janeway and Chakotay are forced into exile on a planet that shields them from the effects of the fatal disease.</desc>
         <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225111923 +0000" stop="20261225121231 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>When Enterprise responds to a distress call from a Vulcan ship stranded in the Delphic Expanse, Archer and his boarding team are attacked by insane zombie-like Vulcans.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225121231 +0000" stop="20261225130540 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>A powerful telepath makes contact with Hoshi and offers to help Enterprise find the Xindi... for a price.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225130540 +0000" stop="20261225135829 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Archer, Reed and Major Hayes infiltrate a Xindi-Sloth industrial colony to learn more about the weapon of mass destruction that will be used against Earth.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225135829 +0000" stop="20261225145136 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>A spatial distortion leaves Archer unable to form any new long-term memories. Years in the future, he wakes up one morning and is stunned to learn the outcome of the human-Xindi conflict.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225145136 +0000" stop="20261225154444 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>When a settlement of humans living a 19th-century Western lifestyle is discovered on a Delphic Expanse planet, Archer and crew set out to learn how they got there.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225154444 +0000" stop="20261225163753 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>When Trip suffers a catastrophic injury, his only hope for survival is a transplant from a "mimetic simbiote" which Phlox grows from one of his exotic creatures.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6181262dc68b92000780fed2-NO" start="20261225113622 +0000" stop="20261225120022 +0000">
         <title>Forensic Files: Calculated Coincidence</title>
@@ -3845,51 +3905,6 @@
         <desc>I 2007 kommer en mann og hans mor inn på politistasjonen i Bergen for å underrette om at hans kone, Dung Tran Larsen, har vært savnet i en uke. Hva skjedde egentlig med Dung?</desc>
         <icon src="https://images.pluto.tv/series/64f09fb06b9e3e0013387d25/tile_1789054202427.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225111024 +0000" stop="20261225120936 +0000">
-        <title>The Twilight Zone: Shatterday/A Little Peace and Quiet</title>
-        <desc>A man named Peter Jay Novins accidentally dials his home phone number, and it's answered by Peter Jay Novins/A harried housewife finds a medallion that gives her the power to freeze time</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225120936 +0000" stop="20261225130913 +0000">
-        <title>The Twilight Zone: Gramma/Personal Demons/Cold Reading</title>
-        <desc>A young boy cares for his grandmother, confronting fears to step up/A screenwriter with writer's block is haunted by unseen creatures/Actors in a radio play realize their words manifest reality.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225120936 +0000" stop="20261225130913 +0000">
-        <title>The Twilight Zone: Gramma/Personal Demons/Cold Reading</title>
-        <desc>A young boy cares for his grandmother, confronting fears to step up/A screenwriter with writer's block is haunted by unseen creatures/Actors in a radio play realize their words manifest reality.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225130913 +0000" stop="20261225140840 +0000">
-        <title>The Twilight Zone: Wordplay/Dreams For Sale/Chameleon</title>
-        <desc>A salesman stunned as others speak jumbled English/A woman's picnic fantasy shattered/A shuttle returns with an unusual find.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225130913 +0000" stop="20261225140840 +0000">
-        <title>The Twilight Zone: Wordplay/Dreams For Sale/Chameleon</title>
-        <desc>A salesman stunned as others speak jumbled English/A woman's picnic fantasy shattered/A shuttle returns with an unusual find.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225140840 +0000" stop="20261225150809 +0000">
-        <title>The Twilight Zone: Healer/Children's Zoo/Kentucky Rye</title>
-        <desc>Jackie steals a healing stone but loses his way/A girl's zoo visit transforms her parents' relationship/Bob enters a strange bar post-accident.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225140840 +0000" stop="20261225150809 +0000">
-        <title>The Twilight Zone: Healer/Children's Zoo/Kentucky Rye</title>
-        <desc>Jackie steals a healing stone but loses his way/A girl's zoo visit transforms her parents' relationship/Bob enters a strange bar post-accident.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225150809 +0000" stop="20261225160642 +0000">
-        <title>The Twilight Zone: Little Boy Lost/Wish Bank/Nightcrawlers</title>
-        <desc>Photographer faces dilemma &amp; encounters familiar boy/Janice gets lamp with wish restrictions/Trooper's diner stop unveils vet's nightmares.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225150809 +0000" stop="20261225160642 +0000">
-        <title>The Twilight Zone: Little Boy Lost/Wish Bank/Nightcrawlers</title>
-        <desc>Photographer faces dilemma &amp; encounters familiar boy/Janice gets lamp with wish restrictions/Trooper's diner stop unveils vet's nightmares.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261225111124 +0000" stop="20261225121303 +0000">
         <title>Star Trek: The Original Series</title>
         <desc>Kirk, Spock, and McCoy enter a time portal and get stuck in the past on a planet about to be consumed by a nova.</desc>
@@ -4105,6 +4120,96 @@
         <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
         <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225120000 +0000" stop="20261225123000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225123000 +0000" stop="20261225130000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225130000 +0000" stop="20261225133000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225133000 +0000" stop="20261225140000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225140000 +0000" stop="20261225143000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225143000 +0000" stop="20261225150000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225150000 +0000" stop="20261225153000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225153000 +0000" stop="20261225160000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225160000 +0000" stop="20261225163000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225120000 +0000" stop="20261225123000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225123000 +0000" stop="20261225130000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225130000 +0000" stop="20261225133000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225133000 +0000" stop="20261225140000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225140000 +0000" stop="20261225143000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225143000 +0000" stop="20261225150000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225150000 +0000" stop="20261225153000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225153000 +0000" stop="20261225160000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225160000 +0000" stop="20261225163000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="6486e8328e3c0a0008e5686c-NO" start="20261225115921 +0000" stop="20261225122607 +0000">
         <title>Beavis and Butt-Head: Follow me / Nothing happening / Take a lap</title>
         <desc>Beavis starts mimicing Butt-Head / A quiet day in Highland, Texas / Our duo enrolls in a fitness class</desc>
@@ -4230,6 +4335,21 @@
         <desc>En gjeng tyver samles i et trygt hus etter et ran, men en detektiv er på sporet deres.</desc>
         <icon src="https://images.pluto.tv/series/6937d70063142c96a9fde60c/tile_1765267387477.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225155400 +0000" stop="20261225180000 +0000">
+        <title>Star Trek: First Contact</title>
+        <desc>Etter en episk kamp mot borgene (cybernetisk forsterkede livsformer), følger kaptein Picard og hans besetning borgene tilbake til 2000-tallet for å hindre at de endrer jordens tidslinje og den første utenomjordiske kontakten.</desc>
+        <icon src="https://images.pluto.tv/series/64353b0eb6e5cf001a25fbdc/tile_1767761132610.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225180000 +0000" stop="20261225200300 +0000">
+        <title>Star Trek IX: Insurrection</title>
+        <desc>Når mannskapet på Enterprise får vite om føderasjonens plott mot innbyggerne av en unik planet, starter kaptein Picard et åpent opprør.</desc>
+        <icon src="https://images.pluto.tv/series/6437cb9b1a5081001ab632a7/tile_1767825662369.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225200300 +0000" stop="20261225221400 +0000">
+        <title>Star Trek: Nemesis</title>
+        <desc>Sett kursen mot en galakse med enestående action og eventyr når kaptein Jean-Luc Picard (Patrick Stewart) og hans Starship-mannskap kjempet mot en farlig motstander... Som har en overraskende kobling til Picard!</desc>
+        <icon src="https://images.pluto.tv/series/64427c614f1ca3001a35bb1f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="69f84f985304e32444f83ed3-NO" start="20261225142017 +0000" stop="20261225160113 +0000">
         <title>The Raven (1963)</title>
         <desc>The sorcerer Craven learns from fellow magician Dr. Bedlo that his supposedly dead wife is alive and living at the castle of master sorcerer Dr. Scarabus. The film is presented without local subtitles.</desc>
@@ -4334,6 +4454,31 @@
         <title>Star Trek: Voyager: The Swarm</title>
         <desc>While the crew battles a swarm of alien ships, Kes struggles to stop the Doctor's memory circuits from deteriorating.</desc>
         <icon src="https://images.pluto.tv/series/6278c3119f694b001375a44a/tile_1767674965509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225154444 +0000" stop="20261225163753 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>When Trip suffers a catastrophic injury, his only hope for survival is a transplant from a "mimetic simbiote" which Phlox grows from one of his exotic creatures.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225163753 +0000" stop="20261225173101 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Archer and T'Pol travel back in time to 2004 Detroit to stop a Xindi plot.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225173101 +0000" stop="20261225182410 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Religious zealots hijack Enterprise to use it as a weapon against the enemies of their faith.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225182410 +0000" stop="20261225191649 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>An Andorian ship led by Commander Shran arrives in the Delphic Expanse to help Enterprise hone in on the Xindi superweapon.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225191649 +0000" stop="20261225200956 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Archer finds himself face-to-face with Degra, the designer of the Xindi superweapon, and tries to trick him into revealing its location.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="6181262dc68b92000780fed2-NO" start="20261225153622 +0000" stop="20261225160022 +0000">
         <title>Forensic Files: As Fault</title>
@@ -4670,71 +4815,6 @@
         <desc>13. desember 2008 skjer det som omtales som den verste brannen i Oslo siden krigen, i Urtegata på Grønland. Det ble fort mistenkt at brannen var påsatt.</desc>
         <icon src="https://images.pluto.tv/series/64f09fb06b9e3e0013387d25/tile_1789054202427.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225150809 +0000" stop="20261225160642 +0000">
-        <title>The Twilight Zone: Little Boy Lost/Wish Bank/Nightcrawlers</title>
-        <desc>Photographer faces dilemma &amp; encounters familiar boy/Janice gets lamp with wish restrictions/Trooper's diner stop unveils vet's nightmares.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225160642 +0000" stop="20261225163356 +0000">
-        <title>The Twilight Zone: Ye Gods</title>
-        <desc>Cupid arrives in the modern world. A love spell for his target does not work as well as he hopes.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225160642 +0000" stop="20261225163356 +0000">
-        <title>The Twilight Zone: Ye Gods</title>
-        <desc>Cupid arrives in the modern world. A love spell for his target does not work as well as he hopes.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225163356 +0000" stop="20261225170018 +0000">
-        <title>The Twilight Zone: If She Dies</title>
-        <desc>A year after his wife died a man is involved in a car accident that leaves his young daughter in a coma. On his way home the man has a vision.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225163356 +0000" stop="20261225170018 +0000">
-        <title>The Twilight Zone: If She Dies</title>
-        <desc>A year after his wife died a man is involved in a car accident that leaves his young daughter in a coma. On his way home the man has a vision.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225170018 +0000" stop="20261225175950 +0000">
-        <title>The Twilight Zone: Examination Day/A Message From Charity</title>
-        <desc>In the far future, twelve-year-old Dickie must take the government intelligence test/A 16-year old in 1985 finds himself in telepathic contact with a girl in 1700. Her knowledge of the future gets her accused of being a witch.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225170018 +0000" stop="20261225175950 +0000">
-        <title>The Twilight Zone: Examination Day/A Message From Charity</title>
-        <desc>In the far future, twelve-year-old Dickie must take the government intelligence test/A 16-year old in 1985 finds himself in telepathic contact with a girl in 1700. Her knowledge of the future gets her accused of being a witch.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225175950 +0000" stop="20261225185914 +0000">
-        <title>The Twilight Zone: Teacher's Aide/Paladin of the Lost Hour</title>
-        <desc>A teacher on a violent and gang-infested high school has trouble controlling her students/A Vietnam vet named Billy saves an old man named Gaspar from a mugging at a cemetery.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225175950 +0000" stop="20261225185914 +0000">
-        <title>The Twilight Zone: Teacher's Aide/Paladin of the Lost Hour</title>
-        <desc>A teacher on a violent and gang-infested high school has trouble controlling her students/A Vietnam vet named Billy saves an old man named Gaspar from a mugging at a cemetery.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225185914 +0000" stop="20261225195852 +0000">
-        <title>The Twilight Zone: Act Break/The Burning Man/Dealer's Choice</title>
-        <desc>Landlord pesters Maury, whose partner dies. Maury wishes for Shakespeare as partner, travels back in time/Woman encounters odd hitchhiker/Poker game newcomer raises suspicion with repeated card draws.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225185914 +0000" stop="20261225195852 +0000">
-        <title>The Twilight Zone: Act Break/The Burning Man/Dealer's Choice</title>
-        <desc>Landlord pesters Maury, whose partner dies. Maury wishes for Shakespeare as partner, travels back in time/Woman encounters odd hitchhiker/Poker game newcomer raises suspicion with repeated card draws.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225195852 +0000" stop="20261225202605 +0000">
-        <title>The Twilight Zone: Wong's Lost and Found Emporium</title>
-        <desc>David Wong searches for something he lost. He seeks the Lost and Found Emporium where he finds others looking for their lost items.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225195852 +0000" stop="20261225202605 +0000">
-        <title>The Twilight Zone: Wong's Lost and Found Emporium</title>
-        <desc>David Wong searches for something he lost. He seeks the Lost and Found Emporium where he finds others looking for their lost items.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261225153505 +0000" stop="20261225163641 +0000">
         <title>Star Trek: The Original Series</title>
         <desc>A powerful teenage boy wreaks havoc aboard the U.S.S. Enterprise.</desc>
@@ -4940,6 +5020,96 @@
         <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
         <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225160000 +0000" stop="20261225163000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225163000 +0000" stop="20261225170000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225170000 +0000" stop="20261225173000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225173000 +0000" stop="20261225180000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225180000 +0000" stop="20261225183000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225183000 +0000" stop="20261225190000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225190000 +0000" stop="20261225193000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225193000 +0000" stop="20261225200000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225200000 +0000" stop="20261225203000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225160000 +0000" stop="20261225163000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225163000 +0000" stop="20261225170000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225170000 +0000" stop="20261225173000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225173000 +0000" stop="20261225180000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225180000 +0000" stop="20261225183000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225183000 +0000" stop="20261225190000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225190000 +0000" stop="20261225193000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225193000 +0000" stop="20261225200000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225200000 +0000" stop="20261225203000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
 <programme channel="6486e8328e3c0a0008e5686c-NO" start="20261225155721 +0000" stop="20261225162349 +0000">
         <title>Beavis and Butt-Head: Choke / Career day</title>
         <desc>Eating chicken can be hazardous / Later they go out on work experience as security guards</desc>
@@ -5035,6 +5205,21 @@
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/63dbe80f60bc8f0008aa7c78/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225180000 +0000" stop="20261225200300 +0000">
+        <title>Star Trek IX: Insurrection</title>
+        <desc>Når mannskapet på Enterprise får vite om føderasjonens plott mot innbyggerne av en unik planet, starter kaptein Picard et åpent opprør.</desc>
+        <icon src="https://images.pluto.tv/series/6437cb9b1a5081001ab632a7/tile_1767825662369.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225200300 +0000" stop="20261225221400 +0000">
+        <title>Star Trek: Nemesis</title>
+        <desc>Sett kursen mot en galakse med enestående action og eventyr når kaptein Jean-Luc Picard (Patrick Stewart) og hans Starship-mannskap kjempet mot en farlig motstander... Som har en overraskende kobling til Picard!</desc>
+        <icon src="https://images.pluto.tv/series/64427c614f1ca3001a35bb1f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6400c228498393000878a9b7-NO" start="20261225221400 +0000" stop="20261226000000 +0000">
+        <title>Star Trek Movies</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6400c228498393000878a9b7/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    </programme>
 <programme channel="69f84f985304e32444f83ed3-NO" start="20261225192054 +0000" stop="20261225205835 +0000">
         <title>Troll</title>
         <desc>When an evil troll named Torok attempts to bring about cataclysmic changes that will forever erase mankind, an ancient sorceress and a young boy join forces to stop him before he can carry out his diabolical plan.</desc>
@@ -5094,6 +5279,21 @@
         <title>Star Trek: Voyager</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6a427247cdc5ae2dd1174b50/featuredImage_1782739789622.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225191649 +0000" stop="20261225200956 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>Archer finds himself face-to-face with Degra, the designer of the Xindi superweapon, and tries to trick him into revealing its location.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225200956 +0000" stop="20261225210234 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>As Archer tries to unravel the mystery of a rescued alien, long-simmering feelings explode among his senior officers.</desc>
+        <icon src="https://images.pluto.tv/series/6a8ee480e92f473633a5a42c/tile_1787749713935.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6a427495775f5e0d90f0a3c8-NO" start="20261225210234 +0000" stop="20261226000000 +0000">
+        <title>Star Trek: Enterprise</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6a427495775f5e0d90f0a3c8/featuredImage_1782740162482.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     </programme>
 <programme channel="6181262dc68b92000780fed2-NO" start="20261225193622 +0000" stop="20261225200022 +0000">
         <title>Forensic Files: Sign of the Crime</title>
@@ -5275,36 +5475,6 @@
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/64eca23c9c1e390008524ae6/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225195852 +0000" stop="20261225202605 +0000">
-        <title>The Twilight Zone: Wong's Lost and Found Emporium</title>
-        <desc>David Wong searches for something he lost. He seeks the Lost and Found Emporium where he finds others looking for their lost items.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225202605 +0000" stop="20261225205316 +0000">
-        <title>The Twilight Zone: Dead Woman's Shoes</title>
-        <desc>Shy Maddie finds a pair of shoes and after trying them on is possessed by the vengeful spirit of a rich murdered woman.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225202605 +0000" stop="20261225205316 +0000">
-        <title>The Twilight Zone: Dead Woman's Shoes</title>
-        <desc>Shy Maddie finds a pair of shoes and after trying them on is possessed by the vengeful spirit of a rich murdered woman.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225205316 +0000" stop="20261225215256 +0000">
-        <title>The Twilight Zone: The Shadow Man/The Uncle Devil Show/Opening Day</title>
-        <desc>Boy finds solace in deal with Shadow Man/Video tricks bewilder parents/Lovers plot in Twilight Zone, facing ironic twist.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225205316 +0000" stop="20261225215256 +0000">
-        <title>The Twilight Zone: The Shadow Man/The Uncle Devil Show/Opening Day</title>
-        <desc>Boy finds solace in deal with Shadow Man/Video tricks bewilder parents/Lovers plot in Twilight Zone, facing ironic twist.</desc>
-        <icon src="https://images.pluto.tv/series/65a678f8b2cbaf0013eb2f44/tile_1776980178026.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="6512d3a0bdcb19000799cc82-NO" start="20261225215256 +0000" stop="20261226000000 +0000">
-        <title>The Twilight Zone</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/6512d3a0bdcb19000799cc82/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
-    </programme>
 <programme channel="693addd62bf6cf7414c4b2fc-NO" start="20261225194130 +0000" stop="20261225204303 +0000">
         <title>Star Trek: The Original Series</title>
         <desc>The Enterprise picks up a intergalactic conman, Harry Mudd, and three incredibly beautiful women who harbor a dark secret.</desc>
@@ -5419,6 +5589,46 @@
         <title>Comedy Central Pluto TV</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/61c1e7f38413090007c640db/featuredImage_1785752387924.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225200000 +0000" stop="20261225203000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225203000 +0000" stop="20261225210000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225210000 +0000" stop="20261225213000 +0000">
+        <title>Crime 360</title>
+        <desc>Crime 360 er din ultimate kilde for ekte krim med prisbelønte etterforskningsserier og historier om de som aldri ga opp og kjempet for rettferdigheten.</desc>
+        <icon src="https://images.pluto.tv/series/679c84c2c070cf0008369e50/tile_1784653192760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578848a6e4f6a0008741910-NO" start="20261225213000 +0000" stop="20261226000000 +0000">
+        <title>Crime 360</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6578848a6e4f6a0008741910/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225200000 +0000" stop="20261225203000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225203000 +0000" stop="20261225210000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225210000 +0000" stop="20261225213000 +0000">
+        <title>I Survived</title>
+        <desc>Lær den sjokkerende sannheten om utenomjordiske vesener på planeten Jorden og bli med Pluto TV mens vi søker etter svar på mange mysterier knyttet til liv utenfor vårt eget solsystem.</desc>
+        <icon src="https://images.pluto.tv/series/660404da8590b40008f1b4c8/tile_1784653197023.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    </programme>
+<programme channel="6578852bcbd0d60008f876d7-NO" start="20261225213000 +0000" stop="20261226000000 +0000">
+        <title>I Survived</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6578852bcbd0d60008f876d7/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     </programme>
 <programme channel="6486e8328e3c0a0008e5686c-NO" start="20261225193522 +0000" stop="20261225200216 +0000">
         <title>Beavis and Butt-Head: Radio Sweethearts / The Great Cornholio</title>
