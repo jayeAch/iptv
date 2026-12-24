@@ -283,6 +283,8 @@ NAME_OVERRIDES: dict[str, str] = {
     'stiletto': 'International',
     'til julefrokost hos r8dio': 'Christmas',
     'rotana aflam+': 'International',
+    '&tv': 'International',
+    'z one': 'International',
 }
 
 # ---------------------------------------------------------------------------
@@ -502,6 +504,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     'Business': _words("""
         bloomberg
         bnn bloomberg
+        valuetainment
         cnbc
         fox business
         yahoo finance
@@ -615,6 +618,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         cagney & lacey
         rookie blue
         sony one | thriller tv
+        thriller tv sony
         third watch
         nash bridges
         the practice
