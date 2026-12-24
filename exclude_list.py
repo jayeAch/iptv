@@ -11,6 +11,7 @@ GLOBAL_EXCLUDE_LIST = [
 # All other entries (alphabetized, case-insensitive, deduplicated)
   "21 Jump Street",
   "Disney Channel",
+  "In The Heat Of The Night",
   "The Twilight Zone",
   "Beyond Belief",
   "Continuum",
