@@ -830,6 +830,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         dread tv
         walking dead
         hannibal
+        supernatural
         teen wolf
         from dusk till dawn the series
         fearstream
@@ -1436,17 +1437,12 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
     # Fictional supernatural series. After Paranormal ('Long Island Medium', 'Ghost Hunters'
     # stay there) and above Sci-Fi/Drama/Comedy. Bare 'medium'/'angel' are NAME_OVERRIDES.
     'Supernatural Drama': _words("""
-        supernatural
         highway to heaven
-        from dusk till dawn: the series
         charmed
         ghost whisperer
         touched by an angel
         sabrina the teenage witch
-        van helsing
-        teen wolf
         beauty and the beast
-        the 4400
         medium
     """),
     # Tabloid / daytime talk. Judge shows and late night are not included.
