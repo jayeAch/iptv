@@ -192,4 +192,8 @@ GLOBAL_EXCLUDE_LIST = [
   "Xumo Free Comedy TV",
   "Your Pretty Face Is Going to Hell",
   "El Rey Rebel",
+  "Mr.Bean",
+  "800 Pound Gorilla",
+  "Sony One | Comedy TV",
+  "8 Out of 10 Cats",
 ]
