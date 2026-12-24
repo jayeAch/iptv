@@ -5,6 +5,7 @@
 CATEGORY_EXCEPTION_LIST = [
     "Married with Children",
     "Roseanne",
+    "Nip/Tuck",
     "Vore værste år",
     "Våra värsta år",
     "MADtv",
