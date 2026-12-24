@@ -591,6 +591,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         according to jim
         pluto tv comedy
         roar tv
+        fail army
         8 out of 10 cats
         800 pound gorilla
         the red green channel
@@ -646,6 +647,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         mrbeast
         fgteev
         w3
+        creator television
         joe media
         quantum makers
         ssundee
@@ -741,6 +743,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         no reservations
         destination america
         food network
+        bizarre foods
         tastemade
         emeril lagasse
         nordic cookery
@@ -1188,7 +1191,9 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         xtreme caution
         mega machines
         the mightiest by ctv
+        hotel inspector
         american stories network
+        cash in the attic
         the curse of oak island
         emergency rescue
         a&e alaska state troopers
@@ -1316,7 +1321,8 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         mex 1
         axs
         fawa
-        sec network 
+        sec network
+        in depth with graham besinger
         yes network 
         uefa
         acc
