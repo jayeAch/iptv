@@ -52,7 +52,6 @@ CATEGORY_EXCLUDE_LIST = [
     "Black Entertainment",
     "Movies",
     "Horror",
-    "Sci-Fi",
     "True Crime",
     "Crime",
 ]
