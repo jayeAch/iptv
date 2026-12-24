@@ -53,4 +53,5 @@ CATEGORY_EXCLUDE_LIST = [
     "Movies",
     "Horror",
     "Sci-Fi",
+    "True Crime",
 ]
