@@ -20,4 +20,6 @@ CATEGORY_EXCEPTION_LIST = [
     "World's Most Evil Killers",
     "The X-Files",
     "Hannibal",
+    "Law & Order",
+    "Star Trek",
 ]
