@@ -378,6 +378,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         avatar
         one piece
         crunchyroll
+        dungeons & dragons
         retrocrush
         inazuma
         yu-gi-oh
