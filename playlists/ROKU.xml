@@ -20,6 +20,11 @@
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/16722bc43ef05012afa2297def830266/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1774448547651_RokuChannel_FilmRiseMysteries_HUD_Logo_260x147.png"/>
     <lcn>2509</lcn>
   </channel>
+<channel id="add7a09bd437e6598057a7c7fc55a81d">
+    <display-name>First 48</display-name>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/add7a09bd437e6598057a7c7fc55a81d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1746567479217_The_First_48_by_AE_HUD_Center_Align_Light_Gray_260x147.png"/>
+    <lcn>2652</lcn>
+  </channel>
 <channel id="ebb810a8868251f18ac64056834c749a">
     <display-name>FilmRise True Crime</display-name>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ebb810a8868251f18ac64056834c749a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766001493945_RokuChannel_FilmRiseTrueCrime_HUD_Logo_260x147.png"/>
@@ -241,12 +246,6 @@
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b707a522645157f09f709d0111a96227/images/gracenote/assets/p159840_v_h10_aa.jpg"/>
     <rating system="Motion Picture Association of America">PG13</rating>
   </programme>
-<programme channel="be3c81de355c56f89cbf99301735cfd2" start="20261224200500 +0000" stop="20261224222000 +0000">
-    <title>A Match Made at Christmas</title>
-    <desc>Holly and Chris aren't a likely pair, but Holly's all-knowing great-aunt "matches" them up.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/cf6555e40a1c54cea025c21a8f7b78c1/rokuFeed/assets/e70f8b99cd625c269a45bb52a31862bb.jpg"/>
-    <rating system="USA Parental Rating">TVPG</rating>
-  </programme>
 <programme channel="be3c81de355c56f89cbf99301735cfd2" start="20261224222000 +0000" stop="20261225000500 +0000">
     <title>Finding Christmas</title>
     <desc>A teen takes a treacherous journey to learn the meaning of Christmas, sacrifice and true love.</desc>
@@ -446,6 +445,12 @@
     <desc>Holiday spirits visit a single father (Tom Arnold) who has boycotted Christmas since his wife left.</desc>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/cd0fd9dec67d566ab54127f213e81b0f/rokuFeed/assets/aabbde121ea35c988de052d14a0e41ff.jpg"/>
     <rating system="USA Parental Rating">TVPG</rating>
+  </programme>
+<programme channel="be3c81de355c56f89cbf99301735cfd2" start="20261226223000 +0000" stop="20261227001500 +0000">
+    <title>Coming Home for Christmas</title>
+    <desc>A young woman wants to reunite her estranged family for the holidays.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5fb9093063925eb58c8112733d60ee16/images/gracenote/assets/p10313539_v_h10_aa.jpg"/>
+    <rating system="USA Parental Rating">TV14</rating>
   </programme>
 <programme channel="349e0f0840cf21b888bff327b41a2413" start="20261224214858 +0000" stop="20261224232447 +0000">
     <title>I Trapped the Devil</title>
@@ -735,13 +740,13 @@
     <episode-num system="onscreen">S03E06</episode-num>
     <rating system="Motion Picture Association of America">UR</rating>
   </programme>
-<programme channel="16722bc43ef05012afa2297def830266" start="20261224213904 +0000" stop="20261224223954 +0000">
-    <title>The New Detectives</title>
-    <sub-title>The New Detectives</sub-title>
-    <desc>The intrusion of technology into everyday life is advantageous to detectives.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c4df68f5f0d954fcacc27f708945396d/rokuFeed/assets/ccc763a1d18e59e18236eb7a027c077f.jpeg"/>
-    <episode-num system="onscreen">S04E07</episode-num>
-    <rating system="USA Parental Rating">TV14</rating>
+<programme channel="349e0f0840cf21b888bff327b41a2413" start="20261226230814 +0000" stop="20261227000943 +0000">
+    <title>Creepshow</title>
+    <sub-title>Creepshow</sub-title>
+    <desc>Cassie is chased by a monster and is forced to endanger a kind stranger when she asks for help.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8bd304a107ba5d9ea9b2606c0fc07249/rokuFeed/assets/6ec0997ccb775c61abc4b015c3b2abfd.jpg"/>
+    <episode-num system="onscreen">S04E01</episode-num>
+    <rating system="Motion Picture Association of America">UR</rating>
   </programme>
 <programme channel="16722bc43ef05012afa2297def830266" start="20261224223954 +0000" stop="20261224234139 +0000">
     <title>The New Detectives</title>
@@ -1127,12 +1132,484 @@
     <episode-num system="onscreen">S05E12</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
-<programme channel="ebb810a8868251f18ac64056834c749a" start="20261224221519 +0000" stop="20261224230629 +0000">
-    <title>Britain's Most Evil Killers</title>
-    <sub-title>Britain's Most Evil Killers</sub-title>
-    <desc>Steven Grieveson murdered four teenage boys in 1994 in his reign as the Sunderland Strangler.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/fe5e5c0a1eee5f4fa246677016931489/images/gracenote/assets/p13824281_b_h10_av.jpg"/>
-    <episode-num system="onscreen">S02E08</episode-num>
+<programme channel="16722bc43ef05012afa2297def830266" start="20261226231425 +0000" stop="20261227001107 +0000">
+    <title>The New Detectives</title>
+    <sub-title>The New Detectives</sub-title>
+    <desc>Arson investigators glean important clues from scorched rubble.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c4df68f5f0d954fcacc27f708945396d/rokuFeed/assets/ccc763a1d18e59e18236eb7a027c077f.jpeg"/>
+    <episode-num system="onscreen">S05E13</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261224230000 +0000" stop="20261224235122 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Detectives follow up on solid leads that go nowhere, then discover a motive they never expected.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E13</episode-num>
+    <rating system="USA Parental Rating">TVMA</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261224235122 +0000" stop="20261225004247 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A man is shot to death while visiting his son; a home invasion may have been a contract killing.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E12</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225004247 +0000" stop="20261225013209 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Cleveland detectives probe the case of a bullied teen who was shot and killed outside a library.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S14E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225013209 +0000" stop="20261225022122 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A shooting victim is found in a Dallas field; a man is killed while trying to stop a fight.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S13E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225022122 +0000" stop="20261225031413 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A 24-year-old father of two is shot in the street; a 27-year-old man is found dead in a field.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225031413 +0000" stop="20261225040711 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tulsa, Okla., man gunned down in broad daylight; a man shot eight times in his own home.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225040711 +0000" stop="20261225050000 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tennessee family is attacked by a home intruder; a severed head is found in the Everglades.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E13</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225050000 +0000" stop="20261225055123 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Detectives follow up on solid leads that go nowhere, then discover a motive they never expected.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E13</episode-num>
+    <rating system="USA Parental Rating">TVMA</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225055123 +0000" stop="20261225064247 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A man is shot to death while visiting his son; a home invasion may have been a contract killing.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E12</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225064247 +0000" stop="20261225073210 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Cleveland detectives probe the case of a bullied teen who was shot and killed outside a library.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S14E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225073210 +0000" stop="20261225082123 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A shooting victim is found in a Dallas field; a man is killed while trying to stop a fight.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S13E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225082123 +0000" stop="20261225091414 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A 24-year-old father of two is shot in the street; a 27-year-old man is found dead in a field.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225091414 +0000" stop="20261225100712 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tulsa, Okla., man gunned down in broad daylight; a man shot eight times in his own home.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225100712 +0000" stop="20261225110001 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tennessee family is attacked by a home intruder; a severed head is found in the Everglades.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E13</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225110001 +0000" stop="20261225115123 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Detectives follow up on solid leads that go nowhere, then discover a motive they never expected.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E13</episode-num>
+    <rating system="USA Parental Rating">TVMA</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225115123 +0000" stop="20261225124248 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A man is shot to death while visiting his son; a home invasion may have been a contract killing.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E12</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225124248 +0000" stop="20261225133211 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Cleveland detectives probe the case of a bullied teen who was shot and killed outside a library.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S14E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225133211 +0000" stop="20261225142124 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A shooting victim is found in a Dallas field; a man is killed while trying to stop a fight.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S13E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225142124 +0000" stop="20261225151414 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A 24-year-old father of two is shot in the street; a 27-year-old man is found dead in a field.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225151414 +0000" stop="20261225160712 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tulsa, Okla., man gunned down in broad daylight; a man shot eight times in his own home.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225160712 +0000" stop="20261225170001 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tennessee family is attacked by a home intruder; a severed head is found in the Everglades.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E13</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225170001 +0000" stop="20261225175124 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Detectives follow up on solid leads that go nowhere, then discover a motive they never expected.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E13</episode-num>
+    <rating system="USA Parental Rating">TVMA</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225175124 +0000" stop="20261225184248 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A man is shot to death while visiting his son; a home invasion may have been a contract killing.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E12</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225184248 +0000" stop="20261225193211 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Cleveland detectives probe the case of a bullied teen who was shot and killed outside a library.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S14E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225193211 +0000" stop="20261225202124 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A shooting victim is found in a Dallas field; a man is killed while trying to stop a fight.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S13E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225202124 +0000" stop="20261225211415 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A 24-year-old father of two is shot in the street; a 27-year-old man is found dead in a field.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225202124 +0000" stop="20261225211415 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A 24-year-old father of two is shot in the street; a 27-year-old man is found dead in a field.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225211415 +0000" stop="20261225220713 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tulsa, Okla., man gunned down in broad daylight; a man shot eight times in his own home.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225220713 +0000" stop="20261225230000 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A Tennessee family is attacked by a home intruder; a severed head is found in the Everglades.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E13</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225230000 +0000" stop="20261225235118 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A woman and two young boys are tortured before being brutally murdered.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261225235118 +0000" stop="20261226004242 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>An innocent bystander protecting a young woman is gunned down.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S20E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226004242 +0000" stop="20261226013205 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Dallas detectives investigate a beloved man found dead in his apartment on a bed of broken glass.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S12E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226013205 +0000" stop="20261226022323 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A mother is shot in her car; cousins are gunned down while relaxing on their grandmother's porch.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E16</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226022323 +0000" stop="20261226031441 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>In every trial, the prosecution and the defense present two different stories.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226031441 +0000" stop="20261226040815 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A high-school senior is shot to death and stuffed into the trunk of his car a week before Christmas.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S15E17</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226040815 +0000" stop="20261226050000 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A suburban teen killed in a robbery gone bad may have been the victim of a double cross.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E18</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226050000 +0000" stop="20261226055118 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A woman and two young boys are tortured before being brutally murdered.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226055118 +0000" stop="20261226064242 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>An innocent bystander protecting a young woman is gunned down.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S20E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226064242 +0000" stop="20261226073205 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Dallas detectives investigate a beloved man found dead in his apartment on a bed of broken glass.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S12E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226073205 +0000" stop="20261226082323 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A mother is shot in her car; cousins are gunned down while relaxing on their grandmother's porch.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E16</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226082323 +0000" stop="20261226091442 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>In every trial, the prosecution and the defense present two different stories.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226091442 +0000" stop="20261226100815 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A high-school senior is shot to death and stuffed into the trunk of his car a week before Christmas.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S15E17</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226100815 +0000" stop="20261226110000 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A suburban teen killed in a robbery gone bad may have been the victim of a double cross.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E18</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226110000 +0000" stop="20261226115118 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A woman and two young boys are tortured before being brutally murdered.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226115118 +0000" stop="20261226124242 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>An innocent bystander protecting a young woman is gunned down.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S20E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226124242 +0000" stop="20261226133205 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Dallas detectives investigate a beloved man found dead in his apartment on a bed of broken glass.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S12E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226133205 +0000" stop="20261226142323 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A mother is shot in her car; cousins are gunned down while relaxing on their grandmother's porch.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E16</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226142323 +0000" stop="20261226151442 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>In every trial, the prosecution and the defense present two different stories.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226151442 +0000" stop="20261226160815 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A high-school senior is shot to death and stuffed into the trunk of his car a week before Christmas.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S15E17</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226160815 +0000" stop="20261226170000 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A suburban teen killed in a robbery gone bad may have been the victim of a double cross.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E18</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226170000 +0000" stop="20261226175119 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A woman and two young boys are tortured before being brutally murdered.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226175119 +0000" stop="20261226184242 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>An innocent bystander protecting a young woman is gunned down.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S20E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226184242 +0000" stop="20261226193205 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>Dallas detectives investigate a beloved man found dead in his apartment on a bed of broken glass.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S12E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226193205 +0000" stop="20261226202324 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A mother is shot in her car; cousins are gunned down while relaxing on their grandmother's porch.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S09E16</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226202324 +0000" stop="20261226211442 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>In every trial, the prosecution and the defense present two different stories.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226202324 +0000" stop="20261226211442 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>In every trial, the prosecution and the defense present two different stories.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E15</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226211442 +0000" stop="20261226220816 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A high-school senior is shot to death and stuffed into the trunk of his car a week before Christmas.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S15E17</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226220816 +0000" stop="20261226230000 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A suburban teen killed in a robbery gone bad may have been the victim of a double cross.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S18E18</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="add7a09bd437e6598057a7c7fc55a81d" start="20261226230000 +0000" stop="20261226235118 +0000">
+    <title>The First 48</title>
+    <sub-title>The First 48</sub-title>
+    <desc>A young New Orleans mother's night out on the town becomes her last.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6ca5347a9d559229e2648242c1070ab/rokuFeed/assets/d0b278b533bf57a9a8839e6ba684b3c5.jpg"/>
+    <episode-num system="onscreen">S17E16</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
 <programme channel="ebb810a8868251f18ac64056834c749a" start="20261224230629 +0000" stop="20261224235842 +0000">
@@ -1588,13 +2065,13 @@
     <episode-num system="onscreen">S02E07</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
-<programme channel="4ecf313b40975382b983c183bf7d86f0" start="20261224221549 +0000" stop="20261224230456 +0000">
-    <title>Unsolved Mysteries</title>
-    <sub-title>Unsolved Mysteries</sub-title>
-    <desc>Twisted Sisters &amp; UD, Mad Maggio &amp; UD, ATM Mystery &amp; UD and Five Separated Siblings &amp; UD.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/20b506be30b757de94a3ea4c85725ea2/rokuFeed/assets/88d83b0483a451b39ce1b15217e7a6d5.jpg"/>
-    <episode-num system="onscreen">S11E04</episode-num>
-    <rating system="USA Parental Rating">TVPG</rating>
+<programme channel="ebb810a8868251f18ac64056834c749a" start="20261226222531 +0000" stop="20261226231744 +0000">
+    <title>World's Most Evil Women</title>
+    <sub-title>World's Most Evil Women</sub-title>
+    <desc>Following a Texas man's sudden diabetic coma, the crimes of his wife Sarah Hartsfield are exposed.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/efee21baf411b15c5d210fe82a4f7095/images/gracenote/assets/p33757254_b_h10_aa.jpg"/>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating system="USA Parental Rating">TVMA</rating>
   </programme>
 <programme channel="4ecf313b40975382b983c183bf7d86f0" start="20261224230456 +0000" stop="20261225000148 +0000">
     <title>Unsolved Mysteries</title>
@@ -2040,21 +2517,13 @@
     <episode-num system="onscreen">S02E13</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
-<programme channel="cc72c25b76295e07862192d21bbff05b" start="20261224212700 +0000" stop="20261224221900 +0000">
-    <title>Ross Kemp Mafia Britain</title>
-    <sub-title>Ross Kemp Mafia Britain</sub-title>
-    <desc>Roberto Calvi's 1982 death remains an unsolved case tied to Mafia and Vatican intrigue.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d7e8cd7a5bca7e46ab783f99b59d009a/rokuFeed/assets/2156e27968995ba589539d3280f8ee9b.jpg"/>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating system="USA Parental Rating">TVPG</rating>
-  </programme>
-<programme channel="cc72c25b76295e07862192d21bbff05b" start="20261224221900 +0000" stop="20261224231000 +0000">
-    <title>Ross Kemp Mafia Britain</title>
-    <sub-title>Ross Kemp Mafia Britain</sub-title>
-    <desc>Angelo Bruno's murder exposed Mafia influence stretching from Italy to the UK and beyond.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c70417a26a1687b6c5d64efc826250bb/rokuFeed/assets/2156e27968995ba589539d3280f8ee9b.jpg"/>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating system="USA Parental Rating">TVPG</rating>
+<programme channel="4ecf313b40975382b983c183bf7d86f0" start="20261226230744 +0000" stop="20261227000119 +0000">
+    <title>Unsolved Mysteries</title>
+    <sub-title>Unsolved Mysteries</sub-title>
+    <desc>Ohio woman's disappearance; Florida man allegedly bilked nudists; murders of three Tennessee men.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/20b506be30b757de94a3ea4c85725ea2/rokuFeed/assets/88d83b0483a451b39ce1b15217e7a6d5.jpg"/>
+    <episode-num system="onscreen">S02E13</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
   </programme>
 <programme channel="cc72c25b76295e07862192d21bbff05b" start="20261224231000 +0000" stop="20261225000000 +0000">
     <title>Ross Kemp Mafia Britain</title>
@@ -2392,29 +2861,13 @@
     <episode-num system="onscreen">S01E11</episode-num>
     <rating system="Motion Picture Association of America">PG13</rating>
   </programme>
-<programme channel="aee4056540505e84a2196b4d2263b745" start="20261224214813 +0000" stop="20261224221841 +0000">
-    <title>Takedown With Chris Hansen</title>
-    <sub-title>Takedown With Chris Hansen</sub-title>
-    <desc>Chris Hansen continues his mission to hunt predators and protect children.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/dafd9b0a019f557384740129e4d23d0b/images/gracenote/assets/p26581096_b_h10_ac.jpg"/>
-    <episode-num system="onscreen">S2025E30</episode-num>
-    <rating system="USA Parental Rating">TV14</rating>
-  </programme>
-<programme channel="aee4056540505e84a2196b4d2263b745" start="20261224221841 +0000" stop="20261224224303 +0000">
-    <title>Takedown With Chris Hansen</title>
-    <sub-title>Takedown With Chris Hansen</sub-title>
-    <desc>Chris Hansen speaks with Willie during a Polk County Sting Operation.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/dafd9b0a019f557384740129e4d23d0b/images/gracenote/assets/p26581096_b_h10_ac.jpg"/>
-    <episode-num system="onscreen">S07E08</episode-num>
-    <rating system="USA Parental Rating">TV14</rating>
-  </programme>
-<programme channel="aee4056540505e84a2196b4d2263b745" start="20261224224303 +0000" stop="20261224231339 +0000">
-    <title>Takedown With Chris Hansen</title>
-    <sub-title>Takedown With Chris Hansen</sub-title>
-    <desc>Chris confronts Darnell during a Blount County Sting operation.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/dafd9b0a019f557384740129e4d23d0b/images/gracenote/assets/p26581096_b_h10_ac.jpg"/>
-    <episode-num system="onscreen">S07E03</episode-num>
-    <rating system="USA Parental Rating">TV14</rating>
+<programme channel="cc72c25b76295e07862192d21bbff05b" start="20261226224200 +0000" stop="20261226234000 +0000">
+    <title>Mafia's Greatest Hits</title>
+    <sub-title>Mafia's Greatest Hits</sub-title>
+    <desc>Meyer Lansky was an associate of mobster Charles "Lucky" Luciano but managed to evade the FBI.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/1fdbbae9f63d563499998dcaff07d9ce/images/gracenote/assets/p9220781_b_h10_ah.jpg"/>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <rating system="USA Parental Rating">TVPG</rating>
   </programme>
 <programme channel="aee4056540505e84a2196b4d2263b745" start="20261224231339 +0000" stop="20261224233905 +0000">
     <title>Takedown With Chris Hansen</title>
@@ -3302,11 +3755,20 @@
     <episode-num system="onscreen">S2025E07</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
-<programme channel="8abbea29b86a5a5da299c7ef2e288cab" start="20261224221114 +0000" stop="20261224230632 +0000">
-    <title>Magic's Biggest Secrets Finally Revealed</title>
-    <desc>Illusions include walking through a sheet of steel and bending a spoon with mental power.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4eddc1aa3dfd5edea99dc93a4815d869/images/gracenote/assets/p189661_b_h10_ac.jpg"/>
-    <episode-num system="onscreen">S01E05</episode-num>
+<programme channel="aee4056540505e84a2196b4d2263b745" start="20261226222708 +0000" stop="20261226225657 +0000">
+    <title>Takedown With Chris Hansen</title>
+    <sub-title>Takedown With Chris Hansen</sub-title>
+    <desc>Chris Hansen confronts Timothy in a sting operation in Polk County, Florida.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/dafd9b0a019f557384740129e4d23d0b/images/gracenote/assets/p26581096_b_h10_ac.jpg"/>
+    <episode-num system="onscreen">S05E10</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
+  </programme>
+<programme channel="aee4056540505e84a2196b4d2263b745" start="20261226225657 +0000" stop="20261226232224 +0000">
+    <title>Takedown With Chris Hansen</title>
+    <sub-title>Takedown With Chris Hansen</sub-title>
+    <desc>Chris Hansen continues his mission to hunt predators and protect children.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/dafd9b0a019f557384740129e4d23d0b/images/gracenote/assets/p26581096_b_h10_ac.jpg"/>
+    <episode-num system="onscreen">S12E01</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
 <programme channel="8abbea29b86a5a5da299c7ef2e288cab" start="20261224230632 +0000" stop="20261225000145 +0000">
@@ -3650,21 +4112,11 @@
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3bab1c21892b5a18b052cae1c9c331f4/images/gracenote/assets/p27331862_b_h9_aa.jpg"/>
     <rating system="USA Parental Rating">TVPG</rating>
   </programme>
-<programme channel="645518dc5f92519688baed84d025b14e" start="20261224221251 +0000" stop="20261224223522 +0000">
-    <title>Jail</title>
-    <sub-title>Jail</sub-title>
-    <desc>A singer in custody performs for the officers.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8f67e3afd8de08eae3fc4a51f26226f7/rokuFeed/assets/e1213c9e8c785e089a504fbdfc7b9fe9.jpg"/>
-    <episode-num system="onscreen">S06E06</episode-num>
-    <rating system="USA Parental Rating">TV14</rating>
-  </programme>
-<programme channel="645518dc5f92519688baed84d025b14e" start="20261224223522 +0000" stop="20261224225951 +0000">
-    <title>Jail</title>
-    <sub-title>Jail</sub-title>
-    <desc>Two men claim they were beaten by their girlfriends.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8f67e3afd8de08eae3fc4a51f26226f7/rokuFeed/assets/e1213c9e8c785e089a504fbdfc7b9fe9.jpg"/>
-    <episode-num system="onscreen">S02E07</episode-num>
-    <rating system="USA Parental Rating">TV14</rating>
+<programme channel="8abbea29b86a5a5da299c7ef2e288cab" start="20261226222631 +0000" stop="20261226232039 +0000">
+    <title>John Wayne: Cowboys &amp; Demons</title>
+    <desc>John Wayne desperately tried to measure up to the towering Hollywood persona he had crafted.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/2d8e458b8aea5b7786aab2b2e20f8387/images/gracenote/assets/p24193266_b_h9_aa.jpg"/>
+    <rating system="Motion Picture Association of America">PG13</rating>
   </programme>
 <programme channel="645518dc5f92519688baed84d025b14e" start="20261224225951 +0000" stop="20261224232241 +0000">
     <title>Jail</title>
@@ -4634,22 +5086,21 @@
     <episode-num system="onscreen">S03E08</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
-<programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261224220927 +0000" stop="20261224223413 +0000">
-    <title>Forensic Files</title>
-    <sub-title>Forensic Files</sub-title>
-    <desc>
-A child's father was suspected when she was killed, but years later, police learned a convicted murderer lived nearby. Tiny drops of blood helped police solve the crime.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg"/>
-    <episode-num system="onscreen">S07E25</episode-num>
-    <rating system="USA Parental Rating">TVMA</rating>
+<programme channel="645518dc5f92519688baed84d025b14e" start="20261226223349 +0000" stop="20261226225618 +0000">
+    <title>Jail</title>
+    <sub-title>Jail</sub-title>
+    <desc>A woman is placed in isolation after disparaging other inmates.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8f67e3afd8de08eae3fc4a51f26226f7/rokuFeed/assets/e1213c9e8c785e089a504fbdfc7b9fe9.jpg"/>
+    <episode-num system="onscreen">S01E14</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
   </programme>
-<programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261224223413 +0000" stop="20261224225857 +0000">
-    <title>Forensic Files</title>
-    <sub-title>Forensic Files</sub-title>
-    <desc>Technology, cat hairs and insects point investigators to a woman's abductor.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg"/>
-    <episode-num system="onscreen">S06E27</episode-num>
-    <rating system="USA Parental Rating">TVMA</rating>
+<programme channel="645518dc5f92519688baed84d025b14e" start="20261226225618 +0000" stop="20261226231849 +0000">
+    <title>Jail</title>
+    <sub-title>Jail</sub-title>
+    <desc>Inmates on kitchen duty get into a fist fight over a dish towel.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8f67e3afd8de08eae3fc4a51f26226f7/rokuFeed/assets/e1213c9e8c785e089a504fbdfc7b9fe9.jpg"/>
+    <episode-num system="onscreen">S05E12</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
   </programme>
 <programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261224225857 +0000" stop="20261224232314 +0000">
     <title>Forensic Files</title>
@@ -5630,5 +6081,22 @@ When the mail-order bride of a former army sergeant goes missing, investigators 
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg"/>
     <episode-num system="onscreen">S11E01</episode-num>
     <rating system="USA Parental Rating">TVMA</rating>
+  </programme>
+<programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261226223220 +0000" stop="20261226225714 +0000">
+    <title>Forensic Files</title>
+    <sub-title>Forensic Files</sub-title>
+    <desc>After a wealthy Southern physician's murder, his wife and a handyman become convicted of the crime.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg"/>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <rating system="USA Parental Rating">TVMA</rating>
+  </programme>
+<programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261226225714 +0000" stop="20261226232200 +0000">
+    <title>Forensic Files</title>
+    <sub-title>Forensic Files</sub-title>
+    <desc>
+A look back at the case of the "River Park Rapist," who assaulted four women in South Bend, Indiana, in 1996. Law enforcement officers arrested Richard Alexander, who was convicted in 1998 and sentenced to 70 years in prison.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg"/>
+    <episode-num system="onscreen">S07E16</episode-num>
+    <rating system="USA Parental Rating">TV14</rating>
   </programme>
 </tv>
