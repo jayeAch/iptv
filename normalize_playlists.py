@@ -1271,6 +1271,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         mutant x
         unidentified
         andromeda
+        bionic woman
         beyond belief
         farscape
         outersphere
