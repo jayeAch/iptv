@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       force_rebuild:
-        description: "Force full rebuild (delete + recommit playlists/)"
+        description: "Force full rebuild (discard existing playlists/)"
         type: boolean
         default: false
   push:
@@ -32,11 +32,11 @@ concurrency:
 jobs:
   filter:
     runs-on: ubuntu-latest
-    env:
-      FORCE_REBUILD: ${{ github.event.inputs.force_rebuild == 'true' && '1' || '0' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}  # branch tip, so a queued run sees the marker
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -46,24 +46,18 @@ jobs:
       - name: Install dependencies
         run: pip install lxml
 
-      - name: Force rebuild - delete and commit deletion
-        if: ${{ github.event.inputs.force_rebuild == 'true' }}
+      - name: Clean if requested or previous run failed
+        env:
+          MANUAL: ${{ github.event.inputs.force_rebuild }}
         run: |
-          set -e
-          echo "FORCE REBUILD ACTIVE"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          echo "Tracked files before:"; git ls-files playlists
-          git rm -rf --ignore-unmatch playlists
-          if git diff --cached --quiet; then
-            echo "ERROR: no tracked files in playlists/ to delete (wrong path/branch?)" >&2
-            exit 1
+          if [ "$MANUAL" = "true" ] || [ -f .needs_rebuild ]; then
+            echo "CLEAN BUILD"
+            echo "FORCE_REBUILD=1" >> "$GITHUB_ENV"
+            rm -rf output playlists
+          else
+            echo "FORCE_REBUILD=0" >> "$GITHUB_ENV"
           fi
-          git commit -m "Force rebuild: delete playlists $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
-          rm -rf output playlists
           mkdir -p output playlists
-          echo "Deletion committed and pushed"
 
       - name: Filter M3U playlists
         id: m3u
@@ -90,15 +84,27 @@ jobs:
           cp output/*.xml playlists/ 2>/dev/null || true
 
       - name: Normalize categories
+        id: normalize
         if: ${{ !cancelled() }}
+        continue-on-error: true
         run: python normalize_playlists.py --epg
 
       - name: Commit filtered playlists
         if: ${{ !cancelled() }}
+        env:
+          BUILD_FAILED: ${{ contains(steps.*.outcome, 'failure') }}
         run: |
           python prune_playlists.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ "$BUILD_FAILED" = "true" ]; then
+            # keep the old copy of anything that didn't get rebuilt
+            git ls-files --deleted -z playlists | xargs -0 -r git checkout --
+          else
+            git rm -q --ignore-unmatch .needs_rebuild
+          fi
+
           git add -A playlists/
           if git diff --cached --quiet; then
             echo "No changes to commit"
@@ -113,6 +119,19 @@ jobs:
             exit 1
           fi
 
+      - name: Flag clean build for next run
+        if: ${{ always() && (failure() || cancelled() || contains(steps.*.outcome, 'failure')) }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rebase --abort 2>/dev/null || true
+          git fetch origin "$GITHUB_REF_NAME"
+          git reset --hard "origin/$GITHUB_REF_NAME"
+          date -u > .needs_rebuild
+          git add -f .needs_rebuild
+          git commit -m "Flag clean rebuild after failed run"
+          git push
+
       - name: Fail job if any filter step failed
-        if: ${{ steps.m3u.outcome == 'failure' || steps.epg.outcome == 'failure' || steps.dedupe.outcome == 'failure' }}
+        if: ${{ contains(steps.*.outcome, 'failure') }}
         run: exit 1
