@@ -4,13 +4,13 @@
     <display-name>The Asylum</display-name>
     <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Asylum_Movie_Channel_Logo_LG_400x200.png" />
   </channel>
-<channel id="FREQ541-US">
-    <display-name>Mysteria</display-name>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=400&amp;height=200&amp;url=https://static.frequency.com/studio/lawandcrime/channels/541-400x200.png" />
-  </channel>
 <channel id="99993006">
     <display-name>World's Most Evil Killers</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99993006/400x200.png?type=white_cropped" />
+  </channel>
+<channel id="coldcasefiles_aeccf_US">
+    <display-name>Cold Case Files</display-name>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/Cold_Case_Files_Channel_Logo_Image_200x800.png" />
   </channel>
 <programme start="20261225151242 +0000" stop="20261225161004 +0000" channel="99993006">
     <title lang="en">World's Most Evil Killers</title>
@@ -32,32 +32,22 @@
       <value>TV-14</value>
     </rating>
   </programme>
-<programme start="20261225151313 +0000" stop="20261225160438 +0000" channel="FREQ541-US">
-    <title lang="en">Killer Cases</title>
-    <desc lang="en">Rising social media star Dr. Teresa Sievers is found bludgeoned to death in her kitchen.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/1x2dew3cuqner1k04yti9biw0/w1920_h1080/1x2dew3cuqner1k04yti9biw0.jpg" />
-    <episode-num system="dd_progid">2619871</episode-num>
+<programme start="20261225160655 +0000" stop="20261225170000 +0000" channel="coldcasefiles_aeccf_US">
+    <title lang="en">Cold Case Files</title>
+    <desc lang="en">Firefighter Gary Parks is killed in a fire ruled arson. &amp;#160;</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/AECCF/resized_d63394a425ba2d0c0e36ddaf07d4980a14c96fb516ac6c83c7b5bd4622a56aa7_256512418630thumbjpg_768_432.jpeg" />
+    <episode-num system="dd_progid">AECCF_256512_418630_US</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
   </programme>
-<programme start="20261225160438 +0000" stop="20261225165617 +0000" channel="FREQ541-US">
-    <title lang="en">Killer Cases</title>
-    <desc lang="en">When Richard Smith fails to show up for work, police discover that he has been murdered.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/1lc46ynlk0g121sn348cm34gv/w1920_h1080/1lc46ynlk0g121sn348cm34gv.jpg" />
-    <episode-num system="dd_progid">2619892</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261225165617 +0000" stop="20261225172617 +0000" channel="FREQ541-US">
-    <title lang="en">True Crime Recaps</title>
-    <desc lang="en">A fake tenant tortured his landlord for hours, then vanished without a trace.</desc>
-    <category lang="en">Crime</category>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/7495630569713006585/solid/rectangle/w1920_h1080/mwa09sw106wt15uz8to66qzvu.jpg" />
-    <episode-num system="dd_progid">9151075</episode-num>
+<programme start="20261225170000 +0000" stop="20261225175119 +0000" channel="coldcasefiles_aeccf_US">
+    <title lang="en">Cold Case Files Classic</title>
+    <desc lang="en">After 23 years, investigators track down the killers of an Atlanta policeman.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/AECCF/resized_65925b4587607c9f496d9f61c5a9b2820dd63b161fc611285c4b90671fbca8b2_coldcasefileschannelimage1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">AECCF_5543_214398_US</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
