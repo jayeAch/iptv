@@ -1,67 +1,65 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
+<channel id="us-gsn_cinevault_classics_2">
+    <display-name>CINEVAULT Classics</display-name>
+    <icon src="http://img.platform.wurl.dev/channel/1043/lg/374298/LG-Logo-PNG-100x100_v1.png" />
+  </channel>
+<channel id="mytimemovienetworkus_mytimea_US">
+    <display-name>MyTime Movie Network</display-name>
+    <icon src="https://d23edfjfpc1xrv.cloudfront.net/MyTime_Logo_300x200.png" />
+  </channel>
 <channel id="theasylummoviechannel_tasmc_US">
     <display-name>The Asylum</display-name>
     <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Asylum_Movie_Channel_Logo_LG_400x200.png" />
+  </channel>
+<channel id="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <display-name>Screambox TV</display-name>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-Logo-PNG-100x100_v1.png" />
+  </channel>
+<channel id="FREQ874">
+    <display-name>Horror by ALTER</display-name>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=400&amp;height=200&amp;url=https://static.frequency.com/studio/gunpowderandsky/channels/874-400x200.png" />
+  </channel>
+<channel id="lionsgatenetwork_amg00353c94_us">
+    <display-name>Lionsgate Network</display-name>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/LG-Logo-PNG-400x200px.png" />
+  </channel>
+<channel id="FREQ541-US">
+    <display-name>Mysteria</display-name>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=400&amp;height=200&amp;url=https://static.frequency.com/studio/lawandcrime/channels/541-400x200.png" />
   </channel>
 <channel id="99993006">
     <display-name>World's Most Evil Killers</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99993006/400x200.png?type=white_cropped" />
   </channel>
-<channel id="coldcasefiles_aeccf_US">
-    <display-name>Cold Case Files</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/Cold_Case_Files_Channel_Logo_Image_200x800.png" />
+<channel id="99992255">
+    <display-name>Forensic Files</display-name>
+    <icon src="https://image.xumo.com/v1/channels/channel/99992255/400x200.png?type=white_cropped" />
   </channel>
-<programme start="20261225151242 +0000" stop="20261225161004 +0000" channel="99993006">
-    <title lang="en">World's Most Evil Killers</title>
-    <desc lang="en">In April 1997, 27-year-old Rachel McGrath was stabbed to death by an unknown attacker in a car park. 24 hours later and 100 miles away, a terrified 17-year-old student flagged down a motorist, telling them she'd just escaped from a man.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://image.xumo.com/v1/assets/asset/XM0UK4ZO15MFKS/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
-    <episode-num system="dd_progid">XM0UK4ZO15MFKS</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261225161004 +0000" stop="20261225170725 +0000" channel="99993006">
-    <title lang="en">World's Most Evil Killers</title>
-    <desc lang="en">In October 2004, Rachel O'Reilly left her home to drop her children off at school. Less than 20 minutes after returning home she was murdered. Her husband, Joe O'Reilly, staged the crime scene to make it look like a burglary gone wrong.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://image.xumo.com/v1/assets/asset/XM0LCSDZVDO2HH/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
-    <episode-num system="dd_progid">XM0LCSDZVDO2HH</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261225160655 +0000" stop="20261225170000 +0000" channel="coldcasefiles_aeccf_US">
-    <title lang="en">Cold Case Files</title>
-    <desc lang="en">Firefighter Gary Parks is killed in a fire ruled arson. &amp;#160;</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/AECCF/resized_d63394a425ba2d0c0e36ddaf07d4980a14c96fb516ac6c83c7b5bd4622a56aa7_256512418630thumbjpg_768_432.jpeg" />
-    <episode-num system="dd_progid">AECCF_256512_418630_US</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261225170000 +0000" stop="20261225175119 +0000" channel="coldcasefiles_aeccf_US">
-    <title lang="en">Cold Case Files Classic</title>
-    <desc lang="en">After 23 years, investigators track down the killers of an Atlanta policeman.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/AECCF/resized_65925b4587607c9f496d9f61c5a9b2820dd63b161fc611285c4b90671fbca8b2_coldcasefileschannelimage1920x1080jpg_768_432.jpeg" />
-    <episode-num system="dd_progid">AECCF_5543_214398_US</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261225145438 +0000" stop="20261225163521 +0000" channel="theasylummoviechannel_tasmc_US">
-    <title lang="en">Alien Origin</title>
-    <desc lang="en">Found footage from a military expedition reveals a terrifying truth about the genesis of life on Earth.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_e4867b4ca87e6836b052536c00cd4d8c44945565c4860e583de33487667bb858_alienorigin1920x1080jpg_768_432.jpeg" />
-    <episode-num system="dd_progid">tasmc_AlienOrigin_Feature_2997_20_US</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
+<channel id="99992257">
+    <display-name>Unsolved Mysteries</display-name>
+    <icon src="https://image.xumo.com/v1/channels/channel/99992257/400x200.png?type=white_cropped" />
+  </channel>
+<channel id="us-trublufactual_trublu_1">
+    <display-name>TruBlu</display-name>
+    <icon src="http://img.platform.wurl.dev/channel/1565/lg/142485/LG-Logo-PNG-100x100_v1.png" />
+  </channel>
+<channel id="us-aenetworks_crime360_1">
+    <display-name>A&amp;E Crime 360</display-name>
+    <icon src="http://img.platform.wurl.dev/channel/393/lg/9045f5/LG-Logo-PNG-100x100_v4.png" />
+  </channel>
+<channel id="us-aenetworks_kriminal_1">
+    <display-name>Crimes Cults Killers by A&amp;E</display-name>
+    <icon src="http://img.platform.wurl.dev/channel/1055/lg/22f210/LG-Logo-PNG-100x100_v2.png" />
+  </channel>
+<channel id="livepdpresents_lpdpr_US">
+    <display-name>Live PD Presents</display-name>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/LG/LivePDPresents/Live_PD_Presents_logo_400x200.png" />
+  </channel>
+<channel id="us-lawandcrime_samsung">
+    <display-name>Law&amp;Crime</display-name>
+    <icon src="http://img.platform.wurl.dev/channel/226/lg/649349/LG-Logo-PNG-100x100_v1.png" />
+  </channel>
 <programme start="20261225163521 +0000" stop="20261225181614 +0000" channel="theasylummoviechannel_tasmc_US">
     <title lang="en">Sharknado 2: The Second One</title>
     <desc lang="en">As Sharknados tear through New York, no vehicle, building, or national monument is safe.</desc>
