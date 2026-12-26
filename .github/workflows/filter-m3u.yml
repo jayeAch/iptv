@@ -62,13 +62,29 @@ jobs:
       - name: Filter M3U playlists
         id: m3u
         continue-on-error: true
-        run: python filter_m3u.py
+        run: |
+          # retry on non-zero exit or any "FAILED" line (filter_epg.py exits 0 on fetch errors)
+          for delay in 30 60 120 0; do
+            python filter_m3u.py 2>&1 | tee m3u.log
+            rc=${PIPESTATUS[0]}
+            [ "$rc" -eq 0 ] && ! grep -q '\] FAILED' m3u.log && exit 0
+            [ "$delay" -gt 0 ] && sleep "$delay"
+          done
+          exit 1
 
       - name: Filter and merge EPG
         id: epg
         if: ${{ !cancelled() }}
         continue-on-error: true
-        run: python filter_epg.py
+        run: |
+          # retry on non-zero exit or any "FAILED" line (filter_epg.py exits 0 on fetch errors)
+          for delay in 30 60 120 0; do
+            python filter_epg.py 2>&1 | tee epg.log
+            rc=${PIPESTATUS[0]}
+            [ "$rc" -eq 0 ] && ! grep -q '\] FAILED' epg.log && exit 0
+            [ "$delay" -gt 0 ] && sleep "$delay"
+          done
+          exit 1
 
       - name: Remove duplicate channels from M3U lists
         id: dedupe
@@ -101,6 +117,8 @@ jobs:
           if [ "$BUILD_FAILED" = "true" ]; then
             # keep the old copy of anything that didn't get rebuilt
             git ls-files --deleted -z playlists | xargs -0 -r git checkout --
+            # never publish a combined list built from partial sources
+            git checkout HEAD -- 'playlists/combined.*' 2>/dev/null || true
           else
             git rm -q --ignore-unmatch .needs_rebuild
           fi
