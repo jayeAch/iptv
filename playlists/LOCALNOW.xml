@@ -16,14 +16,6 @@
     <display-name>48 Hours</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/3-1x1.png" />
   </channel>
-<channel id="localnow.596E8325-B870-491C-8DF8-C279814C5538">
-    <display-name>Court TV</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/596E8325-B870-491C-8DF8-C279814C5538/3-1x1.png" />
-  </channel>
-<channel id="localnow.EE5C8C56-77A4-4D7D-BF0E-FAED2AC0F396">
-    <display-name>Court TV Legendary Trials</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/EE5C8C56-77A4-4D7D-BF0E-FAED2AC0F396/3-1x1.png" />
-  </channel>
 <channel id="localnow.41830D3A-37B5-4C6C-B242-A08B82B441D9">
     <display-name>Forensic Files</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/41830D3A-37B5-4C6C-B242-A08B82B441D9/3-1x1.png" />
@@ -52,6 +44,10 @@
     <display-name>FilmRise True Crime</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/DDAE054E-F126-420F-89D8-72465BE2FD9A/3-1x1.png" />
   </channel>
+<channel id="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <display-name>Scream Factory TV</display-name>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/3-1x1.png" />
+  </channel>
 <channel id="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
     <display-name>Screambox TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/06FFDD3B-A149-4023-8EF8-96685EB19DDE/3-1x1.png" />
@@ -68,19 +64,15 @@
     <display-name>Horror Plus</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/3-1x1.png" />
   </channel>
-<programme start="20261226152651 +0000" stop="20261226173822 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
-    <title lang="en">Collide</title>
-    <desc lang="en">An American backpacker gets involved with a ring of drug smugglers.</desc>
-    <category lang="en">Movies</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
-    <episode-num system="dd_progid">program-foodfree-movie-plus-20261226152651</episode-num>
-  </programme>
-<programme start="20261226173822 +0000" stop="20261226194821 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
-    <title lang="en">Sleepless</title>
-    <desc lang="en">An officer with a connection to the criminal underworld scours a nightclub in search of his kidnapped son.</desc>
-    <category lang="en">Movies</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
-    <episode-num system="dd_progid">program-foodfree-movie-plus-20261226173822</episode-num>
+<channel id="localnow.D2DC3D4D-2ACF-475A-A254-0016D18F3BF0">
+    <display-name>At the Movies</display-name>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D2DC3D4D-2ACF-475A-A254-0016D18F3BF0/3-1x1.png" />
+  </channel>
+<programme start="20261226200000 +0000" stop="20261226210000 +0000" channel="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
+    <title lang="en">Screambox TV</title>
+    <desc lang="en">Your home for horror featuring Screambox exclusives, originals, and curated horror movies and TV to make you scream 24/7.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/06FFDD3B-A149-4023-8EF8-96685EB19DDE/0-2x3.png" />
   </programme>
 <programme start="20261226194821 +0000" stop="20261226222931 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
     <title lang="en">The Beastmaster</title>
@@ -89,19 +81,18 @@
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
     <episode-num system="dd_progid">program-foodfree-movie-plus-20261226194821</episode-num>
   </programme>
-<programme start="20261226150544 +0000" stop="20261226170751 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
-    <title lang="en">Jack Frost</title>
-    <desc lang="en">A serial killer is transformed into a murderous snowman and terrorizes a small town.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
-    <episode-num system="dd_progid">program-horror-plus-20261226150544</episode-num>
+<programme start="20261226222931 +0000" stop="20261227004703 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
+    <title lang="en">Hit and Run</title>
+    <desc lang="en">A former getaway driver jeopardizes his Witness Protection Plan.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
+    <episode-num system="dd_progid">program-foodfree-movie-plus-20261226222931</episode-num>
   </programme>
-<programme start="20261226170751 +0000" stop="20261226193256 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
-    <title lang="en">Separation</title>
-    <desc lang="en">A family are tormented by unexplained paranormal activities.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
-    <episode-num system="dd_progid">program-horror-plus-20261226170751</episode-num>
+<programme start="20261227004703 +0000" stop="20261227014703 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
+    <title lang="en">Free Movies Plus</title>
+    <desc lang="en">Free Movies Plus is the ultimate channel for movie lovers, featuring blockbuster hits 24/7.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
   </programme>
 <programme start="20261226193256 +0000" stop="20261226212555 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
     <title lang="en">Last Straw</title>
@@ -110,20 +101,105 @@
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
     <episode-num system="dd_progid">program-horror-plus-20261226193256</episode-num>
   </programme>
-<programme start="20261226154200 +0000" stop="20261226175500 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
-    <title lang="en">The Endless</title>
-    <desc lang="en">Acclaimed filmmakers Moorhead and Benson return with this mind-bending thriller that follows two brothers who receive a cryptic video message inspiring them to revisit the UFO death cult they escaped a decade earlier.</desc>
+<programme start="20261226212555 +0000" stop="20261227000431 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">Dominion: Prequel To The Exorcist</title>
+    <desc lang="en">The origin story of evil.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
+    <episode-num system="dd_progid">program-horror-plus-20261226212555</episode-num>
+  </programme>
+<programme start="20261227000431 +0000" stop="20261227021141 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">Silent Hill Revelation</title>
+    <desc lang="en">When her adoptive father disappears, Sharon Da Silva is drawn into a strange and terrifying alternate reality that holds answers to the horrific nightmares that have plagued her since childhood.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
+    <episode-num system="dd_progid">program-horror-plus-20261227000431</episode-num>
+  </programme>
+<programme start="20261226203000 +0000" stop="20261226220000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
+    <title lang="en">Horror Machine | A Clown's Recovery</title>
+    <desc lang="en">A man conquers all the obstacles in a miraculous recovery as a burn survivor to return to the stage as a circus sideshow performer.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/79549FA0-4EBE-48C3-957F-037BA02E827F/0-2x3.png" />
+    <episode-num system="dd_progid">program-epg-horror-machine-20261226203000</episode-num>
+  </programme>
+<programme start="20261226220000 +0000" stop="20261226233000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
+    <title lang="en">Horror Machine | Atomic Punks</title>
+    <desc lang="en">When the death of a gang member gets pinned on a female band, they go on a cross-country chase that ends in a showdown in the junker lots of New Vegas.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/79549FA0-4EBE-48C3-957F-037BA02E827F/0-2x3.png" />
+    <episode-num system="dd_progid">program-epg-horror-machine-20261226220000</episode-num>
+  </programme>
+<programme start="20261226195300 +0000" stop="20261226214300 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">2036 Origin Unknown</title>
+    <desc lang="en">After a deadly crash, mission controller Mackenzie Wilson assists an artificial intelligence system, A.R.T.I., to uncover a mysterious object under the surface of Mars that could change the future of Earth.</desc>
     <category lang="en">Sci-Fi</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
     <episode-num system="onscreen">S01E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
-<programme start="20261226175500 +0000" stop="20261226195300 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
-    <title lang="en">Anna</title>
-    <desc lang="en">A man with the ability to enter people's memories takes on the case of a brilliant, troubled sixteen-year-old girl to determine whether she is a sociopath or a victim of trauma.</desc>
+<programme start="20261226214300 +0000" stop="20261226234000 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Prime Orbit</title>
+    <desc lang="en">When Earth is facing imminent collision with an asteroid, Manuel must survive a last resort automated space program to save the planet in hopes of reuniting with his brother.</desc>
     <category lang="en">Sci-Fi</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
     <episode-num system="onscreen">S01E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+<programme start="20261226234000 +0000" stop="20261227013400 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Point B</title>
+    <desc lang="en">Four friends and Graduate students in the physics department of their University discover their clean energy machine actually works as a crude, rudimentary teleportation device. Through experimentation, adjustments and some misuse-use of the device, it...</desc>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
+    <episode-num system="dd_progid">program-tricoast_tv_dark_matter_01-2026-12-26-2340</episode-num>
+  </programme>
+<programme start="20261226193959 +0000" stop="20261226212151 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Stripped to Kill</title>
+    <desc lang="en">A female detective gets her cuffs out and goes undercover at a strip club to snatch the killer of strippers.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
+    <episode-num system="dd_progid">program-scream-factory-tv-20261226193959</episode-num>
+  </programme>
+<programme start="20261226212151 +0000" stop="20261226230325 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Grizzly Rage</title>
+    <desc lang="en">A road trip for high school buddies turns into a lesson in survival when they suffer the wrath of a Grizzly.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
+    <episode-num system="dd_progid">program-scream-factory-tv-20261226212151</episode-num>
+  </programme>
+<programme start="20261226230325 +0000" stop="20261227004812 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Blue Eyes Of The Broken Doll [Spanish-Language Version]</title>
+    <desc lang="en">An ex-convict, troubled by dreams that he strangles women, is hired as the caretaker on an estate owned by three very strange sisters.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
+    <episode-num system="dd_progid">program-scream-factory-tv-20261226230325</episode-num>
+  </programme>
+<programme start="20261226193833 +0000" stop="20261226214503 +0000" channel="localnow.D2DC3D4D-2ACF-475A-A254-0016D18F3BF0">
+    <title lang="en">Cannonball Run II</title>
+    <desc lang="en">The usual suspects return for a new breakneck, ocean-to-ocean free for all!</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D2DC3D4D-2ACF-475A-A254-0016D18F3BF0/0-2x3.png" />
+    <episode-num system="dd_progid">program-at-the-movies-20261226193833</episode-num>
+  </programme>
+<programme start="20261226214503 +0000" stop="20261226233956 +0000" channel="localnow.D2DC3D4D-2ACF-475A-A254-0016D18F3BF0">
+    <title lang="en">Hearts in Atlantis</title>
+    <desc lang="en">A man recalls his childhood friendship with a clairvoyant stranger.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D2DC3D4D-2ACF-475A-A254-0016D18F3BF0/0-2x3.png" />
+    <episode-num system="dd_progid">program-at-the-movies-20261226214503</episode-num>
+  </programme>
+<programme start="20261226233956 +0000" stop="20261227013454 +0000" channel="localnow.D2DC3D4D-2ACF-475A-A254-0016D18F3BF0">
+    <title lang="en">Mr. Wonderful</title>
+    <desc lang="en">An electrical worker is eager for his ex-wife to get remarried.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D2DC3D4D-2ACF-475A-A254-0016D18F3BF0/0-2x3.png" />
+    <episode-num system="dd_progid">program-at-the-movies-20261226233956</episode-num>
+  </programme>
+<programme start="20261226195900 +0000" stop="20261226205900 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
+    <title lang="en">48 Hours</title>
+    <desc lang="en">A woman is found in a shed on her family's Iowa farm with a corn rake sticking out of her back.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/0-2x3.png" />
+    <episode-num system="onscreen">S34E05</episode-num>
+    <episode-num system="xmltv_ns">33.4.</episode-num>
   </programme>
 </tv>
