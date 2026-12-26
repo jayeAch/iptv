@@ -1,97 +1,278 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
+<channel id="99992272">
+    <display-name>FilmRise Free Movies</display-name>
+    <icon src="https://image.xumo.com/v1/channels/channel/99992272/400x200.png?type=white_cropped" />
+  </channel>
+<channel id="freemoviesplus_amg02042c1eng_US">
+    <display-name>Free Movies Plus</display-name>
+    <icon src="https://preview-amagistv-amg02042-cloudport.now.amagi.tv/Images/S3/FMPLOGOLG.png" />
+  </channel>
 <channel id="theasylummoviechannel_tasmc_US">
     <display-name>The Asylum</display-name>
     <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Asylum_Movie_Channel_Logo_LG_400x200.png" />
   </channel>
-<channel id="FREQ541-US">
-    <display-name>Mysteria</display-name>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=400&amp;height=200&amp;url=https://static.frequency.com/studio/lawandcrime/channels/541-400x200.png" />
+<channel id="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <display-name>Screambox TV</display-name>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-Logo-PNG-100x100_v1.png" />
   </channel>
-<channel id="99993006">
-    <display-name>World's Most Evil Killers</display-name>
-    <icon src="https://image.xumo.com/v1/channels/channel/99993006/400x200.png?type=white_cropped" />
+<channel id="99992255">
+    <display-name>Forensic Files</display-name>
+    <icon src="https://image.xumo.com/v1/channels/channel/99992255/400x200.png?type=white_cropped" />
   </channel>
-<channel id="coldcasefiles_aeccf_US">
-    <display-name>Cold Case Files</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/Cold_Case_Files_Channel_Logo_Image_200x800.png" />
-  </channel>
-<programme start="20261226153429 +0000" stop="20261226164000 +0000" channel="99993006">
-    <title lang="en">World's Most Evil Killers</title>
-    <desc lang="en">Serial killer John Cooper, known as The Bullseye Killer, killed four people between 1983 and 1996. He was given four life sentences.</desc>
+<programme start="20261226221252 +0000" stop="20261226224104 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A teenager went missing after an evening of horseback riding. Her body was found a month later, three miles from her home. The killer unknowingly left trace evidence behind - tiny but unmistakable clues which pointed to him and him alone.</desc>
     <category lang="en">True Crime</category>
-    <icon src="https://image.xumo.com/v1/assets/asset/XM05R1PRVQ6XUY/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
-    <episode-num system="dd_progid">XM05R1PRVQ6XUY</episode-num>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM03E15ZW6P9IX/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM03E15ZW6P9IX</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
   </programme>
-<programme start="20261226164000 +0000" stop="20261226173345 +0000" channel="99993006">
-    <title lang="en">World's Most Evil Prisoners</title>
-    <desc lang="en">Craig Bjork's series of murders are described as one of the worst cases of mass murder that the city of Minneapolis has ever seen. After killing two women and both of his children, he remains a dangerous threat - even behind bars.</desc>
+<programme start="20261226224104 +0000" stop="20261226230850 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In 2000, Christina Sanoubane was murdered in her Cedar Rapids home after moving away from her abusive boyfriend. There are clues at the scene: bloody footprints and DNA from the victim's rape kit.</desc>
     <category lang="en">True Crime</category>
-    <icon src="https://image.xumo.com/v1/assets/asset/XM060Z3MLZFWK5/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
-    <episode-num system="dd_progid">XM060Z3MLZFWK5</episode-num>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0FLSUUH9M6KU/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0FLSUUH9M6KU</episode-num>
     <rating>
-      <value>TV-14</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
-<programme start="20261226152920 +0000" stop="20261226161915 +0000" channel="FREQ541-US">
-    <title lang="en">Coffeehouse Crime</title>
-    <desc lang="en">From viral teen violence to a brutal family murder, two shocking crimes that felt eerily similar.</desc>
-    <category lang="en">Crime</category>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/7435436293372531017/solid/rectangle/w1920_h1080/15w424utivkog1tv4cukvqo547.jpg" />
-    <episode-num system="dd_progid">7944452</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261226161915 +0000" stop="20261226165640 +0000" channel="FREQ541-US">
-    <title lang="en">Coffeehouse Crime</title>
-    <desc lang="en">A gruesome discovery revealed an evil wife's web of lies and dark secrets.</desc>
-    <category lang="en">Crime</category>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/7435447157559800131/solid/rectangle/w1920_h1080/1czwze3ptkrfszf8zvy26j9aq.jpg" />
-    <episode-num system="dd_progid">7944398</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261226165640 +0000" stop="20261226172735 +0000" channel="FREQ541-US">
-    <title lang="en">Coffeehouse Crime</title>
-    <desc lang="en">A killer murdered his victim and then pretended to be him, living a twisted, stolen life.</desc>
-    <category lang="en">Crime</category>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/7435448539101807647/solid/rectangle/w1920_h1080/11cy8u3eog8mf1iwe4smt253nj.jpg" />
-    <episode-num system="dd_progid">7944397</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-  </programme>
-<programme start="20261226160950 +0000" stop="20261226170000 +0000" channel="coldcasefiles_aeccf_US">
-    <title lang="en">Cold Case Files</title>
-    <desc lang="en">A house fire claims the life of a family in Oklahoma. Foul play is suspected.</desc>
+<programme start="20261226230850 +0000" stop="20261226233726 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In 1962, the people of the small town of Hanford, California lost their sense of peace when one of their own, 15-year-old Marlene Miller, was murdered.</desc>
     <category lang="en">True Crime</category>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/AECCF/resized_e777c9f841e42a8842aa44bc723a486f7673a1a155494582a995943c63f8670c_256505418616thumbjpg_768_432.jpeg" />
-    <episode-num system="dd_progid">AECCF_256505_418616_US</episode-num>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0CCUASVBUOXD/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0CCUASVBUOXD</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261226233726 +0000" stop="20261227000513 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In 2006, Darlene VanderGiesen received threatening emails and then disappeared. Tracking the source of the emails led police to the home of Daphne Wright, where they believe a murder was committed.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0RKXCC4PI4KX/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0RKXCC4PI4KX</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227000513 +0000" stop="20261227003423 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In this international case of extortion, murder and stolen identities, scam-artist Albert J. Walker assumes the identity of co-worker Ronald Platt.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0WUOI3UEO2WH/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0WUOI3UEO2WH</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227003423 +0000" stop="20261227010240 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">After shooting his victims in the head, the killer staged the scene, placed the incriminating evidence into a plastic bag and tossed it into the river.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0L7T84UHIZFU/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0L7T84UHIZFU</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227010240 +0000" stop="20261227013402 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In 1995, police in San Diego, California are baffled by a pair of hands found in a dumpster. Through further investigation, they determine that the hands are those of missing person Don Hardin.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0I509AC1K124/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0I509AC1K124</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227013402 +0000" stop="20261227020213 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">When an elderly couple died in a suspicious house fire, their son became the prime suspect. Investigators turned to forensic science to determine if the fire had been set deliberately, or if it was an unfortunate accident.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM03WIBW0SFWUF/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM03WIBW0SFWUF</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227020213 +0000" stop="20261227023023 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A husband confesses to his wife's murder, only to be found not guilty a year later when a phone tip and forensic evidence point to another.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM02FMGVQAX47P/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM02FMGVQAX47P</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227023023 +0000" stop="20261227025835 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A brilliant young architect became ill and died just before she was to testify in a criminal trial. The autopsy revealed she'd been poisoned with arsenic. Investigators had to determine which person who knew her had a motive for murder.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0GRNRLD0G41L/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0GRNRLD0G41L</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227025835 +0000" stop="20261227032646 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">An obstetrician returned home from the hospital and found his wife on the bathroom floor. She was covered with blood and not breathing. He tried unsuccessfully to revive her, staining his clothes with her blood in the process, and then he called 911.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM026X48XFWQW3/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM026X48XFWQW3</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261226215625 +0000" stop="20261226234302 +0000" channel="99992272">
+    <title lang="en">The Santa Trap</title>
+    <desc lang="en">Santa Claus winds up in jail after a 7-year-old sets a trap in order to prove his existence to her family.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0SI6UGX308GE/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992272%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0SI6UGX308GE</episode-num>
+  </programme>
+<programme start="20261226234302 +0000" stop="20261227012702 +0000" channel="99992272">
+    <title lang="en">Christmas for Sale</title>
+    <desc lang="en">Real estate mogul Terri McKenzie finds herself with a case of mistaken identity when billionaire George Camden needs help with his divorce proceedings. When she falls in too deep, can the truth save her company and her heart?</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0RL0N0A9M75D/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992288%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0RL0N0A9M75D</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227012702 +0000" stop="20261227031601 +0000" channel="99992272">
+    <title lang="en">The Elf Who Didn't Believe</title>
+    <desc lang="en">In this Christmas adventure, young elf Elmer wants to become a real boy, so he steals Santa's sleigh and escapes to the real world where he meets a young girl who needs a heart transplant.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0EJL8B9NTQ2O/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992272%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0EJL8B9NTQ2O</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261226194821 +0000" stop="20261226222931 +0000" channel="freemoviesplus_amg02042c1eng_US">
+    <title lang="en">The Beastmaster</title>
+    <desc lang="en">A sword-and-sorcery fantasy about a young man's search for revenge. Armed with supernatural powers, the handsome hero and his animal allies wage war against marauding forces</desc>
+    <category lang="en">Action</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg02042/resized_images/resized_0bd45b1255a8460e7d2f3d59adc6a655c168c3d0003da2ef1090f2b150437796_fmp21150png_768_432.jpeg" />
+    <episode-num system="dd_progid">amg02042c32_A3R3bwLqo6gudEEJshckT7H_us</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261226222931 +0000" stop="20261227004703 +0000" channel="freemoviesplus_amg02042c1eng_US">
+    <title lang="en">Hit and Run</title>
+    <desc lang="en">A former getaway driver jeopardizes his Witness Protection Plan.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg02042/resized_images/resized_174c2ecc65f0585a5f731ca99f5217bdc787166439e082bf88efbf9fcd02f37c_fmp30015png_768_432.jpeg" />
+    <episode-num system="dd_progid">amg02042c32_AGovDhWEVgX9Yx4WDcTA2kd_us</episode-num>
+    <rating>
+      <value>R</value>
+    </rating>
+  </programme>
+<programme start="20261227004703 +0000" stop="20261227032650 +0000" channel="freemoviesplus_amg02042c1eng_US">
+    <title lang="en">The Grey</title>
+    <desc lang="en">Oilmen stranded in Alaska must survive wolves and brutal conditions.</desc>
+    <category lang="en">Talk show &amp; Entertainment</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg02042/resized_images/resized_9b10cc53f12d04f5ad07375ff9b17b30be531fc2b9083cf0c4c6577ac943b6a9_fmp2220png_768_432.jpeg" />
+    <episode-num system="dd_progid">amg02042c32_AFwV2UcyTbtzTkc2q8SWu61_us</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261226211611 +0000" stop="20261226225519 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Clown</title>
+    <desc lang="en">Trapped in his fun house, teens fight for their lives as they are stalked by a killer clown.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_18775fae3d1552dc4a99edac4eda6865123d4a1ca7315387c60e6abf0d847fc4_clown1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_Clown_Feature_2997_20_Amagi_US</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261226225519 +0000" stop="20261227003039 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Master of the Universe</title>
+    <desc lang="en">A young man must use his powers to fight an evil alien army that wants to take over the universe.</desc>
+    <category lang="en">Kids</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_614dee2dbb8efdd88d0d2022df1ea7cd778ce4608f5409c066997f41b90e7a45_masteroftheuniverse1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_MasterOfTheUniverse_Feature_2997_20_Amagi_US</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227003039 +0000" stop="20261227011940 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Z Nation</title>
+    <desc lang="en">Our Heroes are captured by the Zeros and they meet the Queen of the Zeros, "La Reina."</desc>
+    <category lang="en">Action</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_1b5e1129e10e2f9f8fb757867c26572d46cc47241885862393a3684c10c9a4ca_stationcoverart1920x1080lgjpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_ZNation_212_2997_20_US</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227011940 +0000" stop="20261227020557 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Disaster Strike Force</title>
+    <desc lang="en">A devastating deep freeze threatens the East Coast.</desc>
+    <category lang="en">Action</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_28a83d1bc180f8cba2830291898d2f0a54731ebf029f0fb4720dd07537941f72_disasterstrikeforce960x540jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_DisasterStrikeForce_EP5_Feature_2997_20_US</episode-num>
     <rating>
       <value>TV14</value>
     </rating>
   </programme>
-<programme start="20261226170000 +0000" stop="20261226175117 +0000" channel="coldcasefiles_aeccf_US">
-    <title lang="en">Cold Case Files Classic</title>
-    <desc lang="en">A woman helps police solve the murder of another young woman.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/AECCF/resized_65925b4587607c9f496d9f61c5a9b2820dd63b161fc611285c4b90671fbca8b2_coldcasefileschannelimage1920x1080jpg_768_432.jpeg" />
-    <episode-num system="dd_progid">AECCF_5545_214399_US</episode-num>
+<programme start="20261227020557 +0000" stop="20261227035023 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Hansel and Gretel</title>
+    <desc lang="en">In a modern retelling of the classic horror tale, siblings are enslaved in a gruesome house of horrors.</desc>
+    <category lang="en">Action</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_8c9e4e40ff41bba795b988a46aa1ab51338ccc39fee2c6c7574b558a3424781d_hanselandgretel1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_HanselAndGretel_Feature_2997_20_Amagi_US</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
   </programme>
-<programme start="20261226161059 +0000" stop="20261226175159 +0000" channel="theasylummoviechannel_tasmc_US">
-    <title lang="en">6 Headed Shark Attack</title>
-    <desc lang="en">A 6-Headed Shark attacks a marriage boot camp on a remote island. No one is safe in the water, or on land.</desc>
-    <category lang="en">Action</category>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_e70da86f7091474abe342aeb3fc91698d1c34d46d864a897b4406d978a59b13e_6headedsharkattack1920x1080jpg_768_432.jpeg" />
-    <episode-num system="dd_progid">tasmc_6HeadedSharkAttack_2997_20_US</episode-num>
+<programme start="20261226204543 +0000" stop="20261226224046 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">Sleepaway Camp (Edited Version)</title>
+    <desc lang="en">After a terrible boating accident killed her family, shy Angela Baker (Felissa Rose, Return to Sleepaway Camp) went to live with her eccentric Aunt Martha and her cousin Ricky. This summer, Martha decides to send them both to Camp Arawak, a place to enjoy the great outdoors. Shortly after their arrival, a series of bizarre and violent accidents begin to claim the lives of various campers. Has a dark secret returned from the camps past or will an unspeakable horror end the summer season for all?</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117521288-52541967-52525612</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+  </programme>
+<programme start="20261226224046 +0000" stop="20261227004552 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">The Titan Find (Edited Version)</title>
+    <desc lang="en">A crew of scientists arrives on a far, cold planet to examine archaic artifacts of unknown origin. They discover that their German enemies already have a ship there.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117521289-52541967-52525612</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227004552 +0000" stop="20261227024055 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">Creeping Death</title>
+    <desc lang="en">Halloween was always Tims favorite holidayuntil his mother was diagnosed with brain cancer. Now, all he wants is a quiet night in. That is quickly disrupted when his friends pay him an unwanted visit, after stealing a mysterious sack from the doorstep of a local crazy. This sacrilegious act unleashes the Aos Si, a Celtic spirit that walks the Earth on Halloween. They must band together and survive the night or make the ultimate offeringtheir lives--this Halloween, all who trick are treats.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117521290-52541967-52525612</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227024055 +0000" stop="20261227041102 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">House on Haunted Hill</title>
+    <desc lang="en">A millionaire offers ten thousand dollars to five people if they agree to stay overnight in a large, spooky, rented house. When you consider that the millionaire is Vincent Price, and the film is directed by Schlock master William Castle, you can bet the five guests are in for a long, bumpy night. This super shocker of the century was a smash hit upon its 1959 release. For architecture buffs, the home used for the exteriors of the haunted house was actually designed by Frank Lloyd Wright and built in 1924!</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117521291-52541967-52525612</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
