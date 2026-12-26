@@ -21,6 +21,7 @@ on:
       - "dedupe_m3u.py"
       - "prune_playlists.py"
       - "normalize_playlists.py"
+      - "retry_fetch.py"
 
 permissions:
   contents: write
@@ -59,32 +60,24 @@ jobs:
           fi
           mkdir -p output playlists
 
+      # retry_fetch.py retries each failed request; do not rerun the whole script,
+      # because a failed refetch deletes output that an earlier pass built
       - name: Filter M3U playlists
         id: m3u
         continue-on-error: true
         run: |
-          # retry on non-zero exit or any "FAILED" line (filter_epg.py exits 0 on fetch errors)
-          for delay in 30 60 120 0; do
-            python filter_m3u.py 2>&1 | tee m3u.log
-            rc=${PIPESTATUS[0]}
-            [ "$rc" -eq 0 ] && ! grep -q '\] FAILED' m3u.log && exit 0
-            [ "$delay" -gt 0 ] && sleep "$delay"
-          done
-          exit 1
+          set -o pipefail
+          python retry_fetch.py filter_m3u.py 2>&1 | tee m3u.log
+          ! grep -q '\] FAILED' m3u.log
 
       - name: Filter and merge EPG
         id: epg
         if: ${{ !cancelled() }}
         continue-on-error: true
         run: |
-          # retry on non-zero exit or any "FAILED" line (filter_epg.py exits 0 on fetch errors)
-          for delay in 30 60 120 0; do
-            python filter_epg.py 2>&1 | tee epg.log
-            rc=${PIPESTATUS[0]}
-            [ "$rc" -eq 0 ] && ! grep -q '\] FAILED' epg.log && exit 0
-            [ "$delay" -gt 0 ] && sleep "$delay"
-          done
-          exit 1
+          set -o pipefail
+          python retry_fetch.py filter_epg.py 2>&1 | tee epg.log
+          ! grep -q '\] FAILED' epg.log
 
       - name: Remove duplicate channels from M3U lists
         id: dedupe
