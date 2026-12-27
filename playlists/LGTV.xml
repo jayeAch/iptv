@@ -1,13 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-<channel id="MovieSphere LG US_MOVSPLGUS_US">
-    <display-name>MovieSphere</display-name>
-    <icon src="https://db6iftd8li11q.cloudfront.net/Moviesphere/MovieSphere_LG_White_800x200.png" />
-  </channel>
-<channel id="shoutmovies_stmvs_US">
-    <display-name>Shout! Movies</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Shout_Movies/LG_SM_Logo_400x200.png" />
-  </channel>
 <channel id="theasylummoviechannel_tasmc_US">
     <display-name>The Asylum</display-name>
     <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Asylum_Movie_Channel_Logo_LG_400x200.png" />
@@ -24,36 +16,172 @@
     <display-name>Forensic Files</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99992255/400x200.png?type=white_cropped" />
   </channel>
-<channel id="coldcasefiles_aeccf_US">
-    <display-name>Cold Case Files</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/Cold_Case_Files_Channel_Logo_Image_200x800.png" />
-  </channel>
-<channel id="us-trublufactual_trublu_1">
-    <display-name>TruBlu</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/1565/lg/142485/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="us-aenetworks_crime360_1">
-    <display-name>A&amp;E Crime 360</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/393/lg/9045f5/LG-Logo-PNG-100x100_v4.png" />
-  </channel>
-<channel id="us-aenetworks_kriminal_1">
-    <display-name>Crimes Cults Killers by A&amp;E</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/1055/lg/22f210/LG-Logo-PNG-100x100_v2.png" />
-  </channel>
-<channel id="us-ae_networks_livepdgreatestshifts_1">
-    <display-name>A&amp;E Live PD Greatest Shifts</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/2183/lg/ea1ed8/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="livepdpresents_lpdpr_US">
-    <display-name>Live PD Presents</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/LG/LivePDPresents/Live_PD_Presents_logo_400x200.png" />
-  </channel>
-<programme start="20261227133913 +0000" stop="20261227151551 +0000" channel="theasylummoviechannel_tasmc_US">
-    <title lang="en">Age of Ice</title>
-    <desc lang="en">A family vacationing in Egypt battles rapidly freezing temperatures to reach safety before the new Ice Age.</desc>
+<programme start="20261227192332 +0000" stop="20261227195143 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A Native American woman was brutally killed in the desert of New Mexico, and the crime scene was rich in forensic evidence: tire tracks, shoe impressions and even the murder weapons.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0BBT14T04DBT/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0BBT14T04DBT</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227195143 +0000" stop="20261227202304 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In 1991, San Francisco pornographer Artie Mitchell was murdered in his home. His brother and business partner Jim is found near the scene carrying a rifle and later confesses to shooting Artie. The question is whether the shooting was premeditated.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0AEMGI9V7C5C/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0AEMGI9V7C5C</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227202304 +0000" stop="20261227205136 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A car carrying three men pulls up alongside another on an Alaskan highway and fires shots, leaving a passenger dead. One of the passengers in the killer's car agrees to testify against his friends. The resulting trials don't end the carnage.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0U44QRZHG5FD/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0U44QRZHG5FD</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227205136 +0000" stop="20261227212009 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">Heavy rains and snow run-off carried manure into Milwaukee's water supply in 1993, leading to an epidemic of gastrointestinal illness affecting 400,000 people.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0MQ2DXCDLRIT/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0MQ2DXCDLRIT</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227212009 +0000" stop="20261227214823 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In 2004, Mary Ann Clibbery was found brutally murdered in her Illinois business and investigators had to determine if this was a robbery gone wrong or a calculated murder.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0AH17X780N9Q/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0AH17X780N9Q</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261227214823 +0000" stop="20261227221700 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A young TV news producer is raped and murdered in her apartment. Investigators turn to the Commonwealth of Virginia's DNA Databank.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM05ZQ9QHFJCE1/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM05ZQ9QHFJCE1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227190546 +0000" stop="20261227200433 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">Charles seemed like a helpful nurse, moving easily between hospitals. However, behind the façade, he had been secretly killed patients for years, avoiding suspicion by constantly changing jobs until investigators uncovered his deadly pattern.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0U7UWCKK8RFU/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0U7UWCKK8RFU</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227200433 +0000" stop="20261227205948 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">Steve Wright killed five women over a six-week period in the winter of 2006 without motive or explanation.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0BUAZ6D9UX1Q/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0BUAZ6D9UX1Q</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227205948 +0000" stop="20261227215354 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">Peter Sutcliffe, also known as The Yorkshire Ripper, was convicted of killing thirteen women and attempting to murder seven others.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0M1DK8N5HL9M/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0M1DK8N5HL9M</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227215354 +0000" stop="20261227224815 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">Ian Huntley abducted two ten-year-old schoolgirls, Holly Wells and Jessica Chapman, and murdered them.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0E9RF2FVANOC/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0E9RF2FVANOC</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227193150 +0000" stop="20261227200500 +0000" channel="FREQ541-US">
+    <title lang="en">Crime Report with Christina Randall</title>
+    <desc lang="en">Christina reports on CdeBaca's fatal shooting of her son-in-law. Then, she explores a tragic bungee jumping.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/4pomgui366n4102rxdtovgyqn/w1920_h1080/4pomgui366n4102rxdtovgyqn.jpg" />
+    <episode-num system="dd_progid">2749368</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227200500 +0000" stop="20261227203910 +0000" channel="FREQ541-US">
+    <title lang="en">Crime Report with Christina Randall</title>
+    <desc lang="en">Christina discusses the missing submersible exploring the Titanic. Then, she updates on Nikki Alcaraz.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/o7ft9grltfll16r7y4gcpfm5z/w1920_h1080/o7ft9grltfll16r7y4gcpfm5z.jpg" />
+    <episode-num system="dd_progid">2749369</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227203910 +0000" stop="20261227211305 +0000" channel="FREQ541-US">
+    <title lang="en">Crime Report with Christina Randall</title>
+    <desc lang="en">Join Christina as she discusses an alien sighting. Then, the case of a hotel manager sued for toe-sucking.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/unbrtws01kpc10udmt8fhegr0/w1920_h1080/unbrtws01kpc10udmt8fhegr0.jpg" />
+    <episode-num system="dd_progid">2749374</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227211305 +0000" stop="20261227214715 +0000" channel="FREQ541-US">
+    <title lang="en">Crime Report with Christina Randall</title>
+    <desc lang="en">Christina discusses a daughter's deadly plot against her family, the aftermath, and her father's forgiveness.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/1x49i4aukkuge1lytdgso94bi/w1920_h1080/1x49i4aukkuge1lytdgso94bi.jpg" />
+    <episode-num system="dd_progid">3827475</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227214715 +0000" stop="20261227222255 +0000" channel="FREQ541-US">
+    <title lang="en">Crime Report with Christina Randall</title>
+    <desc lang="en">Christina explores the disturbing case of Susan, a pig farmer with a dark secret, and her shocking crimes.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/emeoc8qd8xji19s3eq9exec84/w1920_h1080/emeoc8qd8xji19s3eq9exec84.jpg" />
+    <episode-num system="dd_progid">3827526</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227182846 +0000" stop="20261227203257 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">End Times</title>
+    <desc lang="en">In a post-apocalyptic zombie wasteland, a grizzled mercenary and a young woman must fight their way to safety.</desc>
     <category lang="en">Action</category>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_0e0ed9820ca4042d875e2b684f5dc796d25fcf08e2c3a07e3d1b1b77c3803bcd_ageofice1920x1080jpg_768_432.jpeg" />
-    <episode-num system="dd_progid">tasmc_AgeOfIce_Feature_2997_20_US</episode-num>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_d35ef00f2dc94f885f6f3925bb1cac12d4ef60e33a8b237ed0f128f54903c7ad_endtimes1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_EndTimes_Feature_2997_20_US</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261227203257 +0000" stop="20261227221655 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">The Bell Witch Haunting</title>
+    <desc lang="en">Sheriff's Dept. released found footage of murder/suicide connected with a supernatural event from the 1800s.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_826e63c287e9657c299936f5dba958751e19af79a80f71b269b8eac377846f6c_thebellwitchhaunting1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_TheBellWitchHaunting_Feature_2997_20_US</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
