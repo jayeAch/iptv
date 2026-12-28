@@ -10,6 +10,8 @@ GLOBAL_EXCLUDE_LIST = [
 
 # All other entries (alphabetized, case-insensitive, deduplicated)
   "21 Jump Street",
+  "Farscape",
+  "Stargate",
   "Disney Channel",
   "In The Heat Of The Night",
   "Six Million Dollar Man",
@@ -200,6 +202,7 @@ GLOBAL_EXCLUDE_LIST = [
   "Your Pretty Face Is Going to Hell",
   "El Rey Rebel",
   "Mr.Bean",
+  "Star Trek",
   "800 Pound Gorilla",
   "Sony One | Comedy TV",
   "8 Out of 10 Cats",
