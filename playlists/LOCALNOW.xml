@@ -8,6 +8,10 @@
     <display-name>BuzzFeed Unsolved</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/A7FA55BD-F771-46DA-B7A0-B974DA61DF21/3-1x1.png" />
   </channel>
+<channel id="localnow.D10ACB25-D8D4-4445-9D47-30195BD2DE7E">
+    <display-name>American Crimes</display-name>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D10ACB25-D8D4-4445-9D47-30195BD2DE7E/3-1x1.png" />
+  </channel>
 <channel id="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
     <display-name>48 Hours</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/3-1x1.png" />
@@ -173,6 +177,14 @@
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
     <episode-num system="dd_progid">program-scream-factory-tv-20261229012159</episode-num>
+  </programme>
+<programme start="20261228214700 +0000" stop="20261228223600 +0000" channel="localnow.D10ACB25-D8D4-4445-9D47-30195BD2DE7E">
+    <title lang="en">American Greed</title>
+    <desc lang="en">Explore the dark side of the American dream and life behind bars, featuring award-winning series American Greed and Lockup.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D10ACB25-D8D4-4445-9D47-30195BD2DE7E/0-2x3.png" />
+    <episode-num system="onscreen">S15E20</episode-num>
+    <episode-num system="xmltv_ns">14.19.</episode-num>
   </programme>
 <programme start="20261228215900 +0000" stop="20261228225800 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
     <title lang="en">48 Hours</title>
