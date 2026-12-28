@@ -1035,6 +1035,7 @@ NAME_PINS: dict[str, tuple[str, ...]] = {
         vevo
         iheart
         qello
+        that's 70s
         loupe
         mtv biggest pop
         mtv classic
