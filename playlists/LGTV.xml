@@ -1,32 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-<channel id="MovieSphere LG US_MOVSPLGUS_US">
-    <display-name>MovieSphere</display-name>
-    <icon src="https://db6iftd8li11q.cloudfront.net/Moviesphere/MovieSphere_LG_White_800x200.png" />
-  </channel>
 <channel id="99992272">
     <display-name>FilmRise Free Movies</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99992272/400x200.png?type=white_cropped" />
-  </channel>
-<channel id="freemoviesplus_amg02042c1eng_US">
-    <display-name>Free Movies Plus</display-name>
-    <icon src="https://preview-amagistv-amg02042-cloudport.now.amagi.tv/Images/S3/FMPLOGOLG.png" />
-  </channel>
-<channel id="us-gsn_cinevault_80s_1">
-    <display-name>CINEVAULT</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/691/lg/e11147/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="us-gsn_cinevault_classics_2">
-    <display-name>CINEVAULT Classics</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/1043/lg/374298/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="shoutmovies_stmvs_US">
-    <display-name>Shout! Movies</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Shout_Movies/LG_SM_Logo_400x200.png" />
-  </channel>
-<channel id="mytimemovienetworkus_mytimea_US">
-    <display-name>MyTime Movie Network</display-name>
-    <icon src="https://d23edfjfpc1xrv.cloudfront.net/MyTime_Logo_300x200.png" />
   </channel>
 <channel id="theasylummoviechannel_tasmc_US">
     <display-name>The Asylum</display-name>
@@ -35,18 +11,6 @@
 <channel id="us-cinedigm_entertainment_corp_screamboxtv_1">
     <display-name>Screambox TV</display-name>
     <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="us-amc_scaresbyshudder_1">
-    <display-name>Scares by Shudder</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/1566/lg/835604/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="FREQ874">
-    <display-name>Horror by ALTER</display-name>
-    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=400&amp;height=200&amp;url=https://static.frequency.com/studio/gunpowderandsky/channels/874-400x200.png" />
-  </channel>
-<channel id="lionsgatenetwork_amg00353c94_us">
-    <display-name>Lionsgate Network</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/LG-Logo-PNG-400x200px.png" />
   </channel>
 <channel id="FREQ541-US">
     <display-name>Mysteria</display-name>
@@ -60,40 +24,281 @@
     <display-name>Forensic Files</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99992255/400x200.png?type=white_cropped" />
   </channel>
-<channel id="99992257">
-    <display-name>Unsolved Mysteries</display-name>
-    <icon src="https://image.xumo.com/v1/channels/channel/99992257/400x200.png?type=white_cropped" />
-  </channel>
-<channel id="coldcasefiles_aeccf_US">
-    <display-name>Cold Case Files</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/Cold_Case_Files_Channel_Logo_Image_200x800.png" />
-  </channel>
-<channel id="us-trublufactual_trublu_1">
-    <display-name>TruBlu</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/1565/lg/142485/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="us-aenetworks_crime360_1">
-    <display-name>A&amp;E Crime 360</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/393/lg/9045f5/LG-Logo-PNG-100x100_v4.png" />
-  </channel>
-<channel id="us-aenetworks_kriminal_1">
-    <display-name>Crimes Cults Killers by A&amp;E</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/1055/lg/22f210/LG-Logo-PNG-100x100_v2.png" />
-  </channel>
-<channel id="us-ae_networks_livepdgreatestshifts_1">
-    <display-name>A&amp;E Live PD Greatest Shifts</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/2183/lg/ea1ed8/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="livepdpresents_lpdpr_US">
-    <display-name>Live PD Presents</display-name>
-    <icon src="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/aenetworks/LG/LivePDPresents/Live_PD_Presents_logo_400x200.png" />
-  </channel>
-<channel id="us-lawandcrime_samsung">
-    <display-name>Law&amp;Crime</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/226/lg/649349/LG-Logo-PNG-100x100_v1.png" />
-  </channel>
-<channel id="us-scripps_courttv_4">
-    <display-name>Court TV</display-name>
-    <icon src="http://img.platform.wurl.dev/channel/1516/lg/0f59a3/LG-Logo-PNG-100x100_v2.png" />
-  </channel>
+<programme start="20261228221314 +0000" stop="20261228224125 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">The body of 16-year-old Leanne Tiernan was discovered nine months after she disappeared. Forensic scientists found clues that painted a virtual portrait of her killer.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0E3KUZWSG7C3/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0E3KUZWSG7C3</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261228224125 +0000" stop="20261228231029 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">When two boys are brutally attacked, investigators rely on evidence fished out of a nearby pond. It became the first case where diatom analysis was used to place a suspect at the scene of the crime.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM064KNGUV6LXX/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM064KNGUV6LXX</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261228231029 +0000" stop="20261228233940 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">When the decomposed body of a teenage girl is discovered, police have no clues to her identity. To solve the case, investigators turn to bug larvae found on the body.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM05X9KY77UG8H/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM05X9KY77UG8H</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261228233940 +0000" stop="20261229000724 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A young woman is found dead in her apartment. With little evidence at the scene, the case turns cold.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM09SEC2D2ZO1L/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM09SEC2D2ZO1L</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261229000724 +0000" stop="20261229003602 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">A drive-by shooting leaves one man dead and another seriously wounded. Cell phone calls and shell casings point to a suspect, but authorities are unable to place him at the crime scene.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0H6IU6VETP4P/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0H6IU6VETP4P</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261229003602 +0000" stop="20261229010414 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">The wife of a respected police officer was murdered in her own home. The crime went unsolved for more than a decade, until a newly formed cold case unit took a fresh look at the evidence.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0SQSTSFYJ4AH/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0SQSTSFYJ4AH</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261229010414 +0000" stop="20261229013526 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">When police in the Great Plains are called about a dead body, they do a background check on the victim.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0GWNV586WXHX/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0GWNV586WXHX</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261229013526 +0000" stop="20261229020311 +0000" channel="99992255">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">In 1986, Gary Dale Larson was stabbed to death in his Edmond, Oklahoma home and then the killer sexually assaulted Larson's girlfriend Janet Haynes.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM015ZL2M4GABK/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992255%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM015ZL2M4GABK</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261228221545 +0000" stop="20261228235714 +0000" channel="99992272">
+    <title lang="en">Smothered</title>
+    <desc lang="en">A food critic (Carly Pope) finds her life turned upside down when her uninhibited mother (Christine Baranski) arrives unannounced at Christmas. Desperate to offload her, she enlists the help of a chef (Bobby Cannavale) - with surprising results.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0MTRBGT3JBV2/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992272%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0MTRBGT3JBV2</episode-num>
+  </programme>
+<programme start="20261228235714 +0000" stop="20261229014205 +0000" channel="99992272">
+    <title lang="en">A Christmas Break</title>
+    <desc lang="en">When her school is slated for closure, middle school principal Addison Tate invites Hollywood star and former flame Dylan Davidson to direct the school play - and save the school.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0MW91Y5J19MV/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992272%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0MW91Y5J19MV</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+<programme start="20261229014205 +0000" stop="20261229031546 +0000" channel="99992272">
+    <title lang="en">Christmas Story</title>
+    <desc lang="en">In this touching family film, we see how an orphaned young boy became the iconic Santa Claus. Subtitled.</desc>
+    <category lang="en">Movies</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM09W30VYWJPUD/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992272%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM09W30VYWJPUD</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261228220017 +0000" stop="20261228225846 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">The story of serial killer Geoffrey Evans and his accomplice John Shaw, who hit headlines in 1976 after the murders of two women in Ireland.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0Y2ZLPI8R2G3/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0Y2ZLPI8R2G3</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228225846 +0000" stop="20261228235501 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">The chilling story of Mark Martin, who murdered three homeless women in his quest to become Nottingham's first serial killer.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0IUUEWDN03G9/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0IUUEWDN03G9</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228235501 +0000" stop="20261229005206 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">The story of Malcolm Green, who was jailed for life for the brutal murder of a Cardiff prostitute, only to kill again when he was released after 18 years.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM0EJN1EI5RQ9D/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM0EJN1EI5RQ9D</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261229005206 +0000" stop="20261229015100 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">The story of the Beltway sniper attacks. John Allen and his teenage accomplice carried out the brutal series of shootings that killed ten.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM02VLNG4OJEYH/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM02VLNG4OJEYH</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261229015100 +0000" stop="20261229024951 +0000" channel="99993006">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">The story of one of the most prolific serial killers in Canadian history, dubbed The Pig Farmer Killer.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image.xumo.com/v1/assets/asset/XM065UP5QY8UIH/768x432.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99993006%2F768x432.jpg%3Ftype%3DchannelTile" />
+    <episode-num system="dd_progid">XM065UP5QY8UIH</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228215212 +0000" stop="20261228224407 +0000" channel="FREQ541-US">
+    <title lang="en">Prime Crime</title>
+    <desc lang="en">When a missing teenager's remains are found in a wooded area, suspicion falls on a police officer.</desc>
+    <category lang="en">Crime</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/7370893906986031994/solid/rectangle/w1920_h1080/18mu5tzrce1301tu6lgwuzj514.jpg" />
+    <episode-num system="dd_progid">6517225</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228224407 +0000" stop="20261229011039 +0000" channel="FREQ541-US">
+    <title lang="en">Rotten Mango</title>
+    <desc lang="en">TikTok mom dates prison killers and makes her daughters call them "Daddy."</desc>
+    <category lang="en">Crime</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/7392681351983414722/solid/rectangle/w1920_h1080/1lrxnay7xsoet1ukkmlah3fjgy.jpg" />
+    <episode-num system="dd_progid">7048847</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261229011039 +0000" stop="20261229021937 +0000" channel="FREQ541-US">
+    <title lang="en">Rotten Mango</title>
+    <desc lang="en">Teen model married Malaysian prince, then fled, alleging she endured nightly razor torture during marriage.</desc>
+    <category lang="en">Crime</category>
+    <icon src="https://d1biytugnv36sr.cloudfront.net/resize?width=768&amp;height=432&amp;url=https://images.frequency.com/video/7392681224908953599/solid/rectangle/w1920_h1080/yqv88xpw96yn1s05un4mjzsk3.jpg" />
+    <episode-num system="dd_progid">7063557</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228211326 +0000" stop="20261228225241 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Zombie Apocalypse</title>
+    <desc lang="en">After a zombie plague wipes out 90% of America, survivors fight cross-country to Catalina Island.</desc>
+    <category lang="en">Action</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_54c3ef17bef426009ed5a90fbb5d0b4a00e8510de13be5f8db1e2ae718874b17_zombieapocalypse1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_ZombieApocalypse_2997_20_US</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228225241 +0000" stop="20261229002821 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Dragon</title>
+    <desc lang="en">A princess must recruit the most brave and powerful swordsmen to vanquish a dark wizard and his dragon.</desc>
+    <category lang="en">Action</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_a7cc813fbca0d2d8ccddf6676e86e1d95c270cb0901f8d4c92dcb8c4f8e868f9_dragon1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_Dragon_Feature_2997_20_Amagi_US</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261229002821 +0000" stop="20261229020552 +0000" channel="theasylummoviechannel_tasmc_US">
+    <title lang="en">Mega Shark vs Mecha Shark</title>
+    <desc lang="en">When Mega Shark returns, the government unleashes the top-secret aquatic robot to defeat the monster.</desc>
+    <category lang="en">Action</category>
+    <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/tasmc/resized_9dc8b24477e3ec6b62913b963002340640c3b77af1acfaeb82fbe5094fe09bd0_megasharkvsmechashark1920x1080jpg_768_432.jpeg" />
+    <episode-num system="dd_progid">tasmc_MegaSharkVsMechaShark_Feature_2997_20_US</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228204031 +0000" stop="20261228223037 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">Maniac</title>
+    <desc lang="en">Frank Zito is a deeply disturbed man, haunted by the traumas of unspeakable childhood abuse. And when these horrific memories begin to scream inside his mind, Frank prowls the seedy streets of New York City to stalk and slaughter innocent young women. Now Frank has begun a relationship with a beautiful photographer, yet his vile compulsions remain. This is the story of a Maniac.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117825945-52541967-52525612</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228223037 +0000" stop="20261228230040 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">Bloody Bites</title>
+    <desc lang="en">Streaming exclusively from Bloody Disgusting and Scotchworthy Productions, Bloody Bites is a compilation of snack-sized horror films that will terrorize, astonish, disturb, and excite genre fans across the globe.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117825946-56852242-56731215</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261228230040 +0000" stop="20261229000546 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">The Island</title>
+    <desc lang="en">The islanders of Sloborn, incuding newly pregnant 15-year-old Evelin, remain unaware of the deadly virus sweeping their island as they go about their busy lives.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117825947-56748802-56731217</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+  </programme>
+<programme start="20261229000546 +0000" stop="20261229011049 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">The Island</title>
+    <desc lang="en">As Evelin struggles with her pregnancy, more and more people are succumbing to the sickness, the origin of which policeman Mikkel begins to question.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117825948-56748802-56731217</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+  </programme>
+<programme start="20261229011049 +0000" stop="20261229015551 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">Tales From The Void</title>
+    <desc lang="en">Katies new pregnancy brings with it unforeseen complications that grow exponentially more horrifying in her uptight religious community.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117825949-56820990-56798691</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261229015551 +0000" stop="20261229022555 +0000" channel="us-cinedigm_entertainment_corp_screamboxtv_1">
+    <title lang="en">The Trouble With Tessa</title>
+    <desc lang="en">Tessa returns from their overnight meeting to find that someone has been in their home...and stolen the tapes. As they attempt to come to terms with their new reality, Betsy drops in for afternoon tea and shares unsettling information that shifts the entire narrative around Amelias disappearance. Tessa begins to suspect that their privacy has been compromised in more ways than one, even as more bizarre disturbances emerge from the basement. What began as a search for answers has quickly become a descent into something far deeper.</desc>
+    <category lang="en">Drama</category>
+    <icon src="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-768x432_v1.png" />
+    <episode-num system="dd_progid">US-CineverseEntertainmentCorp-117825950-56843976-56820277</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
 </tv>
