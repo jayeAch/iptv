@@ -266,7 +266,7 @@ NAME_OVERRIDES: dict[str, str] = {
     'wheels & steel': 'Automotive',
     '5 trucking hell': 'Automotive',
     'electricnow': 'Entertainment',  # Electric Entertainment shows (The Librarians, Leverage), not music
-    'lionsgate network': 'Movies',
+    'lionsgate network': 'Entertainment',
     'tribeca': 'Movies',
     'paramount+ picks': 'Entertainment',
     'pure flix tv': 'Faith',
