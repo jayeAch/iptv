@@ -12,21 +12,9 @@
     <display-name>48 Hours</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/3-1x1.png" />
   </channel>
-<channel id="localnow.596E8325-B870-491C-8DF8-C279814C5538">
-    <display-name>Court TV</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/596E8325-B870-491C-8DF8-C279814C5538/3-1x1.png" />
-  </channel>
-<channel id="localnow.EE5C8C56-77A4-4D7D-BF0E-FAED2AC0F396">
-    <display-name>Court TV Legendary Trials</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/EE5C8C56-77A4-4D7D-BF0E-FAED2AC0F396/3-1x1.png" />
-  </channel>
 <channel id="localnow.41830D3A-37B5-4C6C-B242-A08B82B441D9">
     <display-name>Forensic Files</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/41830D3A-37B5-4C6C-B242-A08B82B441D9/3-1x1.png" />
-  </channel>
-<channel id="localnow.558211BE-E921-43BA-9C55-9DE79921BF9C">
-    <display-name>FBI Files</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/558211BE-E921-43BA-9C55-9DE79921BF9C/3-1x1.png" />
   </channel>
 <channel id="localnow.86B50402-32F0-4EBF-9AF8-65DAE9C09A44">
     <display-name>Mysteria</display-name>
@@ -36,10 +24,6 @@
     <display-name>Crime Scenes</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/A60BF0C6-3ED5-4A10-B189-FE6864B29180/3-1x1.png" />
   </channel>
-<channel id="localnow.105AF9C8-EDE4-4F5B-95E7-9DD5A17E261F">
-    <display-name>True Crime Now</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/105AF9C8-EDE4-4F5B-95E7-9DD5A17E261F/3-1x1.png" />
-  </channel>
 <channel id="localnow.70E6008B-8E98-4B80-8CE2-D721592DF1C1">
     <display-name>World's Most Evil Killers</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/70E6008B-8E98-4B80-8CE2-D721592DF1C1/3-1x1.png" />
@@ -47,6 +31,10 @@
 <channel id="localnow.DDAE054E-F126-420F-89D8-72465BE2FD9A">
     <display-name>FilmRise True Crime</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/DDAE054E-F126-420F-89D8-72465BE2FD9A/3-1x1.png" />
+  </channel>
+<channel id="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <display-name>Scream Factory TV</display-name>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/3-1x1.png" />
   </channel>
 <channel id="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
     <display-name>Screambox TV</display-name>
@@ -64,25 +52,111 @@
     <display-name>Horror Plus</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/3-1x1.png" />
   </channel>
-<programme start="20261229165414 +0000" stop="20261229190829 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
-    <title lang="en">Dreamscape</title>
-    <desc lang="en">Entering dreams to fight nightmares.</desc>
+<programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
+    <title lang="en">Screambox TV</title>
+    <desc lang="en">Your home for horror featuring Screambox exclusives, originals, and curated horror movies and TV to make you scream 24/7.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/06FFDD3B-A149-4023-8EF8-96685EB19DDE/0-2x3.png" />
+  </programme>
+<programme start="20261229215200 +0000" stop="20261229224500 +0000" channel="localnow.70E6008B-8E98-4B80-8CE2-D721592DF1C1">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">The case of Stefano Brizzi, who murdered and consumed part of a police officer.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/70E6008B-8E98-4B80-8CE2-D721592DF1C1/0-2x3.png" />
+    <episode-num system="onscreen">S02E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.</episode-num>
+  </programme>
+<programme start="20261229213538 +0000" stop="20261229233342 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">Shrooms</title>
+    <desc lang="en">A group of American teenagers can't distinguish between hallucination and reality</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
-    <episode-num system="dd_progid">program-horror-plus-20261229165414</episode-num>
+    <episode-num system="dd_progid">program-horror-plus-20261229213538</episode-num>
   </programme>
-<programme start="20261229190829 +0000" stop="20261229213538 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
-    <title lang="en">Nosferatu the Vampyre</title>
-    <desc lang="en">An unusually contemplative version of Dracula, in which the vampire bears the cross of not being able to get old and die.</desc>
+<programme start="20261229233342 +0000" stop="20261230014052 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">Silent Hill Revelation</title>
+    <desc lang="en">When her adoptive father disappears, Sharon Da Silva is drawn into a strange and terrifying alternate reality that holds answers to the horrific nightmares that have plagued her since childhood.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
-    <episode-num system="dd_progid">program-horror-plus-20261229190829</episode-num>
+    <episode-num system="dd_progid">program-horror-plus-20261229233342</episode-num>
   </programme>
-<programme start="20261229171200 +0000" stop="20261229182800 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
-    <title lang="en">Exes</title>
-    <desc lang="en">Dark Matter TV collects the best film &amp; TV from the dark side. Fans of Sci-Fi, Horror, and Action, unite! We feature fan favorites, cult classics, and obsession worthy series. Discover new and old content from film buffs you can trust.</desc>
+<programme start="20261230014052 +0000" stop="20261230035058 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">Season Of The Witch</title>
+    <desc lang="en">14th-century knights transport a suspected witch to a monastery, where monks deduce that her powers.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
+    <episode-num system="dd_progid">program-horror-plus-20261230014052</episode-num>
+  </programme>
+<programme start="20261229220000 +0000" stop="20261229233000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
+    <title lang="en">Muckman</title>
+    <desc lang="en">Mickey O'Hara is a television producer on the skids whose career was virtually destroyed when his attempt to discover the legendary backwoods demon Muckman was exposed as a pathetic fraud on live television. Using his in with sexy trash TV personality Asia Buchanan (Anju McIntyre) as leverage he persuades small time cable mogul Otto Van Sant to give him one last chance to redeem himself. Claiming a secret source in the backwoods of Pennsylvania, Mickey and Asia, along with technical crew Jerome “Curly” Baker, Drew Simmons, production manager Pauline Stark and able assistant Billie Mulligan set off to find and exploit the Muckie Mystery. They’re met in the middle of nowhere by Cletus Hobbs, Mickey’s secret source, who leads them to the cabin which will be their home base for the production. After a disastrous first night Cletus meets them in the morning accompanied by his cretinous cousins Horace and Elmer, who take the gang to their “Muckman Mooseum” on the edge of a nearby swamp. Various Muckman artifacts, including a Muckman skull under glass, are on display. More convincing is the unearthly howl the crew hears outside the museum. Giving chase, the gang sees a hirsute figure fleeing through the woods (leaving behind the unbearable stench characteristic of Muckman), capturing a glimpse of the creature on tape. That night they get an even better look at the monster when it attacks their cabin, and the following evening when the crew attempts to document the capture of the creature in a trap set by Cletus and his boys all hell breaks loose. The creature appears big as life. Chaos ensues, there is blood and dismemberment, but all is not as it seems. Cletus and his gang have their own agenda, as do Mickey and Asia, and even Billie knows more than she lets on. In the end there are more things loose in the woods than anyone suspects, and the swamps unleash a few secrets as well.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/79549FA0-4EBE-48C3-957F-037BA02E827F/0-2x3.png" />
+    <episode-num system="dd_progid">program-epg-horror-machine-20261229220000</episode-num>
+  </programme>
+<programme start="20261229233000 +0000" stop="20261230013000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
+    <title lang="en">Max Reload and the Nether Blasters</title>
+    <desc lang="en">A small town video game store clerk must go from zero to hero after accidentally unleashing the forces of evil from a cursed Colecovision video game cartridge.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/79549FA0-4EBE-48C3-957F-037BA02E827F/0-2x3.png" />
+    <episode-num system="dd_progid">program-epg-horror-machine-20261229233000</episode-num>
+  </programme>
+<programme start="20261229203900 +0000" stop="20261229224300 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">The Memory Keeper</title>
+    <desc lang="en">In a dystopian future where all of humanity's memories have become government-regulated transactional products, mankind's crown-jewel memory is stolen - the answer to where we come from.</desc>
     <category lang="en">Sci-Fi</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
-    <episode-num system="dd_progid">program-tricoast_tv_dark_matter_01-2026-12-29-1712</episode-num>
+    <episode-num system="dd_progid">program-tricoast_tv_dark_matter_01-2026-12-29-2039</episode-num>
+  </programme>
+<programme start="20261229224300 +0000" stop="20261230003100 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Lilith</title>
+    <desc lang="en">A family sequesters themselves in a high-rise apartment after the mysterious death of their daughter Lilith. Haunted by their past, the survivor's lies, deceits and strange behavior will have you asking: who killed Lilith and who will be next?</desc>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
+    <episode-num system="dd_progid">program-tricoast_tv_dark_matter_01-2026-12-29-2243</episode-num>
+  </programme>
+<programme start="20261230003100 +0000" stop="20261230021700 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Better Watch Out</title>
+    <desc lang="en">On a quiet suburban street, a babysitter must defend a twelve-year-old boy from intruders, only to discover it's far from a normal home invasion.</desc>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+<programme start="20261230021700 +0000" stop="20261230041500 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Run Baby Run</title>
+    <desc lang="en">Diana, deaf from birth, begins her training in an idyllic rural landscape, until she comes across a mysterious runner. Hidden behind the darkness of the hood of his sweatshirt, the runner and Diana begin a small running competition that degenerates int...</desc>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+<programme start="20261229215616 +0000" stop="20261229232326 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Creature From The Haunted Sea</title>
+    <desc lang="en">A crook bumps off members of his crew and blame their deaths on a sea creature that actually exists.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
+    <episode-num system="dd_progid">program-scream-factory-tv-20261229215616</episode-num>
+  </programme>
+<programme start="20261229232326 +0000" stop="20261230011612 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Dr. Giggles</title>
+    <desc lang="en">A madman who believes he's a doctor begins murdering people and becoming infatuated with a teenage girl.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
+    <episode-num system="dd_progid">program-scream-factory-tv-20261229232326</episode-num>
+  </programme>
+<programme start="20261230011612 +0000" stop="20261230032529 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Nosferatu The Vampyre [German-Language Version]</title>
+    <desc lang="en">Count Dracula moves from Transylvania to Wismar, spreading the Black Plague across the land.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
+    <episode-num system="dd_progid">program-scream-factory-tv-20261230011612</episode-num>
+  </programme>
+<programme start="20261229220100 +0000" stop="20261229230000 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
+    <title lang="en">48 Hours</title>
+    <desc lang="en">Investigative reports on crime and justice cases.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/0-2x3.png" />
+    <episode-num system="dd_progid">SH000167470000</episode-num>
   </programme>
 </tv>
