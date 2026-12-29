@@ -16,6 +16,7 @@ GLOBAL_EXCLUDE_LIST = [
   "Earth Final Conflict",
   "The X-Files",
   "The 4400",
+  "Teen Wolf",
   "Walking Dead",
   "Disney Channel",
   "In The Heat Of The Night",
