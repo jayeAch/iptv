@@ -232,6 +232,8 @@ NAME_OVERRIDES: dict[str, str] = {
     'reelz famous and infamous': 'True Crime',
     'sea patrol': 'Action',
     'designated survivor': 'Drama',
+    'filmrise made in canada': 'Entertainment',
+    'filmrise free series': 'Entertainment',
     'degrassi': 'Drama',
     'stories by amc': 'Drama',
     'pulse': 'Drama',
