@@ -13,6 +13,7 @@ GLOBAL_EXCLUDE_LIST = [
   "Farscape",
   "Stargate",
   "Z Nation",
+  "The X-Files",
   "The 4400",
   "Walking Dead",
   "Disney Channel",
