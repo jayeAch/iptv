@@ -259,6 +259,7 @@ NAME_OVERRIDES: dict[str, str] = {
     'get.factual': 'Documentaries',
     'wonder': 'Documentaries',
     'shockwave': 'Documentaries',
+    'ifc films picks': 'Entertainment',
     'river monsters': 'Nature',
     'real wild': 'Nature',
     'magellantv wildest': 'Nature',
