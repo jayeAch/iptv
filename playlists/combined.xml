@@ -960,10 +960,6 @@
     <display-name>FilmRise True Crime</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/DDAE054E-F126-420F-89D8-72465BE2FD9A/3-1x1.png" />
   </channel>
-<channel id="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
-    <display-name>Scream Factory TV</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/3-1x1.png" />
-  </channel>
 <channel id="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
     <display-name>Screambox TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/06FFDD3B-A149-4023-8EF8-96685EB19DDE/3-1x1.png" />
@@ -1020,6 +1016,7 @@
 <channel id="6a1610bebdf296985fd95603-66180428e06c9878b6d9d76c"><display-name>Plex24</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/dffc8d37-e5af-41e1-ade1-b36379ec773c/Plex24-forDarkRDX.png" /></channel>
 <channel id="6a1610bebdf296985fd95603-66bfb17c144c201b8b61c10d"><display-name>RCM</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/f2c732af-553a-4ec1-b8ab-14277415e5b0/RCM_logo_white_-_Angela_Chan.png" /></channel>
 <channel id="6a1610bebdf296985fd95603-6aa779185ceba459edaf9997"><display-name>Scandal</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/0813fc98-7d64-4d08-8edb-2e48dc886d36/Plex_SCANDAL_Logo_Light_1500x1000RDX.png" /></channel>
+<channel id="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><display-name>Scream Factory TV</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/9043fa4d-851d-4cca-bc0c-ae48981b91ad/ScreamFactoryTV_logo_light_-_Paige_Sherman.png" /></channel>
 <channel id="6a1610bebdf296985fd95603-641db53c2f7a0fca29488c99"><display-name>Screambox TV</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/9bcf51d4-22a5-4271-9445-21f38e29cf57/scream_box_tv_rdx.png" /></channel>
 <channel id="6a1610bebdf296985fd95603-6707dc42da81682f2d1e6846"><display-name>Sheriffs El Dorado County</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/ea9a1621-fb9e-4c60-b8c4-57d57a8a12df/SheriffsElDoradoCounty_Color_Logo_wht_TXT_RDX.png" /></channel>
 <channel id="6a1610bebdf296985fd95603-6582a024a90606db3c841b1b"><display-name>The FBI Files</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/7c8f08bd-78d1-45e6-a447-ad9c0142963d/FilmRise_FBIFilesThe_Logo_Color.png" /></channel>
@@ -1231,7 +1228,6 @@
 <programme channel="670587" start="20261230185423 +0000" stop="20261230210452 +0000"><title>The Lincoln Lawyer</title><desc>A lawyer working out of his Lincoln Continental scores a jackpot case defending a Beverly Hills playboy against rape and attempted murder charges.</desc></programme>
 <programme channel="670587" start="20261230210452 +0000" stop="20261230232159 +0000"><title>A Most Wanted Man</title><desc>When a mysterious immigrant arrives in Hamburg, U.S. and German intelligence agencies race to determine his identity and intentions.</desc></programme>
 <programme channel="670587" start="20261230232159 +0000" stop="20261231012453 +0000"><title>Criminal</title><desc>In a desperate attempt to stop an international terrorist, the CIA implants the memories and skills of an elite agent into the mind of a criminal.</desc></programme>
-<programme channel="715950" start="20261229212814 +0000" stop="20261229232241 +0000"><title>The Island Of Dr. Moreau</title><desc>A deranged scientist performs genetic experiments with horrific results.</desc></programme>
 <programme channel="715950" start="20261229232241 +0000" stop="20261230012525 +0000"><title>The Hudsucker Proxy</title><desc>A man quickly climbs his way up the corporate ladder.</desc></programme>
 <programme channel="715950" start="20261230012525 +0000" stop="20261230030914 +0000"><title>Overnight Delivery</title><desc>Friends have 24 hours to stop a package, prevent disaster and fall in love.</desc></programme>
 <programme channel="715950" start="20261230030914 +0000" stop="20261230051709 +0000"><title>Arthur</title><desc>Love threatens to come between a drunken playboy and his inheritance.</desc></programme>
@@ -1722,11 +1718,6 @@
         <title>Life on the Line</title>
         <desc>A Texas lineman (John Travolta) and his crew risk their lives to keep the electrical grid running during a deadly storm.</desc>
         <icon src="https://images.pluto.tv/series/69408e031a8e9be91b862b55/tile_1765838583285.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="62bdabbc5611f2000761ca30-CA" start="20261229222400 +0000" stop="20261229232300 +0000">
-        <title>The New Detectives</title>
-        <desc>When victims of murder know their killers, they are often caught off guard. But even the best-laid plans leave traces of the forsaken trust.</desc>
-        <icon src="https://images.pluto.tv/series/62d1c1ecbe1ffb0014fb596e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="62ea3f8a38acc80007072d26-CA" start="20261230000000 +0000" stop="20261230014400 +0000">
         <title>The Rental</title>
@@ -8283,11 +8274,6 @@
         <desc>Ridgway remains one of the most prolific murderers in U.S. history. He evaded capture for decades, even killing prostitutes while his young son waited in the back of his car.</desc>
         <icon src="https://images.pluto.tv/series/6568726409a89300137826db/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="63808dc806aa4700075f319a-GB" start="20261229223252 +0000" stop="20261229232452 +0000">
-        <title>Forensic Investigators: Milosevic Family</title>
-        <desc>Four bodies – two adults and two children – were found shot in a house in an outer suburb of Canberra. Inside the house was evidence that would not only lead investigators to the killer, but would uncover a secret buried for three years.</desc>
-        <icon src="https://images.pluto.tv/series/5dc98dcfa2a37aae296eafc0/tile_1797546613898.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="63808dc806aa4700075f319a-GB" start="20261229232452 +0000" stop="20261230001752 +0000">
         <title>Forensic Investigators: Russell Street</title>
         <desc>Policewoman Angela Taylor was killed when a car exploded outside Melbourne's Russell Street police headquarters. What clues were found among the debris? Who was responsible?</desc>
@@ -12163,11 +12149,6 @@
         <desc>In 1991, 19-year-old aspiring actress Heather Stigliano was beaten and stabbed to death in her Myrtle Beach apartment during a robbery. James Whipple was caught weeks later and confessed, saying he killed her for drug money.</desc>
         <icon src="https://images.pluto.tv/series/6a55047c0bd9448d8128161b/tile_1783956605364.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
-<programme channel="61c1e7f38413090007c640db-NO" start="20261229225213 +0000" stop="20261229232213 +0000">
-        <title>Comedy Central Pluto TV</title>
-        <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
-        <icon src="https://images.pluto.tv/series/6a9a6a34198ce62db371b58b/tile_1788504629689.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
 <programme channel="61c1e7f38413090007c640db-NO" start="20261229232213 +0000" stop="20261229235213 +0000">
         <title>Comedy Central Pluto TV</title>
         <desc>Smil! Comedy Central Pluto TV har underholdning i bøttevis for deg med de beste komedieseriene, de mest legendariske stand-up showene og de villeste seriene og mye mye mer.</desc>
@@ -14122,11 +14103,6 @@
         <title>Deep Red SV</title>
         <desc>Allt börjar med ett mord och ett barnskrik. Ett medium ser under en seans hur någon i hennes omgivning är skyldig. När hon senare sitter hemma i sin lägenhet blir hon överfallen och kallblodigt mördad. En granne ser dråpet genom fönstret.</desc>
         <icon src="https://images.pluto.tv/series/63e4f99090b2250013c66d9b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    </programme>
-<programme channel="61814b9a9704450007e52316-SE" start="20261229222100 +0000" stop="20261229232200 +0000">
-        <title>The FBI Files: The Murdering Cowboy</title>
-        <desc>The sun set on the Wild West long ago, but some people refused to notice. Claude Dallas was one of them. A wily trapper, Dallas typified the rugged individualism that forged this country. He went too far when he killed two game wardens in 1981.</desc>
-        <icon src="https://images.pluto.tv/series/61fa87b5fef5db001a0ea299/tile_1796423806420.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     </programme>
 <programme channel="690488f374601d957af0106b-SE" start="20261229231032 +0000" stop="20261229233825 +0000">
         <title>Våra värsta år: I Can't Believe It's Butter</title>
@@ -24206,14 +24182,6 @@
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4a7140ca57245e1392ae1708e0979408/images/gracenote/assets/p304463_b_h6_ab.jpg" />
     <rating system="USA Parental Rating">TV14</rating>
   </programme>
-<programme channel="645518dc5f92519688baed84d025b14e" start="20261229230009 +0000" stop="20261229232437 +0000">
-    <title>Jail</title>
-    <sub-title>Jail</sub-title>
-    <desc>A woman kicks the officer in the face.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8f67e3afd8de08eae3fc4a51f26226f7/rokuFeed/assets/e1213c9e8c785e089a504fbdfc7b9fe9.jpg" />
-    <episode-num system="onscreen">S02E12</episode-num>
-    <rating system="USA Parental Rating">TV14</rating>
-  </programme>
 <programme channel="645518dc5f92519688baed84d025b14e" start="20261229232437 +0000" stop="20261229234942 +0000">
     <title>Jail</title>
     <sub-title>Jail</sub-title>
@@ -25181,14 +25149,6 @@
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8f67e3afd8de08eae3fc4a51f26226f7/rokuFeed/assets/e1213c9e8c785e089a504fbdfc7b9fe9.jpg" />
     <episode-num system="onscreen">S06E23</episode-num>
     <rating system="USA Parental Rating">TV14</rating>
-  </programme>
-<programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261229230106 +0000" stop="20261229232430 +0000">
-    <title>Forensic Files</title>
-    <sub-title>Forensic Files</sub-title>
-    <desc>In 2003, Kathy Lorick was murdered on a Concord, California, jogging trail in the middle of the day.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg" />
-    <episode-num system="onscreen">S14E15</episode-num>
-    <rating system="USA Parental Rating">TVMA</rating>
   </programme>
 <programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261229232430 +0000" stop="20261229234821 +0000">
     <title>Forensic Files</title>
@@ -26160,6 +26120,14 @@ The founder of American Atheists disappeared in 1995 along with one of her sons,
     <desc>A woman's deadly walk in the woods was ruled a hunting accident until a strange letter appeared.</desc>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg" />
     <episode-num system="onscreen">S09E02</episode-num>
+    <rating system="USA Parental Rating">TVMA</rating>
+  </programme>
+<programme channel="62945e18ab825bfd8b4995d9bd14917b" start="20261231232323 +0000" stop="20261231234437 +0000">
+    <title>Forensic Files</title>
+    <sub-title>Forensic Files</sub-title>
+    <desc>Body of an unknown female is discovered 700 miles away from where a college student went missing.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/76c556224ae757e6b2a81bcb1aade466/rokuFeed/assets/7ad726a6089f535abea48c7f80cb9ce2.jpg" />
+    <episode-num system="onscreen">S13E35</episode-num>
     <rating system="USA Parental Rating">TVMA</rating>
   </programme>
 <programme start="20261229230000 +0000" stop="20261229235100 +0000" channel="99951490">
@@ -29987,11 +29955,6 @@ The founder of American Atheists disappeared in 1995 along with one of her sons,
     <desc lang="en">Aaron Wilder, a man living a sheltered life, is challenged by his deceased mother to perform a scavenger hunt in Asia. Can he do it? What will he find? And, what the heck is Shariko?</desc>
     <episode-num system="dd_assetid">XM05NEL573RDG3</episode-num>
   </programme>
-<programme start="20261229220345 +0000" stop="20261229232303 +0000" channel="9999615">
-    <title lang="en">Old Strangers</title>
-    <desc lang="en">Three friends reconnect in a secluded mountain town after a long quarantine. While out for a hike, the trio stumble upon something dark and terrible in the deep woods.</desc>
-    <episode-num system="dd_assetid">XM09L0TB8DIQ42</episode-num>
-  </programme>
 <programme start="20261229232303 +0000" stop="20261230020732 +0000" channel="9999615">
     <title lang="en">Painted Skin: The Resurrection</title>
     <desc lang="en">A millennia-old fox spirit is freed from her frozen prison and transforms into a dangerous seductress, consuming living hearts in search for her chance to become human.</desc>
@@ -30951,27 +30914,6 @@ The founder of American Atheists disappeared in 1995 along with one of her sons,
     <episode-num system="onscreen">S01E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
-<programme start="20261229215616 +0000" stop="20261229232326 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
-    <title lang="en">Creature From The Haunted Sea</title>
-    <desc lang="en">A crook bumps off members of his crew and blame their deaths on a sea creature that actually exists.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
-    <episode-num system="dd_progid">program-scream-factory-tv-20261229215616</episode-num>
-  </programme>
-<programme start="20261229232326 +0000" stop="20261230011612 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
-    <title lang="en">Dr. Giggles</title>
-    <desc lang="en">A madman who believes he's a doctor begins murdering people and becoming infatuated with a teenage girl.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
-    <episode-num system="dd_progid">program-scream-factory-tv-20261229232326</episode-num>
-  </programme>
-<programme start="20261230011612 +0000" stop="20261230032529 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
-    <title lang="en">Nosferatu The Vampyre [German-Language Version]</title>
-    <desc lang="en">Count Dracula moves from Transylvania to Wismar, spreading the Black Plague across the land.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
-    <episode-num system="dd_progid">program-scream-factory-tv-20261230011612</episode-num>
-  </programme>
 <programme start="20261229231040 +0000" stop="20261229234153 +0000" channel="99992255">
     <title lang="en">Forensic Files</title>
     <desc lang="en">Forensic computer analysis, blood spatter analysis and a painstaking investigation lead police to a lawyer husband Michael "Mick" Fletcher with a motive to kill his wife since he was having a sexual affair with judge Susan Chrzanowski.</desc>
@@ -31271,6 +31213,21 @@ The founder of American Atheists disappeared in 1995 along with one of her sons,
 <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="6a1610bebdf296985fd95603-621674502c2627c068e73ada"><title>FrightFlix</title><desc>Cult Horror, Sci-Fi and Grindhouse features that deliver shivers!</desc><category>Adrenaline + Sci-Fi</category><rating><value>NR</value></rating></programme>
 <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="6a1610bebdf296985fd95603-621674502c2627c068e73ada"><title>FrightFlix</title><desc>Cult Horror, Sci-Fi and Grindhouse features that deliver shivers!</desc><category>Adrenaline + Sci-Fi</category><rating><value>NR</value></rating></programme>
 <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="6a1610bebdf296985fd95603-621674502c2627c068e73ada"><title>FrightFlix</title><desc>Cult Horror, Sci-Fi and Grindhouse features that deliver shivers!</desc><category>Adrenaline + Sci-Fi</category><rating><value>NR</value></rating></programme>
+<programme start="20261229232326 +0000" stop="20261230011612 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Dr. Giggles (1992)</title><desc>A madman who believes he's a doctor begins murdering people and becoming infatuated with a teenage girl.</desc><category>Horror</category><category>Comedy</category><category>Drama</category><category>Mystery</category><category>Thriller</category><rating><value>R</value></rating></programme>
+<programme start="20261230011612 +0000" stop="20261230032529 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Nosferatu The Vampyre [German-Language Version] (1979)</title><desc>Count Dracula moves from Transylvania to Wismar, spreading the Black Plague across the land.</desc><category>Adrenaline + Sci-Fi</category><rating><value>PG</value></rating></programme>
+<programme start="20261230032529 +0000" stop="20261230043540 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Puppet Master: Doktor Death (2026)</title><desc>A beautiful med student must face off against the demon that inhabits the evil Doktor Death puppet.</desc><category>Adrenaline + Sci-Fi</category><rating><value>TV-MA</value></rating></programme>
+<programme start="20261230043540 +0000" stop="20261230061227 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Last Straw (2024)</title><desc>A small town killing spree lands on the doorstep of a rural diner.</desc><category>Action</category><category>Drama</category><rating><value>R</value></rating></programme>
+<programme start="20261230061227 +0000" stop="20261230080218 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Mystery Science Theater 3000</title><sub-title>MST3K: Demon Squad</sub-title><desc>Joel's crew watch as a paranormal investigator tries to save the world in DEMON SQUAD.</desc><category>Adrenaline + Sci-Fi</category><episode-num system="onscreen">S13E6</episode-num><episode-num system="xmltv_ns">12.5.</episode-num><rating><value>UR</value></rating></programme>
+<programme start="20261230080218 +0000" stop="20261230095335 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Piranha (1978) (1978)</title><desc>When flesh-eating piranhas are released into a summer resort's rivers, the guests become their next meal.</desc><category>Horror</category><category>Thriller</category><category>Science Fiction</category><category>Comedy</category><rating><value>R</value></rating></programme>
+<programme start="20261230095335 +0000" stop="20261230102103 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Backlot</title><sub-title>Backlot: Summer Of Fear: Interview With John Carpenter</sub-title><desc>John Carpenter discusses several films from his celebrated career in this interview.</desc><category>Adrenaline + Sci-Fi</category><episode-num system="onscreen">S1E12</episode-num><episode-num system="xmltv_ns">0.11.</episode-num><rating><value>TV-14</value></rating></programme>
+<programme start="20261230102103 +0000" stop="20261230114833 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>The Little Shop of Horrors (1960)</title><desc>A clumsy young man nurtures a plant and discovers that it's carnivorous, forcing him to kill to feed it.</desc><category>Comedy</category><category>Horror</category><category>Fantasy</category><rating><value>TV-14</value></rating></programme>
+<programme start="20261230114833 +0000" stop="20261230132855 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Hell Comes to Frogtown (2026)</title><desc>It's up to Sam Hell and the armed beauty Spangle to brave the barren wasteland once known as Earth.</desc><category>Adrenaline + Sci-Fi</category><rating><value>R</value></rating></programme>
+<programme start="20261230132855 +0000" stop="20261230151233 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Puppet Master (2026)</title><desc>A former psychic commits suicide after discovering animated, murderous puppets.</desc><category>Adrenaline + Sci-Fi</category><rating><value>R</value></rating></programme>
+<programme start="20261230151233 +0000" stop="20261230170506 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>C.H.U.D. (1984)</title><desc>Bizarre disappearances in NYC that point to something unsavory in the sewers.</desc><category>Horror</category><category>Science Fiction</category><rating><value>R</value></rating></programme>
+<programme start="20261230170506 +0000" stop="20261230184826 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Steve Niles' Remains (2011)</title><desc>After the world's population turns into zombies, a group of survivors dice with death in an abandoned casino.</desc><category>Horror</category><category>Action</category><category>Drama</category><category>Science Fiction</category><category>Thriller</category><rating><value>TV-MA</value></rating></programme>
+<programme start="20261230184826 +0000" stop="20261230200952 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>White Zombie (1932)</title><desc>A man turns to a witch doctor to lure the woman he loves away from her fiancé, but turns her into a zombie.</desc><category>Horror</category><rating><value>TV-PG</value></rating></programme>
+<programme start="20261230200952 +0000" stop="20261230214914 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Lady Frankenstein (1971)</title><desc>When Dr. Frankenstein is killed by a monster, his daughter and his lab assistant continue his experiments.</desc><category>Horror</category><category>Science Fiction</category><rating><value>R</value></rating></programme>
+<programme start="20261230214914 +0000" stop="20261230232923 +0000" channel="6a1610bebdf296985fd95603-6351991cccee3e1547a8831e"><title>Maniac Cop 2 (2026)</title><desc>The undead killer cop team up with a NYC serial killer to hunt down the criminals who murdered him in prison.</desc><category>Adrenaline + Sci-Fi</category><rating><value>R</value></rating></programme>
 <programme start="20261229214524 +0000" stop="20261230000256 +0000" channel="6a1610bebdf296985fd95603-636d46934ea1109a7d205a55"><title>Hit and Run (2012)</title><desc>A former getaway driver jeopardizes his Witness Protection Plan.</desc><category>Comedy</category><category>Action</category><category>Adventure</category><category>Romance</category><category>Thriller</category><rating><value>R</value></rating></programme>
 <programme start="20261230000256 +0000" stop="20261230031141 +0000" channel="6a1610bebdf296985fd95603-636d46934ea1109a7d205a55"><title>Flyboys (2006)</title><desc>World War I aerial battles</desc><category>Drama</category><category>Romance</category><category>War</category><category>Action</category><category>History</category><category>Adventure</category><rating><value>PG-13</value></rating></programme>
 <programme start="20261230031141 +0000" stop="20261230061947 +0000" channel="6a1610bebdf296985fd95603-636d46934ea1109a7d205a55"><title>K-19: The Widowmaker (2002)</title><desc>When Russia's first nuclear submarine malfunctions on its maiden voyage, the crew must race to save the ship.</desc><category>War</category><category>Drama</category><category>History</category><category>Thriller</category><rating><value>PG-13</value></rating></programme>
@@ -31977,7 +31934,6 @@ The founder of American Atheists disappeared in 1995 along with one of her sons,
 <programme start="20261230205745 +0000" stop="20261230220000 +0000" channel="647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873"><title>The Commish</title><sub-title>The Commish: S4 E7 - Revenge</sub-title><desc>Tony's former partner seeks revenge for a long jail sentence.</desc><category>Movies</category><episode-num system="onscreen">S4E7</episode-num><episode-num system="xmltv_ns">3.6.</episode-num><rating><value>TV-14</value></rating></programme>
 <programme start="20261230220000 +0000" stop="20261230225233 +0000" channel="647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873"><title>To Serve and Protect</title><sub-title>Episode 5</sub-title><desc>A family dispute erupts when a sex worker is arrested. Police attend a violent assault.</desc><category>Movies</category><episode-num system="onscreen">S1E5</episode-num><episode-num system="xmltv_ns">0.4.</episode-num><rating><value>14+</value></rating></programme>
 <programme start="20261230225233 +0000" stop="20261230234508 +0000" channel="647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873"><title>To Serve and Protect</title><sub-title>Episode 6</sub-title><desc>Police attend a call of multiple fights involving weapons at a nightclub.</desc><category>Movies</category><episode-num system="onscreen">S1E6</episode-num><episode-num system="xmltv_ns">0.5.</episode-num><rating><value>14+</value></rating></programme>
-<programme start="20261229213407 +0000" stop="20261229232237 +0000" channel="647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06"><title>Cyber Tracker 2 (Syndicated) (1995)</title><desc>Cyborgs posing as agent (Don "The Dragon" Wilson) and wife (Stacie Foster) commit murders.</desc><category>Action</category><category>Adventure</category><category>Science Fiction</category><category>Thriller</category><rating><value>NR</value></rating></programme>
 <programme start="20261229232237 +0000" stop="20261230010000 +0000" channel="647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06"><title>Galaxy Of Terror [Broadcast Edit] (1981)</title><desc>Neurotic astronauts face a giant worm and other monsters on a distant planet.</desc><category>Horror</category><category>Action</category><category>Adventure</category><category>Science Fiction</category><rating><value>NR</value></rating></programme>
 <programme start="20261230010000 +0000" stop="20261230014630 +0000" channel="647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06"><title>Z Nation</title><sub-title>Warren's Wedding</sub-title><desc>Warren is unable to stop Murphy and the others from committing an atrocity as misplaced revenge.</desc><category>Adrenaline + Sci-Fi</category><episode-num system="onscreen">S4E7</episode-num><episode-num system="xmltv_ns">3.6.</episode-num><rating><value>TV-14</value></rating></programme>
 <programme start="20261230014630 +0000" stop="20261230023330 +0000" channel="647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06"><title>Z Nation</title><sub-title>Crisis of Faith</sub-title><desc>Warren and the group encounter a mysterious stranger who they think is a grave robber.</desc><category>Adrenaline + Sci-Fi</category><episode-num system="onscreen">S4E8</episode-num><episode-num system="xmltv_ns">3.7.</episode-num><rating><value>TV-14</value></rating></programme>
@@ -32288,7 +32244,6 @@ The founder of American Atheists disappeared in 1995 along with one of her sons,
 <programme start="20261230210407 +0000" stop="20261230213519 +0000" channel="64305451fc3be5947773c339-636d9edc4ea1109a7d205a72"><title>Great Crimes And Trials</title><sub-title>Murdered by the Mob</sub-title><desc>The film explores a family's fight against mafia, focusing on the case of Peppino Impastato's death</desc><category>Crime</category><episode-num system="onscreen">S1E7</episode-num><episode-num system="xmltv_ns">0.6.</episode-num><rating><value>NR</value></rating></programme>
 <programme start="20261230213519 +0000" stop="20261230223228 +0000" channel="64305451fc3be5947773c339-636d9edc4ea1109a7d205a72"><title>Mafia's Greatest Hits</title><sub-title>Man of Steel &amp; Heroin</sub-title><desc>Carmine Galante, despite being incarcerated for a significant portion of his career</desc><category>Crime</category><episode-num system="onscreen">S1E7</episode-num><episode-num system="xmltv_ns">0.6.</episode-num><rating><value>NR</value></rating></programme>
 <programme start="20261230223228 +0000" stop="20261230233216 +0000" channel="64305451fc3be5947773c339-636d9edc4ea1109a7d205a72"><title>Mafia's Greatest Hits</title><sub-title>Donnie Brasco</sub-title><desc>Joe Pistone, former FBI agent, reveals his six-year Mafia infiltration, leading to over 100 convictions</desc><category>Crime</category><episode-num system="onscreen">S1E8</episode-num><episode-num system="xmltv_ns">0.7.</episode-num><rating><value>NR</value></rating></programme>
-<programme start="20261229210608 +0000" stop="20261229232240 +0000" channel="64305451fc3be5947773c339-642d67a42476824150b0a6e9"><title>Left Behind</title><desc>A small group of survivors is left behind after millions of people suddenly vanish and the world is plunged into chaos and destruction.</desc><category>Movies</category><rating><value>NONADULT</value></rating></programme>
 <programme start="20261229232240 +0000" stop="20261230010940 +0000" channel="64305451fc3be5947773c339-642d67a42476824150b0a6e9"><title>Assault on Station 33</title><desc>Terrorists take over a veteran hospital while Jason, a war hero dealing with PTSD, visits his therapist there. His family, a high-ranking general, and others are caught in the crisis. Jason becomes their only shot at getting out safely. Contains strong language and violence.</desc><category>Movies</category><rating><value>NONADULT</value></rating></programme>
 <programme start="20261230010940 +0000" stop="20261230024734 +0000" channel="64305451fc3be5947773c339-642d67a42476824150b0a6e9"><title>Hot Property</title><desc>Hot Property is an anarchic satire for 'generation rent'. An un-romantic comedy about love, greed and psychotic estate agents. Set amid London's deranged property market and self-parodying hipster culture. Contains very strong language, strong sex references and drug misuse.</desc><category>Movies</category><rating><value>NONADULT</value></rating></programme>
 <programme start="20261230024734 +0000" stop="20261230042533 +0000" channel="64305451fc3be5947773c339-642d67a42476824150b0a6e9"><title>Ride In The Whirlwind (1966)</title><desc>Three cowboys, mistaken for members of an outlaw gang, are relentlessly pursued by a posse. This film contains language and attitudes of its time, that some viewers may find offensive.</desc><category>Movies</category><rating><value>NONADULT</value></rating></programme>
@@ -34289,13 +34244,6 @@ The founder of American Atheists disappeared in 1995 along with one of her sons,
     <title lang="en">Puppy Love</title>
     <desc lang="en">Despite a dreadful first date, two dog owners with opposite personalities are forced to continue seeing each other when their dogs hit it off, and puppies end up on the way. But maybe puppy love isn't all that's in the cards for this couple!</desc>
     <category lang="en">Movies</category>
-  </programme>
-<programme channel="crime-scene-solvers-uk" start="20261229221655 +0000" stop="20261229232244 +0000">
-    <title lang="en">Crime Scene Solvers</title>
-    <sub-title lang="en">S05 : E08 Crime Scene Solvers</sub-title>
-    <desc lang="en">On September 11th 2011, in Èze, near Monaco, the owner of a luxury villa discovers the lifeless hanging body of his tenant, a rich German businessman.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Entertainment</category>
   </programme>
 <programme channel="crime-scene-solvers-uk" start="20261229232244 +0000" stop="20261230003307 +0000">
     <title lang="en">Crime Scene Solvers</title>
