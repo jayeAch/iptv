@@ -22,7 +22,6 @@ on:
       - "prune_playlists.py"
       - "normalize_playlists.py"
       - "retry_fetch.py"
-      - "scrub_playlists.py"
 
 permissions:
   contents: write
@@ -116,9 +115,6 @@ jobs:
           else
             git rm -q --ignore-unmatch .needs_rebuild
           fi
-
-          # runs after any restore, so excluded names never get committed
-          python scrub_playlists.py
 
           git add -A playlists/
           if git diff --cached --quiet; then
