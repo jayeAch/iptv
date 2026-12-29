@@ -268,7 +268,7 @@ NAME_OVERRIDES: dict[str, str] = {
     'electricnow': 'Entertainment',  # Electric Entertainment shows (The Librarians, Leverage), not music
     'lionsgate network': 'Movies',
     'tribeca': 'Movies',
-    'paramount+ picks': 'Movies',
+    'paramount+ picks': 'Entertainment',
     'pure flix tv': 'Faith',
     'byutv': 'Faith',
     'people are awesome': 'Pop Culture',
