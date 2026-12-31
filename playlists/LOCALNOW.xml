@@ -1,9 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-<channel id="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
-    <display-name>Free Movies Plus</display-name>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/3-1x1.png" />
-  </channel>
 <channel id="localnow.A7FA55BD-F771-46DA-B7A0-B974DA61DF21">
     <display-name>BuzzFeed Unsolved</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/A7FA55BD-F771-46DA-B7A0-B974DA61DF21/3-1x1.png" />
@@ -15,6 +11,10 @@
 <channel id="localnow.41830D3A-37B5-4C6C-B242-A08B82B441D9">
     <display-name>Forensic Files</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/41830D3A-37B5-4C6C-B242-A08B82B441D9/3-1x1.png" />
+  </channel>
+<channel id="localnow.558211BE-E921-43BA-9C55-9DE79921BF9C">
+    <display-name>FBI Files</display-name>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/558211BE-E921-43BA-9C55-9DE79921BF9C/3-1x1.png" />
   </channel>
 <channel id="localnow.86B50402-32F0-4EBF-9AF8-65DAE9C09A44">
     <display-name>Mysteria</display-name>
@@ -44,73 +44,49 @@
     <display-name>Horror Plus</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/3-1x1.png" />
   </channel>
-<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
     <title lang="en">Screambox TV</title>
     <desc lang="en">Your home for horror featuring Screambox exclusives, originals, and curated horror movies and TV to make you scream 24/7.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/06FFDD3B-A149-4023-8EF8-96685EB19DDE/0-2x3.png" />
   </programme>
-<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="localnow.06FFDD3B-A149-4023-8EF8-96685EB19DDE">
     <title lang="en">Screambox TV</title>
     <desc lang="en">Your home for horror featuring Screambox exclusives, originals, and curated horror movies and TV to make you scream 24/7.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/06FFDD3B-A149-4023-8EF8-96685EB19DDE/0-2x3.png" />
   </programme>
-<programme start="20261230181735 +0000" stop="20261230211942 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
-    <title lang="en">Snowden</title>
-    <desc lang="en">The NSA's illegal surveillance techniques are leaked to the public by one of the agency's employees, Edward Snowden, in the form of thousands of classified documents distributed to the press.</desc>
-    <category lang="en">Movies</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
-    <episode-num system="dd_progid">program-foodfree-movie-plus-20261230181735</episode-num>
+<programme start="20261231004700 +0000" stop="20261231014300 +0000" channel="localnow.558211BE-E921-43BA-9C55-9DE79921BF9C">
+    <title lang="en">The FBI Files</title>
+    <desc lang="en">A nationwide FBI manhunt for a sniper who targets African-American men.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/558211BE-E921-43BA-9C55-9DE79921BF9C/0-2x3.png" />
+    <episode-num system="onscreen">S02E16</episode-num>
+    <episode-num system="xmltv_ns">1.15.</episode-num>
   </programme>
-<programme start="20261230211942 +0000" stop="20261230234911 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
-    <title lang="en">Sabotage</title>
-    <desc lang="en">Members of an elite DEA task force find themselves being taken down one by one after they rob a drug</desc>
-    <category lang="en">Movies</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
-    <episode-num system="dd_progid">program-foodfree-movie-plus-20261230211942</episode-num>
+<programme start="20261231014300 +0000" stop="20261231024200 +0000" channel="localnow.558211BE-E921-43BA-9C55-9DE79921BF9C">
+    <title lang="en">The FBI Files</title>
+    <desc lang="en">The FBI searches for a man who sneaks up on police officers in patrol cars and opens fire.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/558211BE-E921-43BA-9C55-9DE79921BF9C/0-2x3.png" />
+    <episode-num system="onscreen">S02E18</episode-num>
+    <episode-num system="xmltv_ns">1.17.</episode-num>
   </programme>
-<programme start="20261230234911 +0000" stop="20261231022714 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
-    <title lang="en">Triple 9</title>
-    <desc lang="en">Criminals and crooked cops hatch a devious scheme to use an honest lawman as a pawn for a heist.</desc>
-    <category lang="en">Movies</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
-    <episode-num system="dd_progid">program-foodfree-movie-plus-20261230234911</episode-num>
-  </programme>
-<programme start="20261231022714 +0000" stop="20261231032714 +0000" channel="localnow.6D30170C-D7B3-46A2-8C1F-302D8399F44D">
-    <title lang="en">Free Movies Plus</title>
-    <desc lang="en">Free Movies Plus is the ultimate channel for movie lovers, featuring blockbuster hits 24/7.</desc>
-    <category lang="en">Movies</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6D30170C-D7B3-46A2-8C1F-302D8399F44D/0-2x3.png" />
-  </programme>
-<programme start="20261230191800 +0000" stop="20261230201100 +0000" channel="localnow.70E6008B-8E98-4B80-8CE2-D721592DF1C1">
-    <title lang="en">World's Most Evil Prisoners</title>
-    <desc lang="en">Robber-turned-killer Erica Jenkins goes on a murder spree in Omaha.</desc>
+<programme start="20261231005400 +0000" stop="20261231015200 +0000" channel="localnow.70E6008B-8E98-4B80-8CE2-D721592DF1C1">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">A cold-blooded serial killer takes the lives of eleven people during a decade-long murder campaign.</desc>
     <category lang="en">True Crime</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/70E6008B-8E98-4B80-8CE2-D721592DF1C1/0-2x3.png" />
-    <episode-num system="onscreen">S03E04</episode-num>
-    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <episode-num system="onscreen">S06E09</episode-num>
+    <episode-num system="xmltv_ns">5.8.</episode-num>
   </programme>
-<programme start="20261230174722 +0000" stop="20261230195622 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
-    <title lang="en">Sea Fever</title>
-    <desc lang="en">A mysterious sea creature threatens a crew.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
-    <episode-num system="dd_progid">program-horror-plus-20261230174722</episode-num>
-  </programme>
-<programme start="20261230195622 +0000" stop="20261230214921 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
-    <title lang="en">Last Straw</title>
-    <desc lang="en">A small town killing spree lands on the doorstep of a rural diner, where a young waitress must fight for her life over the course of one long night.</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
-    <episode-num system="dd_progid">program-horror-plus-20261230195622</episode-num>
-  </programme>
-<programme start="20261230214921 +0000" stop="20261230234128 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
-    <title lang="en">Hush</title>
-    <desc lang="en">A deaf and mute writer who retreated into the woods to live a solitary life must fight for her life in silence</desc>
-    <category lang="en">Horror</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
-    <episode-num system="dd_progid">program-horror-plus-20261230214921</episode-num>
+<programme start="20261231015200 +0000" stop="20261231025300 +0000" channel="localnow.70E6008B-8E98-4B80-8CE2-D721592DF1C1">
+    <title lang="en">World's Most Evil Killers</title>
+    <desc lang="en">A serial killer works as a nurse in Texas and kills infants by injecting them with drugs.</desc>
+    <category lang="en">True Crime</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/70E6008B-8E98-4B80-8CE2-D721592DF1C1/0-2x3.png" />
+    <episode-num system="onscreen">S06E10</episode-num>
+    <episode-num system="xmltv_ns">5.9.</episode-num>
   </programme>
 <programme start="20261230234128 +0000" stop="20261231014032 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
     <title lang="en">The Stepfather</title>
@@ -119,49 +95,47 @@
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
     <episode-num system="dd_progid">program-horror-plus-20261230234128</episode-num>
   </programme>
-<programme start="20261230183000 +0000" stop="20261230200000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
-    <title lang="en">Horror Machine | Atomic Punks</title>
-    <desc lang="en">When the death of a gang member gets pinned on a female band, they go on a cross-country chase that ends in a showdown in the junker lots of New Vegas.</desc>
+<programme start="20261231014032 +0000" stop="20261231041907 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">Dominion: Prequel To The Exorcist</title>
+    <desc lang="en">The origin story of evil.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
+    <episode-num system="dd_progid">program-horror-plus-20261231014032</episode-num>
+  </programme>
+<programme start="20261231041907 +0000" stop="20261231062302 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">Piranha</title>
+    <desc lang="en">When flesh-eating piranhas are accidentally released into a summer resort's rivers.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
+    <episode-num system="dd_progid">program-horror-plus-20261231041907</episode-num>
+  </programme>
+<programme start="20261231062302 +0000" stop="20261231082815 +0000" channel="localnow.746F014B-ACE1-4DE4-B494-BFAE6DE92608">
+    <title lang="en">The Lure</title>
+    <desc lang="en">A genre-defying Polish horror-musical. Two mermaid sisters come ashore and become singers in a Warsaw nightclub, but their bond and survival are threatened when one falls for a human. A darkly feminist twist on "The Little Mermaid," bursting with synth-pop numbers, blood, and neon glamour.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/746F014B-ACE1-4DE4-B494-BFAE6DE92608/0-2x3.png" />
+    <episode-num system="dd_progid">program-horror-plus-20261231062302</episode-num>
+  </programme>
+<programme start="20261231010000 +0000" stop="20261231023000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
+    <title lang="en">Horror Machine | Awesome Killer Audition: It’s Murder Being A Star</title>
+    <desc lang="en">An open audition turns deadly when a deranged actor brings a real gun. Fame, fantasy, and reality collide in this shocking mockumentary.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/79549FA0-4EBE-48C3-957F-037BA02E827F/0-2x3.png" />
-    <episode-num system="dd_progid">program-epg-horror-machine-20261230183000</episode-num>
+    <episode-num system="dd_progid">program-epg-horror-machine-20261231010000</episode-num>
   </programme>
-<programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
-    <title lang="en">Horror Machine | 1000 Zombies!</title>
-    <desc lang="en">Over 3 hours of gory zombie chaos! Found footage, diaries, and undead carnage await. Can you survive the apocalypse? Learn before it's too late!</desc>
+<programme start="20261231023000 +0000" stop="20261231041500 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
+    <title lang="en">Horror Machine | By the Devil's Hands: The 666 Killer</title>
+    <desc lang="en">Explore the dark troubled world of the infamous 666 Killer and the last hypnotic hours of his victims as he continues his campaign of carnage. 6 days…6 victims…6 ways to DIE!</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/79549FA0-4EBE-48C3-957F-037BA02E827F/0-2x3.png" />
-    <episode-num system="dd_progid">program-epg-horror-machine-20261230200000</episode-num>
+    <episode-num system="dd_progid">program-epg-horror-machine-20261231023000</episode-num>
   </programme>
-<programme start="20261230220000 +0000" stop="20261230234500 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
-    <title lang="en">Horror Machine | Ancient Evil Unbound</title>
-    <desc lang="en">A team of soul searchers uncover a mysterious ancient Stone and quickly all hell breaks loose as psychological and paranormal activity ensues.</desc>
+<programme start="20261231041500 +0000" stop="20261231060000 +0000" channel="localnow.79549FA0-4EBE-48C3-957F-037BA02E827F">
+    <title lang="en">Horror Machine | All Sinners Night</title>
+    <desc lang="en">A reporter's wife committed suicide on Halloween, and he suspects a satanic cult is responsible for it and other strange deaths.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/79549FA0-4EBE-48C3-957F-037BA02E827F/0-2x3.png" />
-    <episode-num system="dd_progid">program-epg-horror-machine-20261230220000</episode-num>
-  </programme>
-<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="localnow.A7FA55BD-F771-46DA-B7A0-B974DA61DF21">
-    <title lang="en">BuzzFeed Unsolved: Supernatural</title>
-    <desc lang="en">Ryan and Shane dance with the dead in this infamous haunted hospital.</desc>
-    <category lang="en">True Crime</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/A7FA55BD-F771-46DA-B7A0-B974DA61DF21/0-2x3.png" />
-    <episode-num system="dd_progid">program-buzzfeed-unsolved-20261230190000</episode-num>
-  </programme>
-<programme start="20261230183000 +0000" stop="20261230204400 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
-    <title lang="en">We Need to Talk About Kevin</title>
-    <desc lang="en">Eva is mother to the evil Kevin. She contends with her clueless husband and her son's malevolent ways, in this chilling and unforgettable film.</desc>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-<programme start="20261230204400 +0000" stop="20261230230500 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
-    <title lang="en">The Love Witch</title>
-    <desc lang="en">A modern-day witch uses spells and magic to get men to fall in love with her, in a tribute to 1960s Technicolor thrillers.</desc>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="dd_progid">program-epg-horror-machine-20261231041500</episode-num>
   </programme>
 <programme start="20261230230500 +0000" stop="20261231010900 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
     <title lang="en">St. Agatha</title>
@@ -171,41 +145,71 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
-<programme start="20261230184826 +0000" stop="20261230200952 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
-    <title lang="en">White Zombie</title>
-    <desc lang="en">A man turns to a witch doctor to lure the woman he loves away from her fiancé, but turns her into a zombie.</desc>
+<programme start="20261231010900 +0000" stop="20261231024500 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Sawtooth Mountain</title>
+    <desc lang="en">Three college students get entangled in a horrifying ordeal after booking a Bigfoot-themed cabin run by two paranormal-obsessed brothers.</desc>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
+    <episode-num system="dd_progid">program-tricoast_tv_dark_matter_01-2026-12-31-0109</episode-num>
+  </programme>
+<programme start="20261231024500 +0000" stop="20261231045500 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Secrets</title>
+    <desc lang="en">After her mother's passing, Sammy, a resilient single mother, grapples with the looming threat of a breakdown while keeping her mysterious past hidden. Ava, Sammy's daughter, has hidden a desire to uncover the identity of her father, sensing his signif...</desc>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
+    <episode-num system="dd_progid">program-tricoast_tv_dark_matter_01-2026-12-31-0245</episode-num>
+  </programme>
+<programme start="20261231045500 +0000" stop="20261231065000 +0000" channel="localnow.AFE4F17B-882F-4DFF-9014-972E16331779">
+    <title lang="en">Under My Skin</title>
+    <desc lang="en">After the death of their father, brothers Michael and Joel return with their wives to their childhood home. What begins as a somber reunion quickly unravels as the house reveals buried memories and unresolved guilt. Soon, strange and unexplainable even...</desc>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AFE4F17B-882F-4DFF-9014-972E16331779/0-2x3.png" />
+    <episode-num system="dd_progid">program-tricoast_tv_dark_matter_01-2026-12-31-0455</episode-num>
+  </programme>
+<programme start="20261230232923 +0000" stop="20261231014758 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">The Ninth Configuration</title>
+    <desc lang="en">A military psychiatrist takes charge of an army mental hospital in a castle filled with eccentric patients.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
-    <episode-num system="dd_progid">program-scream-factory-tv-20261230184826</episode-num>
+    <episode-num system="dd_progid">program-scream-factory-tv-20261230232923</episode-num>
   </programme>
-<programme start="20261230200952 +0000" stop="20261230214914 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
-    <title lang="en">Lady Frankenstein</title>
-    <desc lang="en">When Dr. Frankenstein is killed by a monster, his daughter and his lab assistant continue his experiments.</desc>
+<programme start="20261231014758 +0000" stop="20261231024758 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Chiller</title>
+    <sub-title lang="en">Toby</sub-title>
+    <desc lang="en">Ray and Louise tragically lose Toby, their unborn baby and Louise becomes mysteriously pregnant after.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
-    <episode-num system="dd_progid">program-scream-factory-tv-20261230200952</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
-<programme start="20261230214914 +0000" stop="20261230232923 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
-    <title lang="en">Maniac Cop 2</title>
-    <desc lang="en">The undead killer cop team up with a NYC serial killer to hunt down the criminals who murdered him in prison.</desc>
+<programme start="20261231024758 +0000" stop="20261231043218 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Night Of The Seagulls [Spanish-Language Version]</title>
+    <desc lang="en">A doctor and his wife move to a small coastal village to discover undead demon-worshiping Templar Knights.</desc>
     <category lang="en">Horror</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
-    <episode-num system="dd_progid">program-scream-factory-tv-20261230214914</episode-num>
+    <episode-num system="dd_progid">program-scream-factory-tv-20261231024758</episode-num>
   </programme>
-<programme start="20261230190100 +0000" stop="20261230200100 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
+<programme start="20261231043218 +0000" stop="20261231060848 +0000" channel="localnow.D0DF28EB-0756-4476-80C4-FD05DE2E4E09">
+    <title lang="en">Five Dolls For An August Moon [English-Language Version]</title>
+    <desc lang="en">An industrialist invites his colleagues to his island but a killer in the group disrupts the proceedings.</desc>
+    <category lang="en">Horror</category>
+    <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D0DF28EB-0756-4476-80C4-FD05DE2E4E09/0-2x3.png" />
+    <episode-num system="dd_progid">program-scream-factory-tv-20261231043218</episode-num>
+  </programme>
+<programme start="20261231010000 +0000" stop="20261231020100 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
     <title lang="en">48 Hours</title>
-    <desc lang="en">A retired detective and his son team up to solve the 1986 murder of golf pro Sarah Hunter.</desc>
+    <desc lang="en">A detective uses cutting-edge technology to try to solve a nearly three-decade-old double murder.</desc>
     <category lang="en">True Crime</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/0-2x3.png" />
-    <episode-num system="onscreen">S40E07</episode-num>
-    <episode-num system="xmltv_ns">39.6.</episode-num>
+    <episode-num system="onscreen">S32E14</episode-num>
+    <episode-num system="xmltv_ns">31.13.</episode-num>
   </programme>
-<programme start="20261230200100 +0000" stop="20261230210100 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
+<programme start="20261231020100 +0000" stop="20261231030100 +0000" channel="localnow.FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A">
     <title lang="en">48 Hours</title>
-    <desc lang="en">A man holds his estranged wife captive and tries to kill her after claiming he wants to reconcile.</desc>
+    <desc lang="en">A young woman recounts playing dead to survive a shootout that killed members of her family in 2005.</desc>
     <category lang="en">True Crime</category>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A/0-2x3.png" />
-    <episode-num system="onscreen">S36E24</episode-num>
-    <episode-num system="xmltv_ns">35.23.</episode-num>
+    <episode-num system="onscreen">S28E12</episode-num>
+    <episode-num system="xmltv_ns">27.11.</episode-num>
   </programme>
 </tv>
