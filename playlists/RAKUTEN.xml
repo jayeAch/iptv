@@ -24,10 +24,6 @@
     <display-name lang="eng">BuzzFeed Unsolved</display-name>
     <icon src="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/7cf0d4fc-7630-4f0c-8a5a-aa08dd3e7820.png" />
   </channel>
-<channel id="filmrise-unsolved-mysteries">
-    <display-name lang="eng">Unsolved Mysteries</display-name>
-    <icon src="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork_negative/1ef4ffd4-cc6f-4d4d-887d-2c7947559006-filmrise-unsolved-mysteries-1643623239.png" />
-  </channel>
 <channel id="crime-scene-solvers-uk">
     <display-name lang="eng">Crime Scene Solvers</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/c24db5a1-6bfb-48c1-8c62-bd5365bfaef3.png" />
@@ -35,10 +31,6 @@
 <channel id="filmrise-dr-g-medical-examiner">
     <display-name lang="eng">Dr. G Medical Examiner</display-name>
     <icon src="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/0329694f-e4b7-40bb-bde8-4f8ee8508153.png" />
-  </channel>
-<channel id="true-crime-uk-new-new">
-    <display-name lang="eng">True Crime UK</display-name>
-    <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/1f1381e3-164e-4063-964b-5a439fd0c302.png" />
   </channel>
 <channel id="filmrise-forensic-files-uk-feed">
     <display-name lang="eng">Filmrise Medical Detectives</display-name>
@@ -72,55 +64,6 @@
     <display-name lang="eng">Top Movies - Rakuten TV</display-name>
     <icon src="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/df7d1fb3-9ae0-48e9-bd1a-a3e6109c01d0.png" />
   </channel>
-<programme channel="aftershock-real-crime" start="20261231161945 +0000" stop="20261231171152 +0000">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S7:E8 Hall of Elu\lecs</sub-title>
-    <desc lang="en">The murder of a young father stuns his close-knit community, but the investigation reveals a neighborly dispute turned deadly.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Documentaries</category>
-  </programme>
-<programme channel="aftershock-real-crime" start="20261231171152 +0000" stop="20261231180358 +0000">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S7:E12 Shallow Grave</sub-title>
-    <desc lang="en">Lt. Joe Kenda and his team investigate the scene of an apparent suicide, only to be forced to flee when they discover the house is booby-trapped.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Documentaries</category>
-  </programme>
-<programme channel="aftershock-real-crime" start="20261231180358 +0000" stop="20261231185605 +0000">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S7:E13 With Friends Like This</sub-title>
-    <desc lang="en">A young man is found gunned down outside his home .  Sgt. Joe Kenda and Det. John Anderson must determine whether the killer was a complete stranger, a barrio gang member, or a jealous lover.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Documentaries</category>
-  </programme>
-<programme channel="aftershock-real-crime" start="20261231185605 +0000" stop="20261231194812 +0000">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S7:E19 Married To The Job</sub-title>
-    <desc lang="en">Sgt. Joe Kenda and his officers are facing off against a barricaded gunman when he gets an emergency call from his wife.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Documentaries</category>
-  </programme>
-<programme channel="aftershock-real-crime" start="20261231194812 +0000" stop="20261231203817 +0000">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S1:E6 Drive Thru Murder</sub-title>
-    <desc lang="en">Missy Berry is found dead in an idling car at a deserted intersection.  A surprise twist in the investigation leads him into uncharted territory.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Documentaries</category>
-  </programme>
-<programme channel="aftershock-real-crime" start="20261231203817 +0000" stop="20261231212823 +0000">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S1:E8 A Beautiful Shade of Death</sub-title>
-    <desc lang="en">When police discover the lifeless bodies of Sophia Gerardo, four children and a house cat, they suspect ritualistic mass murder.  But Lt. Joe Kenda uncovers a reality far more frightening.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Documentaries</category>
-  </programme>
-<programme channel="aftershock-real-crime" start="20261231212823 +0000" stop="20261231221640 +0000">
-    <title lang="en">Very Scary People</title>
-    <sub-title lang="en">S1:E9 Rev. Jim Jones: Unholy Massacre: Part 1</sub-title>
-    <desc lang="en">Jim Jones rises from a lonely childhood to become a charismatic minister, attracting devoted followers and powerful allies.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Documentaries</category>
-  </programme>
 <programme channel="aftershock-real-crime" start="20261231221640 +0000" stop="20261231230256 +0000">
     <title lang="en">Very Scary People</title>
     <sub-title lang="en">S1:E10 Rev. Jim Jones: Unholy Massacre: Part 2</sub-title>
@@ -477,45 +420,52 @@
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="bloodline-detectives-new" start="20261231154915 +0000" stop="20261231164433 +0000">
-    <title lang="en">Bloodshed</title>
-    <desc lang="en">After many years, genetic genealogy finally exposed Mark Dribinâ€™s killer and delivered long-awaited justice.</desc>
+<programme channel="aftershock-real-crime" start="20270102170713 +0000" stop="20270102175918 +0000">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S5:E19 My Worst Fear</sub-title>
+    <desc lang="en">Police are shocked to find a 13-year-old boy killed in an explosion, but their grief turns to alarm when they discover a second, unexploded bomb.</desc>
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="bloodline-detectives-new" start="20261231164433 +0000" stop="20261231173916 +0000">
-    <title lang="en">No Safe Haven</title>
-    <desc lang="en">â€œBaby Preciousâ€ stunned the community and left investigators searching for answers until a breakthrough in 2020.</desc>
+<programme channel="aftershock-real-crime" start="20270102175918 +0000" stop="20270102185123 +0000">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S6:E1 Bad Moon Rising</sub-title>
+    <desc lang="en">Night before Halloween, a real-life nightmare unfolds when a young man is found clinging to life. The case takes a dark turn when Lt. Joe Kenda learns there is a second victim somewhere in the woods.</desc>
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="bloodline-detectives-new" start="20261231173916 +0000" stop="20261231183234 +0000">
-    <title lang="en">The Stanford Murders</title>
-    <desc lang="en">In the 1970s, two Stanford-area murders left investigators searching for answers until DNA delivered justice.</desc>
+<programme channel="aftershock-real-crime" start="20270102185123 +0000" stop="20270102194327 +0000">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S6:E3 Knock Knock</sub-title>
+    <desc lang="en">A gathering of friends turns deadly when two gunmen shoot William Davis in the head.  Kenda and his team dig into his past and start to suspect someone in William’s circle is lying.</desc>
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="bloodline-detectives-new" start="20261231183234 +0000" stop="20261231192758 +0000">
-    <title lang="en">Murder in Montana</title>
-    <desc lang="en">In 1996, Danni Houchins was found near the Gallatin River. DNA identified Paul Hutchinson as her killer.</desc>
+<programme channel="aftershock-real-crime" start="20270102194327 +0000" stop="20270102203531 +0000">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S6:E4 Raise the Dead</sub-title>
+    <desc lang="en">When a tip comes in suggesting foul play on a 71yr old man, Lt. Joe Kenda is left with only one way to reveal the truth: exhume the body from its grave.</desc>
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="bloodline-detectives-new" start="20261231192758 +0000" stop="20261231202312 +0000">
-    <title lang="en">A Good Deed Punished</title>
-    <desc lang="en">In 1984, Teresa Solecki was found murdered. Decades later, DNA genealogy identified Charles Lane Morgan - killed months after - as her murderer.</desc>
+<programme channel="aftershock-real-crime" start="20270102203531 +0000" stop="20270102212738 +0000">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S6:E5 Rearvlew Mirror</sub-title>
+    <desc lang="en">When a retired military man runs over a pedestrian, it’s up to Lt. Joe Kenda to determine if it was bad brakes or bad intent.</desc>
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="bloodline-detectives-new" start="20261231202312 +0000" stop="20261231211444 +0000">
-    <title lang="en">A Stranger in Her Home</title>
-    <desc lang="en">Genetic genealogy helped solve Jenny Zitrickiâ€™s 1990 murder, linking a man to several crimes in multiple states and bringing answers to victims' families.</desc>
+<programme channel="aftershock-real-crime" start="20270102212738 +0000" stop="20270102221557 +0000">
+    <title lang="en">Very Scary People</title>
+    <sub-title lang="en">S1:E1 Charles Manson: The Devil’s Work: Part 1</sub-title>
+    <desc lang="en">Charles Manson’s troubled youth and manipulative charm set the stage for his rise as a violent, persuasive cult leader.</desc>
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="bloodline-detectives-new" start="20261231211444 +0000" stop="20261231220234 +0000">
-    <title lang="en">Carnage In Cardiff</title>
-    <desc lang="en">The story of Lynette White's senseless killing, which resulted in a 15-year investigation including one of the worst miscarriages of justice in UK history.</desc>
+<programme channel="aftershock-real-crime" start="20270102221557 +0000" stop="20270102230429 +0000">
+    <title lang="en">Very Scary People</title>
+    <sub-title lang="en">S1:E2 Charles Manson: The Devil’s Work: Part 2</sub-title>
+    <desc lang="en">Manson convinces followers to commit brutal murders, terrorizing Hollywood until detectives solve the case with a surprising tip.</desc>
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
@@ -819,25 +769,47 @@
     <category lang="en">Crime</category>
     <category lang="en">Documentaries</category>
   </programme>
-<programme channel="comedy-rakuten-tv" start="20261231145202 +0000" stop="20261231163132 +0000">
-    <title lang="en">Hot Pursuit</title>
-    <desc lang="en">An uptight and by-the-book cop (Reese Witherspoon) tries to protect the sexy and outgoing widow (Sofia Vergara) of a drug boss as they race through Texas pursued by crooked cops and murderous gunmen.</desc>
-    <category lang="en">Movies</category>
+<programme channel="bloodline-detectives-new" start="20270102164526 +0000" stop="20270102173918 +0000">
+    <title lang="en">Evil Angel</title>
+    <desc lang="en">Compelling crime series using witness testimony and new interviews. Police use new technology to find a perp of a brutal rape.</desc>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
   </programme>
-<programme channel="comedy-rakuten-tv" start="20261231163132 +0000" stop="20261231183655 +0000">
-    <title lang="en">I Feel Pretty</title>
-    <desc lang="en">A woman struggling with insecurity wakes from a fall believing she is the most beautiful woman on the planet. Her new confidence empowers her to live fearlessly, but what happens when she realizes her appearance never changed?</desc>
-    <category lang="en">Movies</category>
+<programme channel="bloodline-detectives-new" start="20270102173918 +0000" stop="20270102183334 +0000">
+    <title lang="en">The Book Store Murder</title>
+    <desc lang="en">Compelling crime series using witness testimony and new interviews. DNA Detectives solve a murder of a great-grandma in Utah.</desc>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
   </programme>
-<programme channel="comedy-rakuten-tv" start="20261231183655 +0000" stop="20261231201713 +0000">
-    <title lang="en">Foster</title>
-    <desc lang="en">A heart-warming story of family and friendship starring Academy Award Nominee Toni Collette and Ioan Gruffudd.</desc>
-    <category lang="en">Movies</category>
+<programme channel="bloodline-detectives-new" start="20270102183334 +0000" stop="20270102192642 +0000">
+    <title lang="en">The McClintock Park Murders</title>
+    <desc lang="en">Compelling crime series. Forensic investigative genetic genealogy solves the 1987 double murder of a young couple in Wisconsin.</desc>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
   </programme>
-<programme channel="comedy-rakuten-tv" start="20261231201713 +0000" stop="20261231220258 +0000">
-    <title lang="en">My Favorite Girlfriend</title>
-    <desc lang="en">Conrad's meticulously organized lifestyle is upended when he meets Molly, an enigmatic woman who seems to share headspace with multiple other women with distinct identities - each with traits that Conrad finds lovable.</desc>
-    <category lang="en">Movies</category>
+<programme channel="bloodline-detectives-new" start="20270102192642 +0000" stop="20270102202158 +0000">
+    <title lang="en">Strangled in the Sand</title>
+    <desc lang="en">Police solve the decades-old cold case of Clare Holman through new advancements in DNA technology.</desc>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
+  </programme>
+<programme channel="bloodline-detectives-new" start="20270102202158 +0000" stop="20270102211620 +0000">
+    <title lang="en">Terror in Garden Grove</title>
+    <desc lang="en">In 1976, 19-year-old Janet Stallcup goes missing while on her way to a party. Eight days later, her body is found in her car.</desc>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
+  </programme>
+<programme channel="bloodline-detectives-new" start="20270102211620 +0000" stop="20270102220909 +0000">
+    <title lang="en">The Murder of Mary Scott</title>
+    <desc lang="en">Mary Scott is visited by a friend when she fails to show up for work. Mary's body lies on the floor; she's been raped and strangled to death by an attacker.</desc>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
+  </programme>
+<programme channel="bloodline-detectives-new" start="20270102220909 +0000" stop="20270102230144 +0000">
+    <title lang="en">Sacrilege in Sacramento</title>
+    <desc lang="en">When a wave of rapes occur near Sacramento, authorities fear they have a serial rapist in their midst. Detectives use clever means to apprehend the culprit.</desc>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
   </programme>
 <programme channel="comedy-rakuten-tv" start="20261231220258 +0000" stop="20270101000409 +0000">
     <title lang="en">Puppy Love</title>
@@ -959,40 +931,20 @@
     <desc lang="en">A teenage coding genius has just 30 days to create the world's greatest video game or his family loses everything. No pressure. Starring Mira Sorvino, Chris Carpenter and Sean Astin.</desc>
     <category lang="en">Movies</category>
   </programme>
-<programme channel="crime-scene-solvers-uk" start="20261231162052 +0000" stop="20261231172635 +0000">
-    <title lang="en">Crime Scene Solvers</title>
-    <sub-title lang="en">S03 : E05 Crime Scene Solvers</sub-title>
-    <desc lang="en">Willy Pomonti, a retired architect, is found savagely murdered in his opulent villa in La Celle-Saint-Cloud, near Paris.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Entertainment</category>
+<programme channel="comedy-rakuten-tv" start="20270102175727 +0000" stop="20270102193547 +0000">
+    <title lang="en">Rally Road Racers</title>
+    <desc lang="en">To save his Granny's home, a slow loris with a need for speed must overcome his lack of experience to win an international car race across China.</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="crime-scene-solvers-uk" start="20261231172635 +0000" stop="20261231183642 +0000">
-    <title lang="en">Crime Scene Solvers</title>
-    <sub-title lang="en">S03 : E06 Crime Scene Solvers</sub-title>
-    <desc lang="en">The lifeless body of Christophe Lejard is found by his son just metres from their home.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Entertainment</category>
+<programme channel="comedy-rakuten-tv" start="20270102193547 +0000" stop="20270102212359 +0000">
+    <title lang="en">My Super Ex-Girlfriend</title>
+    <desc lang="en">A man who dumps his long-time girlfriend discovers his ex is a superhero, and she’s out for revenge.</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="crime-scene-solvers-uk" start="20261231183642 +0000" stop="20261231194731 +0000">
-    <title lang="en">Crime Scene Solvers</title>
-    <sub-title lang="en">S03 : E07 Crime Scene Solvers</sub-title>
-    <desc lang="en">A man walks into a gendarmerie near Saint-Malo to report that his wife has been missing since the previous day. The couple are going through a divorce, but this mother would never have left her seven children alone! An extensive search is undertaken but the woman cannot be found. What has happened to Adeline Piet? The investigation spans several years and experiences many twists.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Entertainment</category>
-  </programme>
-<programme channel="crime-scene-solvers-uk" start="20261231194731 +0000" stop="20261231205434 +0000">
-    <title lang="en">Crime Scene Solvers</title>
-    <sub-title lang="en">S03 : E08 Crime Scene Solvers</sub-title>
-    <desc lang="en">The corpse of Priscillia Ciatti, 14, is discovered by the side of a field, a few hundred metres from her family home. The teenager has been stabbed sixty times with a knife and -an extra sordid detail - a devil mask is found next to her body. Was Priscillia the victim of a prowler? A serial killer? A maniac inspired by a horror movie? Investigators soon find that the young girl felt she was being watched, and even threatened...</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Entertainment</category>
-  </programme>
-<programme channel="crime-scene-solvers-uk" start="20261231205434 +0000" stop="20261231220438 +0000">
-    <title lang="en">Crime Scene Solvers</title>
-    <sub-title lang="en">S03 : E09 Crime Scene Solvers</sub-title>
-    <desc lang="en">In the early hours of the morning, Mathilde Croguennec, 18, attending "Teknival" in Brittany, is found at the foot of a tree with her throat cut. Investigators face the task of finding the killer from among the 43,000 participants of this huge open-air festival of electronic music, where drink and drugs are consumed in abundance. An unusual investigation that leads the police down a number of false avenues.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Entertainment</category>
+<programme channel="comedy-rakuten-tv" start="20270102212359 +0000" stop="20270102231624 +0000">
+    <title lang="en">Saint Frances</title>
+    <desc lang="en">Wayward 30-something Bridget can't seem to get a handle on her stalled career or flailing love life, until she takes a summer job nannying Frances, a precocious 6-year-old whose simple wisdoms just might set Bridget back on track.</desc>
+    <category lang="en">Movies</category>
   </programme>
 <programme channel="crime-scene-solvers-uk" start="20261231220438 +0000" stop="20261231231132 +0000">
     <title lang="en">Crime Scene Solvers</title>
@@ -1260,47 +1212,40 @@
     <category lang="en">Crime</category>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="deadly-women" start="20261231154332 +0000" stop="20261231163714 +0000">
-    <title lang="en">Episode 17</title>
-    <sub-title lang="en">S37212 : E517 Deadly Women Season 05</sub-title>
-    <desc lang="en">A drug binge sends two women on a killing spree and a wife finds divorce more shameful than murder. Also, finding out why a gangster's wife would turn on her own family.</desc>
+<programme channel="crime-scene-solvers-uk" start="20270102172608 +0000" stop="20270102183015 +0000">
+    <title lang="en">Crime Scene Solvers</title>
+    <sub-title lang="en">S01 : E08 Crime Scene Solvers</sub-title>
+    <desc lang="en">Firefighters in Barbizieux, Charente are called to a fire at a large house in the village; they arrive to find the lifeless body of the owner, 83-year-old Claude Tavernier, lying in a large pool of blood.</desc>
     <category lang="en">Crime</category>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="deadly-women" start="20261231163714 +0000" stop="20261231173150 +0000">
-    <title lang="en">Episode 2</title>
-    <sub-title lang="en">S02 : E02 Deadly Women Season 02</sub-title>
-    <desc lang="en">No one doubts a woman's capacity to love , but sometimes lust can turn lethal</desc>
+<programme channel="crime-scene-solvers-uk" start="20270102183015 +0000" stop="20270102193511 +0000">
+    <title lang="en">Crime Scene Solvers</title>
+    <sub-title lang="en">S01 : E09 Crime Scene Solvers</sub-title>
+    <desc lang="en">Police in Strasbourg receive a startling emergency call from Doctor Jean-Louis Muller, a forensic pathologist well known in the region.</desc>
     <category lang="en">Crime</category>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="deadly-women" start="20261231173150 +0000" stop="20261231182630 +0000">
-    <title lang="en">Episode 3</title>
-    <sub-title lang="en">S02 : E03 Deadly Women Season 02</sub-title>
-    <desc lang="en">When a deranged mind of a deadly woman snaps , there's no telling when the killing will stop.</desc>
+<programme channel="crime-scene-solvers-uk" start="20270102193511 +0000" stop="20270102204112 +0000">
+    <title lang="en">Crime Scene Solvers</title>
+    <sub-title lang="en">S01 : E10 Crime Scene Solvers</sub-title>
+    <desc lang="en">18-year-old Laetitia Perrais is a trainee hotel waitress who vanishes after an evening shift; every attempt is made to shed light on her disappearance and the efforts eventually pay off.</desc>
     <category lang="en">Crime</category>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="deadly-women" start="20261231182630 +0000" stop="20261231191913 +0000">
-    <title lang="en">Episode 4</title>
-    <sub-title lang="en">S02 : E04 Deadly Women Season 02</sub-title>
-    <desc lang="en">Dark secrets are the stock - in - trade of deadly women</desc>
+<programme channel="crime-scene-solvers-uk" start="20270102204112 +0000" stop="20270102214948 +0000">
+    <title lang="en">Crime Scene Solvers</title>
+    <sub-title lang="en">S02 : E01 Crime Scene Solvers</sub-title>
+    <desc lang="en">Shot In the While Sleeping (Richard Alessandri Case): On the night of July 16, 2000, the life of Edwige Alessandri changed forever. This mother, married to a supermarket boss, made a frantic emergency call in the town of Carpentras. She recounted that shortly after midnight, some men burst into her room and shot her husband while he slept. Who could have despised Richard Alessandri enough to kill him in cold blood in his own bed? Was he the victim of a robbery gone wrong, as claimed by his wife?</desc>
     <category lang="en">Crime</category>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="deadly-women" start="20261231191913 +0000" stop="20261231201355 +0000">
-    <title lang="en">Episode 6</title>
-    <sub-title lang="en">S02 : E06 Deadly Women Season 02</sub-title>
-    <desc lang="en">Women are more often prey than predators but the exceptions are deadly women.</desc>
+<programme channel="crime-scene-solvers-uk" start="20270102214948 +0000" stop="20270102225837 +0000">
+    <title lang="en">Crime Scene Solvers</title>
+    <sub-title lang="en">S02 : E02 Crime Scene Solvers</sub-title>
+    <desc lang="en">A Dire Deception (LAURENCE MAILLE CASE): On November 28, 2007, Laurence Maille disappeared. It was her partner, John Zablevski, who alerted the Vimy police in Pas-de-Calais. He explained that the young woman had left in the morning for a walk with their dog and never returned. An unprecedented search was immediately launched to try to find her. Beautiful, intelligent and generous, Laurence Maille had everything to be happy about and for 18 months, had found the perfect love in her partner.</desc>
     <category lang="en">Crime</category>
-  </programme>
-<programme channel="deadly-women" start="20261231201355 +0000" stop="20261231210540 +0000">
-    <title lang="en">Hidden Rage</title>
-    <sub-title lang="en">S08 : E18 Deadly Women Season 08</sub-title>
-    <desc lang="en">For some women, a fun-loving nature masks a rage that turns lethal when they're crossed.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="deadly-women" start="20261231210540 +0000" stop="20261231215926 +0000">
-    <title lang="en">In The Family</title>
-    <sub-title lang="en">S08 : E20 Deadly Women Season 08</sub-title>
-    <desc lang="en">Driven by a sense of revenge, greed and pride, these women turn on their own and strike out at family members.</desc>
-    <category lang="en">Crime</category>
+    <category lang="en">Entertainment</category>
   </programme>
 <programme channel="deadly-women" start="20261231215926 +0000" stop="20261231225311 +0000">
     <title lang="en">Catch Me If You Can</title>
@@ -1584,20 +1529,53 @@
     <desc lang="en">Females are known as the ‘gentler sex’, but some women don’t have a kind bone in their body.</desc>
     <category lang="en">Crime</category>
   </programme>
-<programme channel="drama-rakuten-tv" start="20261231154746 +0000" stop="20261231172755 +0000">
-    <title lang="en">Amish Abduction</title>
-    <desc lang="en">Amish wife and mother Annie faces a crisis when her husband leaves the word of the Amish to live among “normal Americans,” or the “English” as the Amish dub them. But things turn even more dire when her husband returns, seeking custody of their son, and is willing to kill to achieve his goal…</desc>
-    <category lang="en">Movies</category>
+<programme channel="deadly-women" start="20270102162423 +0000" stop="20270102171811 +0000">
+    <title lang="en">Souls of Stone</title>
+    <sub-title lang="en">S07 : E18 Deadly Women Season 07</sub-title>
+    <desc lang="en">Selfish women will sometimes sell their souls to the devil to get what they want.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="drama-rakuten-tv" start="20261231172755 +0000" stop="20261231192533 +0000">
-    <title lang="en">Cold Brook</title>
-    <desc lang="en">One fateful evening, after working late hours at the museum, two maintenance workers see a man standing silently near a Civil War exhibit. Despite chasing him away, each night he returns.</desc>
-    <category lang="en">Movies</category>
+<programme channel="deadly-women" start="20270102171811 +0000" stop="20270102181159 +0000">
+    <title lang="en">Brutal Brides</title>
+    <sub-title lang="en">S07 : E19 Deadly Women Season 07</sub-title>
+    <desc lang="en">Your wedding day should be one of the happiest days of your life. But not for all women.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="drama-rakuten-tv" start="20261231192533 +0000" stop="20261231213048 +0000">
-    <title lang="en">The Chaperone</title>
-    <desc lang="en">From the acclaimed writer and director of Downton Abbey. Louise, a rebellious teenager desiring fame and fortune, gets a chance to travel to New York and study with a leading dance troupe. Things change when she is accompanied by a watchful chaperone.</desc>
-    <category lang="en">Movies</category>
+<programme channel="deadly-women" start="20270102181159 +0000" stop="20270102190545 +0000">
+    <title lang="en">Untamed Evil</title>
+    <sub-title lang="en">S07 : E20 Deadly Women Season 07</sub-title>
+    <desc lang="en">Some women have ice running through their veins. They lack the instinct to love and care.</desc>
+    <category lang="en">Crime</category>
+  </programme>
+<programme channel="deadly-women" start="20270102190545 +0000" stop="20270102195931 +0000">
+    <title lang="en">The Vulnerable</title>
+    <sub-title lang="en">S09 : E913 Deadly Women Season 09</sub-title>
+    <desc lang="en">A secret addiction drives a young woman to sacrifice her wheelchair bound employer.</desc>
+    <category lang="en">Crime</category>
+  </programme>
+<programme channel="deadly-women" start="20270102195931 +0000" stop="20270102205116 +0000">
+    <title lang="en">Cold As Ice</title>
+    <sub-title lang="en">S08 : E12 Deadly Women Season 08</sub-title>
+    <desc lang="en">An Iowa divorcee stages a home invasion and alcohol and jealousy prove to be a lethal mix.</desc>
+    <category lang="en">Crime</category>
+  </programme>
+<programme channel="deadly-women" start="20270102205116 +0000" stop="20270102214300 +0000">
+    <title lang="en">If Looks Could Kill</title>
+    <sub-title lang="en">S08 : E13 Deadly Women Season 08</sub-title>
+    <desc lang="en">Beauty is only skin deep, scratch the surface and you can find an ugly soul.</desc>
+    <category lang="en">Crime</category>
+  </programme>
+<programme channel="deadly-women" start="20270102214300 +0000" stop="20270102223644 +0000">
+    <title lang="en">To Have and to Kill</title>
+    <sub-title lang="en">S08 : E14 Deadly Women Season 08</sub-title>
+    <desc lang="en">When some brides vowed to love and honour their husbands, they lied.</desc>
+    <category lang="en">Crime</category>
+  </programme>
+<programme channel="deadly-women" start="20270102223644 +0000" stop="20270102233030 +0000">
+    <title lang="en">Mad or Bad</title>
+    <sub-title lang="en">S08 : E15 Deadly Women Season 08</sub-title>
+    <desc lang="en">Some women tread a fine line between anger and insanity.</desc>
+    <category lang="en">Crime</category>
   </programme>
 <programme channel="drama-rakuten-tv" start="20261231213048 +0000" stop="20270101000457 +0000">
     <title lang="en">Redeeming Love</title>
@@ -1709,40 +1687,20 @@
     <desc lang="en">A singer/songwriter falls in love with a girl who can't hear the music she inspires him to write.</desc>
     <category lang="en">Movies</category>
   </programme>
-<programme channel="evidence-of-evil-new" start="20261231154425 +0000" stop="20261231163951 +0000">
-    <title lang="en">The Rubbermaid Box</title>
-    <desc lang="en">The Rubbermaid Box follows the investigation into a body found in a plastic container and how the killer is identified.</desc>
-    <category lang="en">Crime</category>
+<programme channel="drama-rakuten-tv" start="20270102172319 +0000" stop="20270102191544 +0000">
+    <title lang="en">Escape from Germany</title>
+    <desc lang="en">In 1939, 85 American missionaries made a daring escape from Nazi Germany as Hitler closed borders in one of church history's most dramatic moments.</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="evidence-of-evil-new" start="20261231163951 +0000" stop="20261231173432 +0000">
-    <title lang="en">The Murder of Rosa Morales</title>
-    <desc lang="en">The Murder of Rosa Morales follows the 35 year investigation and forensic advances that identify Rosa's savage killer.</desc>
-    <category lang="en">Crime</category>
+<programme channel="drama-rakuten-tv" start="20270102191544 +0000" stop="20270102210641 +0000">
+    <title lang="en">From Time to Time</title>
+    <desc lang="en">In 1940s England, thirteen year old Tolly is sent to Green Knowe, the country estate of his grandmother, while his mother searches for any information concerning his missing in action father. Tolly soon finds that he can pass through time to witness the family stories Grandmother Oldknow tells him.</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="evidence-of-evil-new" start="20261231173432 +0000" stop="20261231182915 +0000">
-    <title lang="en">Tortured Love</title>
-    <desc lang="en">Tortured Love follows the story of a sadistic crime and how investigators brought the merciless attacker to justice.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="evidence-of-evil-new" start="20261231182915 +0000" stop="20261231192514 +0000">
-    <title lang="en">The Tantra Rapist</title>
-    <desc lang="en">The Tantra Rapist follows the investigation to catch a serial rapist and how advanced DNA technology finally tracked him down.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="evidence-of-evil-new" start="20261231192514 +0000" stop="20261231201746 +0000">
-    <title lang="en">Tragedy in the Canyon</title>
-    <desc lang="en">The disturbing story of Jchandra Brown and how investigators uncovered what happened in the moments leading up to her death.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="evidence-of-evil-new" start="20261231201746 +0000" stop="20261231211251 +0000">
-    <title lang="en">Treacherous Encounter</title>
-    <desc lang="en">A popular, healthy, 60-year-old woman suffered a sudden death. Detectives managed to trace the killer, despite their calculated and elaborate web of deceit.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="evidence-of-evil-new" start="20261231211251 +0000" stop="20261231220809 +0000">
-    <title lang="en">The Murder Of Baby Doe</title>
-    <desc lang="en">When a child’s body is found, Boston Police have no leads, but with help from the National Centre for Missing and Exploited Children, a vital trace is found.</desc>
-    <category lang="en">Crime</category>
+<programme channel="drama-rakuten-tv" start="20270102210641 +0000" stop="20270102225056 +0000">
+    <title lang="en">Re-Creation</title>
+    <desc lang="en">A gripping courtroom drama blended with a true-crime documentary, exploring the murder of French filmmaker Sophie Toscan du Plantier.</desc>
+    <category lang="en">Movies</category>
   </programme>
 <programme channel="evidence-of-evil-new" start="20261231220809 +0000" stop="20261231230327 +0000">
     <title lang="en">The Craigslist Killer</title>
@@ -1984,77 +1942,40 @@
     <desc lang="en">When a child’s body is found, Boston Police have no leads, but with help from the National Centre for Missing and Exploited Children, a vital trace is found.</desc>
     <category lang="en">Crime</category>
   </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231155815 +0000" stop="20261231164340 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S02 : E13 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane discuss the Florida machete murder and what became of the missing boy named Walter Collins.</desc>
-    <category lang="en">Entertainment</category>
+<programme channel="evidence-of-evil-new" start="20270102165835 +0000" stop="20270102175333 +0000">
+    <title lang="en">The Road Rage Killer</title>
+    <desc lang="en">Tracie Andrews claimed to witness the murder of her boyfriend on 1st December 1996, but things were not as they seemed and a deeper truth emerged.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231164340 +0000" stop="20261231170840 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S02 : E14 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane investigate the only known facts regarding the death - suicide or murder - of Vincent Van Gogh.</desc>
-    <category lang="en">Entertainment</category>
+<programme channel="evidence-of-evil-new" start="20270102175333 +0000" stop="20270102184919 +0000">
+    <title lang="en">The Murder of David Jackson</title>
+    <desc lang="en">David Jackson disappeared while buying beer and cigarettes. After 15 years, one investigator broke the case, revealing what happened to him.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231170840 +0000" stop="20261231175855 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S02 : E15 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane question the death of a famous poet as well as dissect theories on the mysterious identity of the Lady of the Dunes and what may have happened her.</desc>
-    <category lang="en">Entertainment</category>
+<programme channel="evidence-of-evil-new" start="20270102184919 +0000" stop="20270102194528 +0000">
+    <title lang="en">The Consummate Murder</title>
+    <desc lang="en">Rachel O’Reilly was killed in what seemed like a burglary gone wrong. A groundbreaking investigation eventually led to her killer’s conviction.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231175855 +0000" stop="20261231182941 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E01 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane tell the story of a Hollywood starlet struck down in her prime and question whether this was an accident, a suicide or a murder case.</desc>
-    <category lang="en">Entertainment</category>
+<programme channel="evidence-of-evil-new" start="20270102194528 +0000" stop="20270102204023 +0000">
+    <title lang="en">Lured to Death</title>
+    <desc lang="en">A killer, who stalked and gained his victim's trust, enticed her to her death. Two decades later scientific advances brought the perpetrator to justice.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231182941 +0000" stop="20261231190023 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E02 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane cover the mysterious case of a skeleton found in a tree in rural England.</desc>
-    <category lang="en">Entertainment</category>
+<programme channel="evidence-of-evil-new" start="20270102204023 +0000" stop="20270102213602 +0000">
+    <title lang="en">The Perplexing Case of Kay Mortensen</title>
+    <desc lang="en">A killer, who identified then murdered his victims, caused a manhunt which lasted nearly three decades. The science of DNA eventually led to his capture.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231190023 +0000" stop="20261231193025 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E03 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane talk the case of a woman found dead in her home with her husband as the only possible witness - and suspect.</desc>
-    <category lang="en">Entertainment</category>
+<programme channel="evidence-of-evil-new" start="20270102213602 +0000" stop="20270102223215 +0000">
+    <title lang="en">The Murder of Kristen Swanson</title>
+    <desc lang="en">Beverly Therrien and her two lodgers were found beaten to death and despite the killer's careful planning, investigators identified and linked him to the crime.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231193025 +0000" stop="20261231200243 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E04 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane attempt to solve the mysterious vanishing of three lighthouse keepers on the Flannan Isles.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231200243 +0000" stop="20261231203509 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E05 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane dive into the multiple heists of the Pink Panthers and attempt to uncover who is behind the elusive network of thieves.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231203509 +0000" stop="20261231211033 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E06 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane dissect whether famed magician Houdini died in an accident or was murdered.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231211033 +0000" stop="20261231213505 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E07 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane tell the story of a young secretary who mysteriously disappears. Was it murder or did she flee?</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231213505 +0000" stop="20261231220421 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E08 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">Ryan and Shane discuss what could have happened to the missing crew of the abandoned Mary Celeste.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-<programme channel="filmrise-buzzfeed-unsolved" start="20261231220421 +0000" stop="20261231223717 +0000">
-    <title lang="en">BuzzFeed Unsolved</title>
-    <sub-title lang="en">S03 : E09 BuzzFeed Unsolved</sub-title>
-    <desc lang="en">The hauntings of a ghost lead a man to kill. Ryan and Shane attempt to uncover whether there ever was a ghost.</desc>
-    <category lang="en">Entertainment</category>
+<programme channel="evidence-of-evil-new" start="20270102223215 +0000" stop="20270102232756 +0000">
+    <title lang="en">The Abduction of Alicia</title>
+    <desc lang="en">The Pittsburgh Police and FBI found 13-year-old Alicia Kozakiewicz, the only trace left was cyber forensics, which led investigators closer to her location.</desc>
+    <category lang="en">Crime</category>
   </programme>
 <programme channel="filmrise-buzzfeed-unsolved" start="20261231223717 +0000" stop="20261231231025 +0000">
     <title lang="en">BuzzFeed Unsolved</title>
@@ -2464,46 +2385,64 @@
     <desc lang="en">Ryan and Shane discuss six people who confessed to murders that don't seem to have ever occurred.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-dr-g-medical-examiner" start="20261231153619 +0000" stop="20261231163407 +0000">
-    <title lang="en">Dr. G: Medical Examiner</title>
-    <sub-title lang="en">S06 : E02 Dr. G: Medical Examiner</sub-title>
-    <desc lang="en">A train engineer panics when he spots a man lying on the tracks.</desc>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102165656 +0000" stop="20270102174432 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S02 : E13 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane discuss the Florida machete murder and what became of the missing boy named Walter Collins.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-dr-g-medical-examiner" start="20261231163407 +0000" stop="20261231173155 +0000">
-    <title lang="en">Dr. G: Medical Examiner</title>
-    <sub-title lang="en">S06 : E03 Dr. G: Medical Examiner</sub-title>
-    <desc lang="en">It's up to Dr. G, along with the National Transportation Safety Board, to piece together how a plane crashed.</desc>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102174432 +0000" stop="20270102181143 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S02 : E14 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane investigate the only known facts regarding the death - suicide or murder - of Vincent Van Gogh.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-dr-g-medical-examiner" start="20261231173155 +0000" stop="20261231182943 +0000">
-    <title lang="en">Dr. G: Medical Examiner</title>
-    <sub-title lang="en">S06 : E04 Dr. G: Medical Examiner</sub-title>
-    <desc lang="en">Reed Baley is found unconscious the morning after his bachelor party.</desc>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102181143 +0000" stop="20270102190158 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S02 : E15 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane question the death of a famous poet as well as dissect theories on the mysterious identity of the Lady of the Dunes and what may have happened her.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-dr-g-medical-examiner" start="20261231182943 +0000" stop="20261231192731 +0000">
-    <title lang="en">Dr. G: Medical Examiner</title>
-    <sub-title lang="en">S06 : E05 Dr. G: Medical Examiner</sub-title>
-    <desc lang="en">Authorities respond to a fire, only to find Carolyn Casey's body at the center of the blaze.</desc>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102190158 +0000" stop="20270102193244 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S03 : E01 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane tell the story of a Hollywood starlet struck down in her prime and question whether this was an accident, a suicide or a murder case.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-dr-g-medical-examiner" start="20261231192731 +0000" stop="20261231202519 +0000">
-    <title lang="en">Dr. G: Medical Examiner</title>
-    <sub-title lang="en">S06 : E06 Dr. G: Medical Examiner</sub-title>
-    <desc lang="en">Leo Guzman falls off a ladder while painting a house.</desc>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102193244 +0000" stop="20270102200326 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S03 : E02 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane cover the mysterious case of a skeleton found in a tree in rural England.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-dr-g-medical-examiner" start="20261231202519 +0000" stop="20261231211637 +0000">
-    <title lang="en">Dr. G: Medical Examiner</title>
-    <sub-title lang="en">S06 : E07 Dr. G: Medical Examiner</sub-title>
-    <desc lang="en">A teen is eating breakfast when his dad starts stabbing himself.</desc>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102200326 +0000" stop="20270102203328 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S03 : E03 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane talk the case of a woman found dead in her home with her husband as the only possible witness - and suspect.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-dr-g-medical-examiner" start="20261231211637 +0000" stop="20261231220755 +0000">
-    <title lang="en">Dr. G: Medical Examiner</title>
-    <sub-title lang="en">S06 : E08 Dr. G: Medical Examiner</sub-title>
-    <desc lang="en">When Marie Allen visits her sister, she makes a gruesome discovery: the 49-year-old is dead on the couch.</desc>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102203328 +0000" stop="20270102210546 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S03 : E04 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane attempt to solve the mysterious vanishing of three lighthouse keepers on the Flannan Isles.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102210546 +0000" stop="20270102213812 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S03 : E05 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane dive into the multiple heists of the Pink Panthers and attempt to uncover who is behind the elusive network of thieves.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102213812 +0000" stop="20270102221547 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S03 : E06 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane dissect whether famed magician Houdini died in an accident or was murdered.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+<programme channel="filmrise-buzzfeed-unsolved" start="20270102221547 +0000" stop="20270102224230 +0000">
+    <title lang="en">BuzzFeed Unsolved</title>
+    <sub-title lang="en">S03 : E07 BuzzFeed Unsolved</sub-title>
+    <desc lang="en">Ryan and Shane tell the story of a young secretary who mysteriously disappears. Was it murder or did she flee?</desc>
     <category lang="en">Entertainment</category>
   </programme>
 <programme channel="filmrise-dr-g-medical-examiner" start="20261231220755 +0000" stop="20261231225913 +0000">
@@ -2794,96 +2733,47 @@
     <desc lang="en">Motor vehicle fatalities account for many of the cases that come into the morgue.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231160938 +0000" stop="20261231163746 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E04 Medical Detectives</sub-title>
-    <desc lang="en">Security cameras in a casino tracked a young woman's movements until shortly before she disappeared. She was never seen again, but through the evidence she left behind, she was able to tell investigators what happened to her and who was responsible.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
+<programme channel="filmrise-dr-g-medical-examiner" start="20270102162148 +0000" stop="20270102171946 +0000">
+    <title lang="en">Dr. G: Medical Examiner</title>
+    <sub-title lang="en">S04 : E01 Dr. G: Medical Examiner</sub-title>
+    <desc lang="en">When Dr. G receives Lea Conrad's body, she suspects the woman may have died from an antihistamine overdose.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231163746 +0000" stop="20261231170554 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E05 Medical Detectives</sub-title>
-    <desc lang="en">It was one of the most unusual cases in forensic history. Investigators had to find a way to solve a murder case with evidence which consisted of a squashed tomato found at the crime scene, and tiny, pinpoint reflections of light in a photograph.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
+<programme channel="filmrise-dr-g-medical-examiner" start="20270102171946 +0000" stop="20270102181744 +0000">
+    <title lang="en">Dr. G: Medical Examiner</title>
+    <sub-title lang="en">S04 : E02 Dr. G: Medical Examiner</sub-title>
+    <desc lang="en">An elderly woman is driving when she's overcome with shooting pains and crashes her car.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231170554 +0000" stop="20261231173403 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E06 Medical Detectives</sub-title>
-    <desc lang="en">When a dedicated, well-respected teacher disappeared, police had to determine if she'd gone on vacation without telling anyone or if she was the victim of foul play.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
+<programme channel="filmrise-dr-g-medical-examiner" start="20270102181744 +0000" stop="20270102191542 +0000">
+    <title lang="en">Dr. G: Medical Examiner</title>
+    <sub-title lang="en">S04 : E03 Dr. G: Medical Examiner</sub-title>
+    <desc lang="en">Police discover the dead body of Andrew Hopper clutching a syringe and covered with blood.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231173403 +0000" stop="20261231180212 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E07 Medical Detectives</sub-title>
-    <desc lang="en">Seattle police had no suspects in the violent murder of post-grunge singer Mia Zapata. More than a decade passed before the evidence collected by a prescient medical examiner could be used by forensic scientists to identify the killer.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
+<programme channel="filmrise-dr-g-medical-examiner" start="20270102191542 +0000" stop="20270102201339 +0000">
+    <title lang="en">Dr. G: Medical Examiner</title>
+    <sub-title lang="en">S04 : E04 Dr. G: Medical Examiner</sub-title>
+    <desc lang="en">Dr. G must determine if a teen boy died by taking his own life.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231180212 +0000" stop="20261231183021 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E08 Medical Detectives</sub-title>
-    <desc lang="en">A Michigan State University grad student disappeared and was presumed dead. With the help of a professor of geological sciences, police hoped to get the "dirt" on her killer.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
+<programme channel="filmrise-dr-g-medical-examiner" start="20270102201339 +0000" stop="20270102211137 +0000">
+    <title lang="en">Dr. G: Medical Examiner</title>
+    <sub-title lang="en">S04 : E05 Dr. G: Medical Examiner</sub-title>
+    <desc lang="en">A 71-year-old man wakes in the middle of the night, gasping for air.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231183021 +0000" stop="20261231185829 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E09 Medical Detectives</sub-title>
-    <desc lang="en">How unlucky could one man be? His wife took her own life, and his college sweetheart killed herself in much the same fashion fourteen years earlier. Investigators had to determine if this was just a bizarre coincidence or murder.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
+<programme channel="filmrise-dr-g-medical-examiner" start="20270102211137 +0000" stop="20270102220935 +0000">
+    <title lang="en">Dr. G: Medical Examiner</title>
+    <sub-title lang="en">S04 : E06 Dr. G: Medical Examiner</sub-title>
+    <desc lang="en">Dr. G must figure out if a man died as a result of his infected stab wound or if drug abuse was the culprit.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231185829 +0000" stop="20261231192637 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E10 Medical Detectives</sub-title>
-    <desc lang="en">In 1996, 54-year-old Gayle Isleib was ambushed in her Manchester, Connecticut driveway and shot to death. Now police must determine if love had turned into obsession...and a motive for murder.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231192637 +0000" stop="20261231195230 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E11 Medical Detectives</sub-title>
-    <desc lang="en">The victim had been sexually assaulted and stabbed to death on the beach. A pair of men's tennis shoes was discovered near her body. Police were sure that if they found the man who fit the shoes, they would also find the man who committed the crime.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231195230 +0000" stop="20261231202112 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E12 Medical Detectives</sub-title>
-    <desc lang="en">A 13-year-old girl went missing from her Colorado home, and the only evidence the kidnapper left behind was three fingerprints on a window screen.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231202112 +0000" stop="20261231204955 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E13 Medical Detectives</sub-title>
-    <desc lang="en">After a brutal murder, there were lots of suspects and conflicting evidence. But the forensics were clear on one thing: The killer knew their victim. And that alone gave investigators a head start.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231204955 +0000" stop="20261231211840 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E14 Medical Detectives</sub-title>
-    <desc lang="en">A serial killer was on the loose and police had to find them before they struck again. Their most promising lead was an unusual one: a bloody fingerprint on the body of one of the victims.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231211840 +0000" stop="20261231214727 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E15 Medical Detectives</sub-title>
-    <desc lang="en">On Halloween night 2004, Adriane Insogna and Leslie Mazzara were brutally murdered in their Napa, California home.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-forensic-files-uk-feed" start="20261231214727 +0000" stop="20261231221622 +0000">
-    <title lang="en">Medical Detectives</title>
-    <sub-title lang="en">S12 : E16 Medical Detectives</sub-title>
-    <desc lang="en">After the suspect was convicted of arson and murder, he maintained his innocence but was sentenced to 25 years in prison. He turned to the law books in the prison library and TV about forensic science and set out to prove his innocence.</desc>
-    <category lang="en">Crime</category>
-    <category lang="en">Series</category>
+<programme channel="filmrise-dr-g-medical-examiner" start="20270102220935 +0000" stop="20270102230733 +0000">
+    <title lang="en">Dr. G: Medical Examiner</title>
+    <sub-title lang="en">S04 : E07 Dr. G: Medical Examiner</sub-title>
+    <desc lang="en">Both natural disease and sport's injury are likely suspects in Eric Brody's death.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
 <programme channel="filmrise-forensic-files-uk-feed" start="20261231221622 +0000" stop="20261231224504 +0000">
     <title lang="en">Medical Detectives</title>
@@ -3522,314 +3412,96 @@
     <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231161720 +0000" stop="20261231171723 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E16 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Canadian UFO, UD: Brenda's Bunch, Dropped Off DOE &amp; UD, Larry's Rampage &amp; UD and Priceless Search &amp; UD</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102164936 +0000" stop="20270102171839 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E20 Medical Detectives</sub-title>
+    <desc lang="en">In 1984, the body of college co-ed Laura Salmon was found on a Middle Tennessee farm, covered with her own denim jeans as well as the jeans of the killer.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231171723 +0000" stop="20261231181734 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E17 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Who Killed Jeanine? (Pts. 1 &amp; 2) &amp; UD, UD: Charlie's Angels, Lost Generation &amp; UD and Pigtail Fugitive.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102171839 +0000" stop="20270102174743 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E21 Medical Detectives</sub-title>
+    <desc lang="en">The body of an attractive young woman was found a mile from her abandoned car. Police were especially concerned when they realized the victim had come to them for protection just two weeks earlier after a road rage incident.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231181734 +0000" stop="20261231191337 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E18 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Rainboy, Motorcycle Murder, Hospital Hoax &amp; UD Hoax and Best Friend's Sister.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102174743 +0000" stop="20270102181645 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E22 Medical Detectives</sub-title>
+    <desc lang="en">In 1969, 25-year-old phone operator Diane Maxwell is raped and murdered. Her brother promised he'd find out who was responsible and bring the killer to justice.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231191337 +0000" stop="20261231201152 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E19 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Drug Playboy &amp; UD, Mrs. Rogers, Philip's Angel &amp; UD, Memphis Kidnap Progress Report, UD: She Sold Babies and Pizza Bandits</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102181645 +0000" stop="20270102184545 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E23 Medical Detectives</sub-title>
+    <desc lang="en">The crime scene was especially violent: A husband and wife had been shot to death in their bedroom. Was their 16-year-old daughter complicit?</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231201152 +0000" stop="20261231210748 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E20 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: MP Death, UD: Cop Killer Escape, UD: Musician Sings the Blues, Social Security &amp; UD and Footlocker Bones.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102184545 +0000" stop="20270102191447 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E24 Medical Detectives</sub-title>
+    <desc lang="en">A young, attractive hairdresser was sexually assaulted and murdered in her own beauty salon. The evidence at the crime scene didn't match any of the suspects and, after the initial investigation, the case went cold for ten years.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231210748 +0000" stop="20261231220710 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E21 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Casolaro, If the Truth Be Known &amp; UD, Rest Stop Killer and Purvis Confession &amp; UD.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102191447 +0000" stop="20270102194350 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E25 Medical Detectives</sub-title>
+    <desc lang="en">When two women went missing and were later found brutally murdered, police wondered if they were victims of a hate crime.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231220710 +0000" stop="20261231230415 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E22 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Image of Guadalupe, Stahl's Paintings, UD: Lost Generation, Biker &amp; The Vet &amp; UD and Donut Murder.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102194350 +0000" stop="20270102201252 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E26 Medical Detectives</sub-title>
+    <desc lang="en">A human skeleton was discovered in the North Carolina marshlands. When investigators learned she'd been dead for 18 months, they knew it would be difficult to find out who she was, much less who killed her.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231230415 +0000" stop="20261231235947 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E23 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Gander, Peggie's Brother, Cult of de Cloud &amp; UD and UD: Polio.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102201252 +0000" stop="20270102204154 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E27 Medical Detectives</sub-title>
+    <desc lang="en">After shooting the victims in the head, the killer staged the scene, placed the incriminating evidence into a plastic bag and tossed it into the river.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20261231235947 +0000" stop="20270101011752 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S05 : E24 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Miram's Memory &amp; UD, Ghost Blimp, Fugitive Fireman &amp; UD and Russian Roulette &amp; UD.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102204154 +0000" stop="20270102211057 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E28 Medical Detectives</sub-title>
+    <desc lang="en">In a tragic twist of fate, just days after the woman sold her home and moved to a modest trailer, a fire took both the trailer and her life. But the autopsy proved this was no accident.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101011752 +0000" stop="20270101021221 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E01 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Reincarnated Submariner (Pts. 1 &amp; 2), UD: Cult of Decloud, Chicago Hit &amp; Run and Tornado Disappearance &amp; UD.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102211057 +0000" stop="20270102214002 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E29 Medical Detectives</sub-title>
+    <desc lang="en">A security guard disappeared from his post without a trace. His remains were found a year later in a remote campsite.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101021221 +0000" stop="20270101030908 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E02 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Mystery Robber (Pts. 1 &amp; 2) &amp; UD, Australian UFO, Lost at Sea and Danny and His Dad.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102214002 +0000" stop="20270102220907 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S12 : E30 Medical Detectives</sub-title>
+    <desc lang="en">A college senior was found raped and murdered near an unpaved footpath used by students to walk from one side of campus to the other.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101030908 +0000" stop="20270101040648 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E03 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Anastasia (Pts. 1, 2 &amp; 3) &amp; UD, Jail Family &amp; UD and Killer Boyfriend &amp; UD.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102220907 +0000" stop="20270102223608 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S15 : E01 Medical Detectives</sub-title>
+    <desc lang="en">Investigators search for clues to find the person behind a gruesome murder, after a body is discovered in a watery grave.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
   </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101040648 +0000" stop="20270101050001 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E04 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Zel's Odyssey (Pts. 1 &amp; 2), Wally's Hidden River, UD: DJ Death and Looking for Christopher &amp; UD.</desc>
+<programme channel="filmrise-forensic-files-uk-feed" start="20270102223608 +0000" stop="20270102230257 +0000">
+    <title lang="en">Medical Detectives</title>
+    <sub-title lang="en">S15 : E02 Medical Detectives</sub-title>
+    <desc lang="en">Investigators think they know who killed a young woman, but new forensic technology turns the case upside down.</desc>
+    <category lang="en">Crime</category>
     <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101050001 +0000" stop="20270101055907 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E05 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Robin Hood Rabbi &amp; UD, Missing In-Laws &amp; UD, To Madame with Love and Deadly Dumpster</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101055907 +0000" stop="20270101065432 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E06 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Lake Wales Haunting, Bomb Shelter Friends, Murder in Agawam, and Surprise Sister</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101065432 +0000" stop="20270101075039 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E07 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Fatima (Pts. 1, 2 &amp; 3), Log Cabin Fraud &amp; UD, UD: If the Truth Be Known and Missing Cheek.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101075039 +0000" stop="20270101084617 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E08 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Kidnapped Executive, Hansen Twin Murder (Pts. 1 &amp; 2) and NATO Soldier's Dad.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101084617 +0000" stop="20270101094444 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E09 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Bomb Throwing Fugitive (Pts. 1 &amp; 2) &amp; UD, UD: Social Security Murder, Mona Lisa, Is Doreen Dead? and Gone Fishing &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101094444 +0000" stop="20270101103928 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E10 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Elks Club Murder, Where's Jo?, Smoker Car Baby &amp; UD and Mandy &amp; Punky &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101103928 +0000" stop="20270101114050 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E11 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Murder 101, Who Saved My Life? &amp; UD, Payback Killer and Death &amp; Disappearance.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101114050 +0000" stop="20270101124238 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E12 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Armando Garcia &amp; UD, Suddenly Siblings &amp; UD, A Couple of Good Men and Canadian Camper.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101124238 +0000" stop="20270101134129 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E13 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Missing Angel (Pts. 1 &amp; 2), UD: Smoker Car Baby, Mystery Man, Missing Teacher and Meredith's Mom &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101134129 +0000" stop="20270101144149 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E14 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Mystery Mummy, Mississippi Hangings, UD: Killer Boyfriend, Baby Girl X &amp; UD and Jeanne Boylan.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101144149 +0000" stop="20270101153807 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E15 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Resurrection Mary, UD: Who Saved My Life?, Little Girl Lost, Victor Gerena &amp; UD and Viet Pilot's Daughter &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101153807 +0000" stop="20270101163245 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E16 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Lourdes (Pts. 1 &amp; 2), UD: Drug Playboy, Sunnyvale Stalker and Tornado Baby &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101163245 +0000" stop="20270101172847 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E17 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Incredible Journeys (Pts. 1 &amp; 2), Interceptors, UD: Shroud of Turin and Whistle Blown (Pts. 1 &amp; 2).</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101172847 +0000" stop="20270101182302 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E18 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Mother's Instinct, Temple President Murder, Swoops &amp; Squats &amp; UD, Grady's Bible and Rapist MD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101182302 +0000" stop="20270101192636 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E19 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Healing Touch, Not Suicidal, Shigemoto's Bodyguard &amp; UD and Fatal Obsession &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101192636 +0000" stop="20270101202139 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E20 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Dutch Shultz Treasure, Computer Con Killer, Lost Lauren and Mother/Son Murder &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101202139 +0000" stop="20270101211833 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E21 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: After Death Visits, Father Solanus Casey, Blood Relative and I-70 Killer.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101211833 +0000" stop="20270101221901 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E22 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Boston Strangler (Pts. 1 &amp; 2) &amp; UD, Secret Hiding Place &amp; UD and Wrong Place, Wrong Time.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270101221901 +0000" stop="20270102001328 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S06 : E23 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode: Bigfoot II, Wandering Fishman &amp; UD, UD: Fatal Obsession, Threats &amp; Harassment, Murder by Arson, UD, Angels, Lifesaving Sister &amp; UD, Deputy Death, Hoochie Coochie &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102001328 +0000" stop="20270102011243 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E01 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Iceman, Orphanage Friends &amp; UD, CIA Cover-Up and UD: Larry's Rampage.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102011243 +0000" stop="20270102021009 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E02 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Ghostbusters, Roubas: Dead or Alive?, Elysian Park Treasure, Soldier Alexander and UD: Jail Family.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102021009 +0000" stop="20270102030747 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E03 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Adoptee Coincidences, Emery's Last Stand, Dub's Last Chance and UD: Bomb Throwing Fugitive.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102030747 +0000" stop="20270102040648 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E04 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Life After Lightning, Near Death Experiences, Always Karen, Pts. 1 &amp; 2 and Gordy's Ghost, Pts. 1 &amp; 2.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102040648 +0000" stop="20270102050001 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E05 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Mexico UFO, Slain Sammy, Pts. 1 &amp; 2 &amp; UD and Missing Rainman.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102050001 +0000" stop="20270102064622 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E06 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Poison Pen, Pts. 1 &amp; 2, Agatha Christie, UD: Shigemoto's Bodyguard, Tommy and His Parents, Poverty Island Treasure and Into the Woods &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102064622 +0000" stop="20270102074400 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E07 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Silent Witness, Mary Celeste, UD: Hoochie Coochie and Sunshine Guys &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102074400 +0000" stop="20270102083934 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E08 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Drug Family Fugitives &amp; UD, Ghost Writer, Is Borton Back?, Pts. 1 &amp; 2 and UD: Viet Pilot's Daughter.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102083934 +0000" stop="20270102093253 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E09 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Gurdon Light, A Prisoner Named Stuart &amp; UD, UD: Lifesaving Sister and Themla &amp; Louise Bandits &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102093253 +0000" stop="20270102103052 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E10 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Cyril Wecht, Psychic Family Roots, Search for Kristi and Baby Brother Lost &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102103052 +0000" stop="20270102112847 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E11 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: San Marino Bones &amp; UD, Phantom Sub, Police Captain's Death, UD: Baby Girl X and School Bus Family &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102112847 +0000" stop="20270102122718 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E12 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Padre Pio, Pts. 1 &amp; 2, Model's Third Notebook &amp; UD, Calculating Coroners &amp; UD and Nazi's Lazarus.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102122718 +0000" stop="20270102132324 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E13 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Electric Lady, Murder Premonition and James Van Praagh, Pts. 1 &amp; 2.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102132324 +0000" stop="20270102141932 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E14 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Missing Page, Pts. 1 &amp; 2, KC Blast &amp; UD, Fugitive Squirrel and Brief Encounter.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102141932 +0000" stop="20270102151612 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E15 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">The season's first challenge finds the contestants slicing halibut into thin six-ounce fillets. One member of each team must serve as maître d' during the dining service. Contains strong language.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102151612 +0000" stop="20270102161332 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E16 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Gasparetto, Tara! Tara! Tara!, Fritz and the Soldiers &amp; UD, UD: Log Cabin Fraud and Carlos' Con &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="filmrise-unsolved-mysteries" start="20270102161332 +0000" stop="20270102171238 +0000">
-    <title lang="en">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="en">S07 : E17 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="en">This episode includes: Noreen Renier &amp; UD, Missing Newborn, Gigi's Amnesia &amp; UD and Unknown Dad &amp; UD.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="free-movies-plus" start="20261231144239 +0000" stop="20261231165803 +0000">
-    <title lang="en">Glengarry Glen Ross</title>
-    <desc lang="en">A powerhouse cast delivers an intense drama about morally collapsing real-estate salesmen fighting to survive in a cutthroat world. Sharp, brutal, and unforgettable.</desc>
-    <category lang="en">Movies</category>
-  </programme>
-<programme channel="free-movies-plus" start="20261231165803 +0000" stop="20261231193553 +0000">
-    <title lang="en">The Gunman</title>
-    <desc lang="en">Eight years after fleeing the Congo following his assassination of that country's minister of mining, former assassin Jim Terrier (Sean Penn) is back, suffering from PTSD and digging wells to atone for his violent past. After an attempt is made on his life, Terrier flies to London to find out who wa</desc>
-    <category lang="en">Movies</category>
-  </programme>
-<programme channel="free-movies-plus" start="20261231193553 +0000" stop="20261231214007 +0000">
-    <title lang="en">Security</title>
-    <desc lang="en">A security guard protects an eleven year-old girl who is being targeted by a gang for participating as a trial witness.</desc>
-    <category lang="en">Movies</category>
   </programme>
 <programme channel="free-movies-plus" start="20261231214007 +0000" stop="20270101001527 +0000">
     <title lang="en">The Gunman</title>
@@ -3931,41 +3603,20 @@
     <desc lang="en">A security guard protects an eleven year-old girl who is being targeted by a gang for participating as a trial witness.</desc>
     <category lang="en">Movies</category>
   </programme>
-<programme channel="new-detectives-eng" start="20261231153221 +0000" stop="20261231163438 +0000">
-    <title lang="en">The New Detectives</title>
-    <sub-title lang="en">S08 : E04 The New Detectives</sub-title>
-    <desc lang="en">Sometimes when a death seems to be accidental, forensics can reveal the deception just below the surface.</desc>
-    <category lang="en">Crime</category>
+<programme channel="free-movies-plus" start="20270102171101 +0000" stop="20270102194621 +0000">
+    <title lang="en">The Gunman</title>
+    <desc lang="en">Eight years after fleeing the Congo following his assassination of that country's minister of mining, former assassin Jim Terrier (Sean Penn) is back, suffering from PTSD and digging wells to atone for his violent past. After an attempt is made on his life, Terrier flies to London to find out who wa</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="new-detectives-eng" start="20261231163438 +0000" stop="20261231173655 +0000">
-    <title lang="en">The New Detectives</title>
-    <sub-title lang="en">S08 : E05 The New Detectives</sub-title>
-    <desc lang="en">When everyday substances reveal clues that break a case, those substances become the elements of murder.</desc>
-    <category lang="en">Crime</category>
+<programme channel="free-movies-plus" start="20270102194621 +0000" stop="20270102220013 +0000">
+    <title lang="en">London Has Fallen</title>
+    <desc lang="en">When London falls under a massive coordinated terror attack, the President and his Secret Service agent must fight to survive. Explosive, relentless, and packed with global-scale chaos.</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="new-detectives-eng" start="20261231173655 +0000" stop="20261231183929 +0000">
-    <title lang="en">The New Detectives</title>
-    <sub-title lang="en">S08 : E06 The New Detectives</sub-title>
-    <desc lang="en">Most victims are meticulously chosen by their murderer because of a connection or because they match a set of criteria.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="new-detectives-eng" start="20261231183929 +0000" stop="20261231194200 +0000">
-    <title lang="en">The New Detectives</title>
-    <sub-title lang="en">S08 : E07 The New Detectives</sub-title>
-    <desc lang="en">Killers often will try to cover up their crime by hiding the remains of their victims. Sometimes bodies may lay hidden for years before they are discovered.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="new-detectives-eng" start="20261231194200 +0000" stop="20261231204417 +0000">
-    <title lang="en">The New Detectives</title>
-    <sub-title lang="en">S08 : E08 The New Detectives</sub-title>
-    <desc lang="en">When a victim is killed at point-blank range, police often suspect that a friend or acquaintance is to blame, because for a stranger it would otherwise prove too difficult.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="new-detectives-eng" start="20261231204417 +0000" stop="20261231214634 +0000">
-    <title lang="en">The New Detectives</title>
-    <sub-title lang="en">S08 : E09 The New Detectives</sub-title>
-    <desc lang="en">In most murder cases, police rely on motive to pursue a killer. But when the murderer is a stranger, the crime may go unsolved for years.</desc>
-    <category lang="en">Crime</category>
+<programme channel="free-movies-plus" start="20270102220013 +0000" stop="20270103004210 +0000">
+    <title lang="en">Olympus Has Fallen</title>
+    <desc lang="en">A disgraced Secret Service agent becomes America’s last hope after terrorists take over the White House. A gritty, high-octane siege thriller.</desc>
+    <category lang="en">Movies</category>
   </programme>
 <programme channel="new-detectives-eng" start="20261231214634 +0000" stop="20261231224619 +0000">
     <title lang="en">The New Detectives</title>
@@ -4207,25 +3858,35 @@
     <desc lang="en">While our handwriting may not reveal the nuances of our personalities, handwriting analysis is important in criminal investigation.</desc>
     <category lang="en">Crime</category>
   </programme>
-<programme channel="sci-fi-rakuten-tv" start="20261231150624 +0000" stop="20261231170035 +0000">
-    <title lang="en">Linoleum</title>
-    <desc lang="en">When a satellite falls from orbit and crashes into the home of a suburban family, the father seizes the opportunity to fulfill his dream of becoming an astronaut by re-building it into his own rocket ship. Surreal events begin to unfold around him, causing him to question his own reality.</desc>
-    <category lang="en">Sci-Fi</category>
+<programme channel="new-detectives-eng" start="20270102171627 +0000" stop="20270102182530 +0000">
+    <title lang="en">The New Detectives</title>
+    <sub-title lang="en">S02 : E11 The New Detectives</sub-title>
+    <desc lang="en">Little is left after a plane crashes. Investigators' best hope for an answer comes from the black box.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="sci-fi-rakuten-tv" start="20261231170035 +0000" stop="20261231183908 +0000">
-    <title lang="en">The Intergalactic Adventures of Max Cloud</title>
-    <desc lang="en">When video-game enthusiast, Sarah (Isabelle Allen), is transported into her favorite game, she finds herself on an intergalactic prison, home to the most dangerous villains in the galaxy.</desc>
-    <category lang="en">Sci-Fi</category>
+<programme channel="new-detectives-eng" start="20270102182530 +0000" stop="20270102193354 +0000">
+    <title lang="en">The New Detectives</title>
+    <sub-title lang="en">S02 : E12 The New Detectives</sub-title>
+    <desc lang="en">Forensic scientists reconstructed events that took place on the night Nicole Brown Simpson was murdered.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="sci-fi-rakuten-tv" start="20261231183908 +0000" stop="20261231202429 +0000">
-    <title lang="en">Space Warriors</title>
-    <desc lang="en">Desperate to follow in the footsteps of his absent astronaut father, 13-year-old Jimmy’s dreams come true when he wins one of five opportunities to compete for a scholarship to Space Camp.</desc>
-    <category lang="en">Sci-Fi</category>
+<programme channel="new-detectives-eng" start="20270102193354 +0000" stop="20270102204255 +0000">
+    <title lang="en">The New Detectives</title>
+    <sub-title lang="en">S02 : E13 The New Detectives</sub-title>
+    <desc lang="en">A corpse is found with a gunshot wound to the head; the weapon lies next to the victim. Ballistic experts examine gunshot residues, the pathways of the bullet, shells and the guns themselves.</desc>
+    <category lang="en">Crime</category>
   </programme>
-<programme channel="sci-fi-rakuten-tv" start="20261231202429 +0000" stop="20261231221643 +0000">
-    <title lang="en">Samaritan</title>
-    <desc lang="en">Twenty years ago, Granite City’s hometown hero, Samaritan, was reported dead after a fiery warehouse battle with his rival, Nemesis. Most in the city believe he perished in the fire, but one young boy holds out hope that Samaritan still lives!</desc>
-    <category lang="en">Sci-Fi</category>
+<programme channel="new-detectives-eng" start="20270102204255 +0000" stop="20270102215115 +0000">
+    <title lang="en">The New Detectives</title>
+    <sub-title lang="en">S03 : E01 The New Detectives</sub-title>
+    <desc lang="en">Forensic psychologists delve into the minds of serial killers, explaining why, most often, they can be a friendly neighbor or a tenacious co-worker.</desc>
+    <category lang="en">Crime</category>
+  </programme>
+<programme channel="new-detectives-eng" start="20270102215115 +0000" stop="20270102225842 +0000">
+    <title lang="en">The New Detectives</title>
+    <sub-title lang="en">S03 : E02 The New Detectives</sub-title>
+    <desc lang="en">It is difficult to convict a murderer if the body can't be found, but forensic science is finding ways to do it. A speck of blood may now be enough evidence to prove a murder and capture a killer.</desc>
+    <category lang="en">Crime</category>
   </programme>
 <programme channel="sci-fi-rakuten-tv" start="20261231221643 +0000" stop="20270101002036 +0000">
     <title lang="en">Automata</title>
@@ -4342,47 +4003,20 @@
     <desc lang="en">American teenager Jack Bronson is magically transported to ancient China, where he must become a hero and rescue a beautiful princess from the clutches of the evil barbarian king.</desc>
     <category lang="en">Sci-Fi</category>
   </programme>
-<programme channel="sony-one-thriller-tv-en" start="20261231153735 +0000" stop="20261231163158 +0000">
-    <title lang="en">All The Rage</title>
-    <sub-title lang="en">S2:E23 All The Rage</sub-title>
-    <desc lang="en">As Nick struggles with the possibility of Lulu leaving and James wrestles with his guilt over having beaten the wrong man, Burton is forced into a custody battle with Shannon's estranged father.</desc>
-    <category lang="en">Series</category>
+<programme channel="sci-fi-rakuten-tv" start="20270102173728 +0000" stop="20270102192021 +0000">
+    <title lang="en">Strawberry Mansion</title>
+    <desc lang="en">In the near future an unassuming dream tax auditor gets swept up in a cosmic journey through the life and dreams of an ageing eccentric.</desc>
+    <category lang="en">Sci-Fi</category>
   </programme>
-<programme channel="sony-one-thriller-tv-en" start="20261231163158 +0000" stop="20261231172430 +0000">
-    <title lang="en">Legacy</title>
-    <sub-title lang="en">S3:E11 Legacy (EN-IT-FR-ES-DE)</sub-title>
-    <desc lang="en">As Nick works to help the son of a workplace killer, Burton is asked to help the son of the company's murdered founder become CEO.</desc>
-    <category lang="en">Series</category>
+<programme channel="sci-fi-rakuten-tv" start="20270102192021 +0000" stop="20270102205602 +0000">
+    <title lang="en">Breaking Infinity</title>
+    <desc lang="en">A scientific researcher who has become unstuck in time must figure out what happened to him and stop the coming end of the world.</desc>
+    <category lang="en">Sci-Fi</category>
   </programme>
-<programme channel="sony-one-thriller-tv-en" start="20261231172430 +0000" stop="20261231181821 +0000">
-    <title lang="en">Lolita?</title>
-    <sub-title lang="en">S1:E1 Lolita?</sub-title>
-    <desc lang="en">Nick is assigned to represent a pregnant fifteen-year-old who has accused her stepfather of rape.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="sony-one-thriller-tv-en" start="20261231181821 +0000" stop="20261231191428 +0000">
-    <title lang="en">Switch</title>
-    <sub-title lang="en">S2:E1 Switch</sub-title>
-    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="sony-one-thriller-tv-en" start="20261231191428 +0000" stop="20261231200548 +0000">
-    <title lang="en">Amarillo</title>
-    <sub-title lang="en">S2:E3 Amarillo</sub-title>
-    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="sony-one-thriller-tv-en" start="20261231200548 +0000" stop="20261231205742 +0000">
-    <title lang="en">Gloves Off</title>
-    <sub-title lang="en">S2:E4 Gloves Off</sub-title>
-    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
-    <category lang="en">Series</category>
-  </programme>
-<programme channel="sony-one-thriller-tv-en" start="20261231205742 +0000" stop="20261231215250 +0000">
-    <title lang="en">Rebecca</title>
-    <sub-title lang="en">S2:E5 Rebecca</sub-title>
-    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
-    <category lang="en">Series</category>
+<programme channel="sci-fi-rakuten-tv" start="20270102205602 +0000" stop="20270102225013 +0000">
+    <title lang="en">Linoleum</title>
+    <desc lang="en">When a satellite falls from orbit and crashes into the home of a suburban family, the father seizes the opportunity to fulfill his dream of becoming an astronaut by re-building it into his own rocket ship. Surreal events begin to unfold around him, causing him to question his own reality.</desc>
+    <category lang="en">Sci-Fi</category>
   </programme>
 <programme channel="sony-one-thriller-tv-en" start="20261231215250 +0000" stop="20261231224745 +0000">
     <title lang="en">Bali Ha'i</title>
@@ -4665,20 +4299,47 @@
     <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
     <category lang="en">Series</category>
   </programme>
-<programme channel="thriller-rakuten-tv" start="20261231150503 +0000" stop="20261231165156 +0000">
-    <title lang="en">Paradise Hills</title>
-    <desc lang="en">A young woman named Uma (Emma Roberts) wakes one morning in Paradise Hills, where well-off families send their daughters to become the perfect version of themselves. But behind all this "perfection" lies a sinister secret. Milla Jovovich also stars.</desc>
-    <category lang="en">Movies</category>
+<programme channel="sony-one-thriller-tv-en" start="20270102170951 +0000" stop="20270102180111 +0000">
+    <title lang="en">Amarillo</title>
+    <sub-title lang="en">S2:E3 Amarillo</sub-title>
+    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
+    <category lang="en">Series</category>
   </programme>
-<programme channel="thriller-rakuten-tv" start="20261231165156 +0000" stop="20261231184012 +0000">
-    <title lang="en">Survivor</title>
-    <desc lang="en">SURVIVOR is a gripping thriller about State Department employee Kate Abbott, newly posted in the American embassy in London. Kate is charged with stopping terrorists from getting into the U.S. which puts her directly in the line of fire.</desc>
-    <category lang="en">Movies</category>
+<programme channel="sony-one-thriller-tv-en" start="20270102180111 +0000" stop="20270102185305 +0000">
+    <title lang="en">Gloves Off</title>
+    <sub-title lang="en">S2:E4 Gloves Off</sub-title>
+    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
+    <category lang="en">Series</category>
   </programme>
-<programme channel="thriller-rakuten-tv" start="20261231184012 +0000" stop="20261231205009 +0000">
-    <title lang="en">Left Behind: Rise of the Antichrist</title>
-    <desc lang="en">After millions of people vanish and the world falls into chaos, the only light is a charismatic new leader who rises to become head of the U.N. But does he bring hope for a better future? Or is it the end of the world?</desc>
-    <category lang="en">Movies</category>
+<programme channel="sony-one-thriller-tv-en" start="20270102185305 +0000" stop="20270102194813 +0000">
+    <title lang="en">Rebecca</title>
+    <sub-title lang="en">S2:E5 Rebecca</sub-title>
+    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
+    <category lang="en">Series</category>
+  </programme>
+<programme channel="sony-one-thriller-tv-en" start="20270102194813 +0000" stop="20270102204308 +0000">
+    <title lang="en">Bali Ha'i</title>
+    <sub-title lang="en">S2:E6 Bali Ha'I</sub-title>
+    <desc lang="en">Jimmy finds comfort in a familiar place. Kim receives a life-changing proposal. Mike is pushed to the limit when what he holds dearest is threatened.</desc>
+    <category lang="en">Series</category>
+  </programme>
+<programme channel="sony-one-thriller-tv-en" start="20270102204308 +0000" stop="20270102213403 +0000">
+    <title lang="en">Inflatable</title>
+    <sub-title lang="en">S2:E7 Inflatable</sub-title>
+    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
+    <category lang="en">Series</category>
+  </programme>
+<programme channel="sony-one-thriller-tv-en" start="20270102213403 +0000" stop="20270102223100 +0000">
+    <title lang="en">Fifi</title>
+    <sub-title lang="en">S2:E8 Fifi</sub-title>
+    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
+    <category lang="en">Series</category>
+  </programme>
+<programme channel="sony-one-thriller-tv-en" start="20270102223100 +0000" stop="20270102232936 +0000">
+    <title lang="en">Nailed</title>
+    <sub-title lang="en">S2:E9 Nailed</sub-title>
+    <desc lang="en">Better Call Saul is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman (Bob Odenkirk) became Walter White's lawyer.</desc>
+    <category lang="en">Series</category>
   </programme>
 <programme channel="thriller-rakuten-tv" start="20261231205009 +0000" stop="20261231231018 +0000">
     <title lang="en">Match Point</title>
@@ -4805,14 +4466,24 @@
     <desc lang="en">Donovan Matheson is a man trapped in the past. Once an esteemed physicist, he worked on the Manhattan Project but in the years that followed, he became engulfed in regret, which soon turned into an obsession with finding a way to use his work to do good.</desc>
     <category lang="en">Movies</category>
   </programme>
-<programme channel="top-movies-rakuten-tv" start="20261231161954 +0000" stop="20261231184003 +0000">
-    <title lang="en">Match Point</title>
-    <desc lang="en">"Match Point" is a drama about ambition, the seduction of wealth, love, and sexual passion. Perhaps most importantly, however, the story reveals the huge part luck plays in events, refuting the comforting misconception that more of life is under our control than really is.</desc>
+<programme channel="thriller-rakuten-tv" start="20270102171234 +0000" stop="20270102185957 +0000">
+    <title lang="en">Strange But True</title>
+    <desc lang="en">Five years after the tragic death of her boyfriend, a woman arrives on the doorstep of his family to tell them she is pregnant with his child.</desc>
     <category lang="en">Movies</category>
   </programme>
-<programme channel="top-movies-rakuten-tv" start="20261231184003 +0000" stop="20261231210203 +0000">
-    <title lang="en">The Family Man</title>
-    <desc lang="en">Investment broker, Jack (Nicolas Cage), finds his fast-lane lifestyle turned upside down when he wakes up in an alternate suburban universe where his sports car and girlfriend have become a mini-van and wife. He soon finds himself at a crossroad between his high-power career and the woman he loves.</desc>
+<programme channel="thriller-rakuten-tv" start="20270102185957 +0000" stop="20270102204612 +0000">
+    <title lang="en">Art Thief</title>
+    <desc lang="en">After stealing a painting from a local museum, a passionate-but-untalented artist is thrust into the midst of the biggest art theft in modern history.</desc>
+    <category lang="en">Movies</category>
+  </programme>
+<programme channel="thriller-rakuten-tv" start="20270102204612 +0000" stop="20270102223818 +0000">
+    <title lang="en">Con Man</title>
+    <desc lang="en">The unbelievable true story of Barry Minkow, the youngest person ever to defraud Wall Street and who by the age of 21 was worth a staggering 100 million dollars.</desc>
+    <category lang="en">Movies</category>
+  </programme>
+<programme channel="thriller-rakuten-tv" start="20270102223818 +0000" stop="20270103003634 +0000">
+    <title lang="en">On the Line</title>
+    <desc lang="en">A provocative radio host (Mel Gibson) must play a dangerous game of cat and mouse with a mysterious caller who has kidnapped his family.</desc>
     <category lang="en">Movies</category>
   </programme>
 <programme channel="top-movies-rakuten-tv" start="20261231210203 +0000" stop="20261231225534 +0000">
@@ -4930,304 +4601,19 @@
     <desc lang="en">When Penny, the light of Henry’s life, is killed in a car crash, he puts everything on hold as he tries to come to terms with his loss. When his bereavement leave is over, everyone expects straight-laced Henry to return to work. But now everything has changed; and Henry is not going back.</desc>
     <category lang="en">Movies</category>
   </programme>
-<programme channel="true-crime-uk-new-new" start="20261231153202 +0000" stop="20261231162418 +0000">
-    <title lang="en">Episode 10</title>
-    <desc lang="en">When Sheila Bellush is discovered dead, police learn of a tumultuous custody battle with her ex-husband, Allen Blackthorn. But is his alibi water-tight?</desc>
-    <category lang="en">Crime</category>
+<programme channel="top-movies-rakuten-tv" start="20270102181816 +0000" stop="20270102200455 +0000">
+    <title lang="en">Masterminds</title>
+    <desc lang="en">David Ghantt is a simple man stuck in a monotonous life. Every day he drives an armored car, transporting millions with no escape in sight. The only bit of excitement is his crush Kelly Campbell, who lures him into the scheme of a lifetime.</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="true-crime-uk-new-new" start="20261231162418 +0000" stop="20261231171705 +0000">
-    <title lang="en">Episode 11</title>
-    <desc lang="en">When a hooded man shows up, Pamela Lawson thought he was her boyfriend's friend. But, the shadowed figure was her co-worker who had come to kill.</desc>
-    <category lang="en">Crime</category>
+<programme channel="top-movies-rakuten-tv" start="20270102200455 +0000" stop="20270102215343 +0000">
+    <title lang="en">The War Below</title>
+    <desc lang="en">During World War I, a group of British miners are recruited to tunnel underneath no man's land and set bombs from below the German front in hopes of breaking the deadly stalemate of the Battle of Messines.</desc>
+    <category lang="en">Movies</category>
   </programme>
-<programme channel="true-crime-uk-new-new" start="20261231171705 +0000" stop="20261231181027 +0000">
-    <title lang="en">Episode 12</title>
-    <desc lang="en">When Russell and Becky Porter go missing, authorities are concerned when their house smells of bleach. The investigation leads to an uncle who hated the couple.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20261231181027 +0000" stop="20261231190434 +0000">
-    <title lang="en">Murder In The Family</title>
-    <desc lang="en">After not being seen for several days, Rita Parminter was found dead in her home in Hastings. To police, it initially appeared that she had taken her own life.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20261231190434 +0000" stop="20261231195841 +0000">
-    <title lang="en">The Cinderella Murder</title>
-    <desc lang="en">Felicity Paget was killed by a 'mystery knifeman' who entered her house, and also attacked her fiancé. The 'fleeing attacker' left footprints behind in blood.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20261231195841 +0000" stop="20261231205416 +0000">
-    <title lang="en">Hanged On Man</title>
-    <desc lang="en">John Kewish was the last person to be hanged for murder on the Isle of Man in August, 1872. Yet, the case continues to create controversy to this day.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20261231205416 +0000" stop="20261231214811 +0000">
-    <title lang="en">Trialled To Death</title>
-    <desc lang="en">In the 1990s, electrician Tony Teare lured Corrine Bentley to remote moorland, promising her a job. In the violent attack that followed, he left her for dead.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20261231214811 +0000" stop="20261231224256 +0000">
-    <title lang="en">Spitting In The Wind</title>
-    <desc lang="en">Barbara Lloyd is stabbed to death in her Buffalo, NY home. Found by her husband after a night out, investigators place him at the top of their suspect list.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20261231224256 +0000" stop="20261231233743 +0000">
-    <title lang="en">Mr. Big</title>
-    <desc lang="en">In the midst of a snowstorm, a Nova Scotia constable finds night-shift clerk Marie Dupre on the floor of a convenience store.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20261231233743 +0000" stop="20270101003230 +0000">
-    <title lang="en">Race To Justice</title>
-    <desc lang="en">In March of 1988, racing legend Mickey Thompson and his wife Trudy are gunned down in a broad daylight in the driveway of their home.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101003230 +0000" stop="20270101012637 +0000">
-    <title lang="en">The Brides in the Bath Murders</title>
-    <desc lang="en">George Smith, an Edwardian man who married a string of women, only to drown them in a bath and steal their money, was eventually caught and hanged in 1915.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101012637 +0000" stop="20270101022143 +0000">
-    <title lang="en">Getting Away With Murder</title>
-    <desc lang="en">In 1987, two brothers from a well-to-do family killed their parents in such brutal fashion that it still haunts the people of Jersey to this day.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101022143 +0000" stop="20270101031721 +0000">
-    <title lang="en">Massacre at Red Gables Hotel</title>
-    <desc lang="en">Former military commander Neil Rutherford unleashed terror on the unsuspecting guests of a remote Welsh seaside hotel, before turning the gun on himself.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101031721 +0000" stop="20270101041259 +0000">
-    <title lang="en">Murder On the Rocks</title>
-    <desc lang="en">The discovery of the body of a lighthouse keeper on the Scottish island of Little Ross in 1960 prompts a massive man hunt for his killer.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101041259 +0000" stop="20270101050828 +0000">
-    <title lang="en">The Deadly Sin of the Father and Son</title>
-    <desc lang="en">For Dundee's most infamous father-son pair, killing was a competition, and between them they murdered seven innocent people from 1967 to 1979.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101050828 +0000" stop="20270101060310 +0000">
-    <title lang="en">The Merseyside Wheelchair Murderer</title>
-    <desc lang="en">When Linda Anders is found dead at home, her wheelchair-bound husband Malcolm claims an intruder broke in. Police findings quickly change the course.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101060310 +0000" stop="20270101065808 +0000">
-    <title lang="en">The Hotelier and the Hitman</title>
-    <desc lang="en">A Bournemouth hotelier called Peter Taylor gets away with murdering his wife; but when he conspires to kill his son-in-law nine years later, his luck runs out.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101065808 +0000" stop="20270101075346 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101075346 +0000" stop="20270101084906 +0000">
-    <title lang="en">The Shallow Grave</title>
-    <desc lang="en">When Danny Dyke tried playing the hardened drug dealer, he found himself in over his head, but it was his murderers who ended up having sleepless nights.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101084906 +0000" stop="20270101094440 +0000">
-    <title lang="en">The Last Supper</title>
-    <desc lang="en">When Michael Barber finds his wife Susan in bed with another man, she realises she has to take drastic measures to stop him leaving.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101094440 +0000" stop="20270101103434 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101103434 +0000" stop="20270101112419 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101112419 +0000" stop="20270101121009 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101121009 +0000" stop="20270101125852 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101125852 +0000" stop="20270101134036 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101134036 +0000" stop="20270101142929 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101142929 +0000" stop="20270101145516 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101145516 +0000" stop="20270101152105 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101152105 +0000" stop="20270101154652 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101154652 +0000" stop="20270101161236 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101161236 +0000" stop="20270101163800 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101163800 +0000" stop="20270101170418 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101170418 +0000" stop="20270101173027 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101173027 +0000" stop="20270101175635 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101175635 +0000" stop="20270101182139 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101182139 +0000" stop="20270101184651 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101184651 +0000" stop="20270101194224 +0000">
-    <title lang="en">Murdered In The Line Of Duty</title>
-    <desc lang="en">Brian Bishop was shot and killed in a shoot-out with an armed robber as they returned to a stash point piled high with stolen cash.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101194224 +0000" stop="20270101203757 +0000">
-    <title lang="en">The Mark of a Murderer</title>
-    <desc lang="en">In 1994, Jason Mitchell strangled pensioners Arthur and Shirley Wilson, before returning to his father's house and dismembering his body.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101203757 +0000" stop="20270101213338 +0000">
-    <title lang="en">Wanda Chantler</title>
-    <desc lang="en">Roger and Josie Hartland found themselves being stalked by their new home's previous owner, a former resident of a Nazi breeding camp.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101213338 +0000" stop="20270101222917 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101222917 +0000" stop="20270101232451 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270101232451 +0000" stop="20270102002031 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102002031 +0000" stop="20270102011611 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102011611 +0000" stop="20270102021152 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102021152 +0000" stop="20270102030731 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102030731 +0000" stop="20270102040310 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102040310 +0000" stop="20270102045826 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102050001 +0000" stop="20270102055535 +0000">
-    <title lang="en">Donald MacMillan Jnr</title>
-    <desc lang="en">Helen Torbet visited the Highlands every year, but over the years the son of its proprietors had developed an unhealthy obsession with her.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102055535 +0000" stop="20270102065100 +0000">
-    <title lang="en">Russell Causley</title>
-    <desc lang="en">When Carole Packman disappeared, her husband managed to convince police that she had walked out - a decade later, detectives piece together what happened.</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102065100 +0000" stop="20270102074634 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102074634 +0000" stop="20270102084149 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102084149 +0000" stop="20270102093726 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102093726 +0000" stop="20270102103241 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102103241 +0000" stop="20270102112730 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102112730 +0000" stop="20270102122058 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102122058 +0000" stop="20270102131350 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102131350 +0000" stop="20270102140720 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102140720 +0000" stop="20270102150147 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102150147 +0000" stop="20270102155507 +0000">
-    <title lang="en">True Crime UK</title>
-    <desc lang="en">Channel</desc>
-    <category lang="en">Crime</category>
-  </programme>
-<programme channel="true-crime-uk-new-new" start="20270102155507 +0000" stop="20270102165044 +0000">
-    <title lang="en">Percy Mapleton</title>
-    <desc lang="en">Percy Mapleton identified bond trader Isaac Gold as his target to make a fortune. But, a robbery on a moving train turned into tragedy.</desc>
-    <category lang="en">Crime</category>
+<programme channel="top-movies-rakuten-tv" start="20270102215343 +0000" stop="20270102234507 +0000">
+    <title lang="en">Valley Girl</title>
+    <desc lang="en">Nicolas Cage ("Vampire's Kiss") and Deborah Foreman ("The Destroyer") star in the totally awesome comedy "Valley Girl!" When Julie (Foreman) dumps her preppy boyfriend, the last thing she expects is to find love with the rockin' Randy (Cage).</desc>
+    <category lang="en">Movies</category>
   </programme>
 </tv>
